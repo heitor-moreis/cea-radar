@@ -1,29 +1,29 @@
 {
-  "ultima_coleta": "27/11/2026 15:54",
+  "ultima_coleta": "30/11/2026 19:56",
   "mes_ano": "Nov/2026",
-  "total": 31,
+  "total": 51,
   "fontes": 18,
   "fontes_com_falha": [],
   "stats": {
-    "critico": 2,
-    "alto": 1,
-    "medio": 0,
-    "baixo": 28,
-    "consultas_abertas": 0
+    "critico": 4,
+    "alto": 11,
+    "medio": 5,
+    "baixo": 31,
+    "consultas_abertas": 5
   },
   "por_orgao": {
+    "ANEEL": 8,
+    "ANP": 8,
+    "ANA": 6,
     "SEMIG": 5,
+    "SEFAZ-AM": 4,
     "Prefeitura Manaus": 4,
-    "SEFAZ-AM": 3,
     "IMMU": 3,
     "Implurb": 3,
     "AmE": 1,
     "Cigás": 1,
     "DOU": 1,
     "DOE-AM": 1,
-    "ANEEL": 1,
-    "ANP": 1,
-    "ANA": 1,
     "CCEE": 1,
     "ONS": 1,
     "Petrobras": 1,
@@ -33,10 +33,34 @@
   },
   "publicacoes": [
     {
+      "titulo": "Acessibilidade na Sede da ANEEL",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "30/11/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/acessibilidade-sede-aneel",
+      "desc": "Confira aqui o laudo de acessibilidade e o plano de trabalho do edifício sede da ANEEL. A Portaria Interministerial n. 323, de 10 de setembro de 2020, estabeleceu os procedimentos para a elaboração de diagnósticos e a definição de metas de adequação dos imóveis da administração pública federal às regras de acessibilidade. A implementação dessa Portaria está em conformidade com a legislação de acessibilidade brasileira, incluindo a Convenção Internacional sobre os Direitos das Pessoas com Deficiência, promulgada no Brasil pelo Decreto nº 6.949, de 25 de agosto de 2009, que determina a adoção de medidas para a melhoria do acesso das pessoas com deficiência ao meio físico, ao transporte, à comunicação e à informação, aos serviços e instalações abertas ao público ou de uso público. Conforme pr"
+    },
+    {
+      "titulo": "Contratos de Concessão e Permissão",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "30/11/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/contratos-de-concessao-e-permissao",
+      "desc": "Contratos de Concessão e Permissão"
+    },
+    {
       "titulo": "Informações",
       "orgao": "AmE",
       "tema": "Energia Elétrica / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "critico",
       "tags": [
         "critico",
@@ -49,7 +73,7 @@
       "titulo": "MEIO AMBIENTE",
       "orgao": "Cigás",
       "tema": "Gás Natural / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "critico",
       "tags": [
         "critico",
@@ -58,13 +82,142 @@
         "ambiental"
       ],
       "url": "https://www.cigas.com.br/post/cigás-realiza-12º-simulado-de-emergência-para-avaliar-procedimentos-de-segurança-e-resposta-operacio",
-      "desc": "Cigás realiza 12º Simulado de Emergência para avaliar procedimentos de segurança e resposta operacional há 24 horas 4 min de leitura Exercício avaliou a capacidade de resposta das equipes e a atuação integrada dos órgãos parceiros diante de um vazamento simulado na rede de gás natural Com foco no aprimoramento contínuo dos procedimentos de segurança operacional e na avaliação dos protocolos de atendimento a situações emergenciais, a Companhia de Gás do Amazonas (Cigás) realizou, nesta quarta-feira (25), a 12ª edição do Simulado de Emergência na rede de distribuição de gás natural (RDGN). A atividade ocorreu na rua Rio Quixito, nas proximidades do City Gate Vila Buriti, zona Sul de Manaus, e reuniu equipes da Companhia e de órgãos que atuam na segurança, saúde e fiscalização. A simulação en"
+      "desc": "Cigás realiza 12º Simulado de Emergência para avaliar procedimentos de segurança e resposta operacional há 4 dias 4 min de leitura Exercício avaliou a capacidade de resposta das equipes e a atuação integrada dos órgãos parceiros diante de um vazamento simulado na rede de gás natural Com foco no aprimoramento contínuo dos procedimentos de segurança operacional e na avaliação dos protocolos de atendimento a situações emergenciais, a Companhia de Gás do Amazonas (Cigás) realizou, nesta quarta-feira (25), a 12ª edição do Simulado de Emergência na rede de distribuição de gás natural (RDGN). A atividade ocorreu na rua Rio Quixito, nas proximidades do City Gate Vila Buriti, zona Sul de Manaus, e reuniu equipes da Companhia e de órgãos que atuam na segurança, saúde e fiscalização. A simulação envo"
+    },
+    {
+      "titulo": "Licitações e Contratos",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/licitacoes-e-contratos",
+      "desc": "Esta página disponibiliza informações sobre as licitações, dispensas, inexigibilidades, ata de registros de preços e contratos administrativos firmados por este Órgão, em cumprimento ao dever de transparência estabelecido no ordenamento jurídico brasileiro."
+    },
+    {
+      "titulo": "Micro e Minigeração Distribuída",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "energia"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida",
+      "desc": "As regras aplicáveis à MMGD foram alteradas pela ANEEL, com aprimoramentos que modificaram, entre outras disposições, os limites de potência instalada e as modalidades de participação no SCEE. Isso ocorreu, por exemplo, por meio das Resoluções Normativas nº 687, de 24 de novembro de 2015, e nº 786, de 17 de outubro de 2017. Nova atualização, prevista inicialmente para 2019, foi realizada por meio da Resolução Normativa nº 1.059, de 7 de fevereiro de 2023. Esse Ato promoveu adequações dos regulamentos da ANEEL às disposições da Lei nº 14.300, de 7 de janeiro de 2022, bem como aos estudos promovidos desde 2018, além de consolidar as disposições referentes à MMGD e ao SCEE nas condições gerais de fornecimento de energia (Resolução Normativa nº 1.000/2021). É importante lembrar, ainda, da veda"
+    },
+    {
+      "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-apreende-5-milhoes-de-litros-de-combustiveis-em-goias",
+      "desc": "Notícias ANP apreende 5 milhões de litros de combustíveis em Goiás Ação aconteceu no município de Senador Canedo, em uma distribuidora de combustíveis que não tinha autorização para funcionamento. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 17h07 Atualizado em 30/11/2026 10h41 Entre os dias 16 e 27/11, a ANP fiscalizou o mercado de abastecimento em 22 unidades da Federação. Nas ações, os fiscais da Agência verificaram a qualidade dos combustíveis, fornecimento do volume correto pelas bombas medidoras, adequação de equipamentos, documentações, entre outros aspectos das normas da Agência. No período, o destaque foi a apreensão de 5 milhões de litros de combu"
+    },
+    {
+      "titulo": "ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-medidas-sobre-abastecimento-de-veiculos-com-gas-natural-e-biometano",
+      "desc": "Notícias ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 15h33 Atualizado em 27/11/2026 16h05 A Diretoria Colegiada da ANP aprovou hoje (27/11) o Relatório de Análise de Impacto Regulatório (AIR) referente a regras para a autorização de operação de instalações de abastecimento de veículos com gás natural comprimido (GNC/GNV) ou gás natural liquefeito (GNL/GNLV), inclusive biometano, e que o tema seja incluído na Agenda Regulatória da Agência. A ação se refere a dois tipos de instalações: 1- Instalações de consumo próprio: destinadas ao abastecimento de veículos da própria empresa, d"
+    },
+    {
+      "titulo": "ANP realizará consulta e audiência públicas sobre revisão das regras para queima e perda de petróleo e gás natural",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realizara-consulta-e-audiencia-publicas-sobre-revisao-das-regras-para-queima-e-perda-de-petroleo-e-gas-natural",
+      "desc": "Notícias ANP realizará consulta e audiência públicas sobre revisão das regras para queima e perda de petróleo e gás natural Proposta busca ampliar o aproveitamento do gás natural e contribuir para a redução das emissões Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 15h27 A Diretoria da ANP aprovou hoje (27/11) a realização de consulta, por 60 dias, e audiência públicas sobre minuta que revisa e atualiza a Resolução ANP nº 806/2020 , que regulamenta os procedimentos para controle de queima e perda de petróleo e de gás natural. O objetivo é incorporar à regulamentação as diretrizes de promoção da descarbonização das atividades de exploração e produção de petró"
+    },
+    {
+      "titulo": "Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conteudo-local-anp-faz-consulta-e-audiencia-publicas-sobre-excedentes-de-conteudo-local",
+      "desc": "Notícias Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 11h20 Atualizado em 30/11/2026 12h27 A Diretoria da ANP aprovou hoje (27/11) a realização de consulta, pelo período de 15 dias, e audiência públicas sobre proposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção - UEPs (como plataformas, por exemplo), nos termos previstos na Lei nº 15.075/2024, e para a sua transferência para contratos de exploração e produção de petróleo e gás natural (E&P). A Lei nº 15.075/2024 possib"
+    },
+    {
+      "titulo": "Revisão da norma de instalações de movimentação de produtos será tema de consulta e audiência públicas",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/revisao-da-norma-de-instalacoes-de-movimentacao-de-produtos-sera-tema-de-consulta-e-audiencia-publicas",
+      "desc": "Notícias Revisão da norma de instalações de movimentação de produtos será tema de consulta e audiência públicas Proposta simplifica procedimentos de autorização, atualiza exigências e busca reduzir barreiras à entrada de novos agentes Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 10h41 A Diretoria da ANP aprovou hoje (27/11) a realização de consulta, por 45 dias, e audiência públicas sobre a revisão da Resolução ANP nº 52/2015 , que regulamenta as instalações de movimentação de produtos regulados pela Agência, como petróleo, seus derivados, gás natural, GNL e biocombustíveis. Também foi aprovado o Relatório de Análise de Impacto Regulatório (AIR) que avaliou"
+    },
+    {
+      "titulo": "Audiência pública discute no Ceará regularização da piscicultura no açude Castanhão",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/audiencia-publica-discute-regularizacao-da-piscicultura-no-acude-castanhao-no-ceara",
+      "desc": "Notícias Audiência pública discute no Ceará regularização da piscicultura no açude Castanhão Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 26/11/2026 19h41 Viviane Brandão (à dir.), superintendente de Fiscalização, participa da audiência pública. Audiência pública realizada em Jaguaribara (CE). A Agência Nacional de Águas e Saneamento Básico (ANA) participou, no dia 25 de novembro, de audiência pública organizada pelo Ministério da Pesca e Aquicultura (MPA) em Jaguaribara, no Ceará, sobre a proposta de regularização e reordenamento da piscicultura em tanques-rede no açude Padre Cícero, também conhecido como açude Castanhão. Principal reservatório de múltiplos usos da á"
+    },
+    {
+      "titulo": "ANA conclui emissão de outorgas que aguardavam análise há vários anos na bacia do rio Preto (MG/GO)",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/agencia-realiza-emissao-de-151-pedidos-de-outorga-para-usos-da-agua-na-bacia-do-rio-preto-df-go-mg",
+      "desc": "Notícias ANA conclui emissão de outorgas que aguardavam análise há vários anos na bacia do rio Preto (MG/GO) Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 25/11/2026 18h03 Atualizado em 26/11/2026 10h43 A Agência Nacional de Água s e Saneamento Básico (ANA) emitiu , de janeiro a novembro de ste ano, um total de 151 outorgas preventivas e de direito de uso de recursos hídricos na bacia do rio Preto ; que abrange áreas do Distrito Federal, Goiás e Minas Gerais . Esses p edidos estavam em análise desde 2021 , po is não pod ia m ser atendidos devido ao esgotamento da vazão de referência normativa adotada anteriormente . Com o intuito de solucionar a situação sem compromete"
+    },
+    {
+      "titulo": "ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "30/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-promove-oficina-de-integracao-sobre-fiscalizacao-do-uso-de-recursos-hidricos",
+      "desc": "Notícias ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 25/11/2026 14h58 Com o objetivo de promover a troca de conhecimentos e experiências e discutir estratégias para a fiscalização e o monitoramento do uso de recursos hídricos, a Agência Nacional de Águas e Saneamento Básico (ANA) realiza, entre os dias 24 e 26 de novembro, a Oficina de Integração sobre Fiscalização do Uso de Recursos Hídricos. Promovida pela Superintendência de Fiscalização (SFI) da Agência, a iniciativa reúne representantes da ANA e de entidades estaduais gestoras de recursos hídricos, na sede da instituição, em Brasíli"
     },
     {
       "titulo": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -74,10 +227,71 @@
       "desc": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves 19 de jun de 2026 | 11:31 Ouvir Compartilhar Tweet Autorização concedida pelo Ipaam fortalece a política do Governo do Amazonas para expansão da produção de gás natural e consolida o estado como polo estratégico do setor energético nacional Licença concedida à Eneva                                                                  FOTO: Divulgação/Semig A atuação do Governo do Amazonas para impulsionar o setor energético do estado ganhou mais um importante reforço nesta quinta-feira (18/06), durante a 320ª Reunião Ordinária do Conselho de Desenvolvimento do Estado do Amazonas (Codam). Na ocasião, a Eneva S.A. recebeu do Instituto de Proteção Ambiental do Amazonas (Ipaam) a Licença de Instalação (LI nº 0932/"
     },
     {
+      "titulo": "Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "30/11/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-pesquisa-desenvolvimento-e-inovacao",
+      "desc": "Bem-vindo ao portal do Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL, destinado a impulsionar a inovação no setor elétrico brasileiro através de esforços direcionados. O programa se baseia em diretrizes que visam estimular o avanço tecnológico, promover uma cultura de inovação e desenvolver competências técnicas por meio de parcerias com a indústria, acadêmicos e instituições de pesquisa. Os princípios do Programa da ANEEL se concentram em promover atividades científicas e tecnológicas para o desenvolvimento sustentável do país, enfatizando a simplificação de processos, transparência e obtenção de resultados práticos por meio da inovação. Este portal oferece recursos como manuais, plano estratégico, relatórios e informações sobre congressos de inovação e movimentações financeir"
+    },
+    {
+      "titulo": "Agenda Regulatória",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "30/11/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/calendario-de-atividades/agenda-regulatoria",
+      "desc": "Agenda Regulatória"
+    },
+    {
+      "titulo": "Relatórios e Indicadores",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "30/11/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/relatorios-e-indicadores",
+      "desc": "Relatórios e Indicadores"
+    },
+    {
+      "titulo": "ANA anuncia tomada de subsídios com foco na modernização do Sistema Nacional de Informações sobre Segurança de Barragens",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "30/11/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-anuncia-tomada-de-subsidios-com-foco-na-modernizacao-do-sistema-nacional-de-informacoes-sobre-seguranca-de-barragens",
+      "desc": "Notícias SANEAMENTO ANA anuncia tomada de subsídios com foco na modernização do Sistema Nacional de Informações sobre Segurança de Barragens Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 23/11/2026 18h27 Atualizado em 24/11/2026 11h01 No Diário Oficial da União desta segunda-feira, 23 de novembro, a Agência Nacional de Águas e Saneamento Básico (ANA) publicou o Aviso de Tomada de Subsídios nº 06/2026 . Esse processo de participação social tem como objetivo coletar sugestões da sociedade para o desenvolvimento da nova versão do Sistema Nacional de Informações sobre Segurança de Barragens (SNISB) . As contribuições devem ser enviadas via Sistema de Participação Social na"
+    },
+    {
+      "titulo": "Resultado preliminar do primeiro chamamento do Produtor de Água reconhece 22 novos projetos de conservação de água e solo",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "30/11/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/resultado-preliminar-do-primeiro-chamamento-do-produtor-de-agua-reconhece-22-novos-projetos-de-conservacao-de-agua-e-solo",
+      "desc": "Notícias PRODUTOR DE ÁGUA Resultado preliminar do primeiro chamamento do Produtor de Água reconhece 22 novos projetos de conservação de água e solo Iniciativas de nove unidades da Federação, nas cinco regiões do País, passam a integrar o portfólio do Programa Produtor de Água; prazo para recursos termina em 1º de dezembro Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 19/11/2026 18h11 Atualizado em 19/11/2026 18h19 Projeto Produtor de Água no Pipiripau (DF)\n    - Foto:\n    Raylton Alves / Banco de Imagens ANA Vinte e dois novos programas e projetos de conservação de água e solo foram reconhecidos no resultado preliminar do primeiro edital de chamamento público do Progra"
+    },
+    {
       "titulo": "DOU — Página verificada sem atos relevantes hoje.",
       "orgao": "DOU",
       "tema": "Publicações Oficiais Federais",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -89,7 +303,7 @@
       "titulo": "DOE-AM — Verificado hoje sem atos relevantes",
       "orgao": "DOE-AM",
       "tema": "Atos Oficiais Estaduais",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -99,46 +313,73 @@
       "desc": "Edição do dia verificada. Nenhum ato relevante encontrado."
     },
     {
-      "titulo": "ANEEL — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "titulo": "Consultar minhas solicitações de ouvidoria",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
-      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias",
-      "desc": "ANEEL — Falha temporária de acesso. Próxima tentativa amanhã."
+      "url": "https://www.gov.br/aneel/pt-br/consumidores/consultar-solicitacoes",
+      "desc": "Consultar minhas solicitações de ouvidoria"
     },
     {
-      "titulo": "ANP — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "titulo": "Vencedores do Prêmio ANP de Inovação Tecnológica 2026 serão conhecidos em 3/12",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados",
-      "desc": "ANP — Falha temporária de acesso. Próxima tentativa amanhã."
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/vencedores-do-premio-anp-de-inovacao-tecnologica-2026-serao-conhecidos-em-3-12",
+      "desc": "Notícias Tecnologia e Inovação Vencedores do Prêmio ANP de Inovação Tecnológica 2026 serão conhecidos em 3/12 Cerimônia de premiação será transmitida ao vivo pelo canal da ANP no YouTube, a partir das 17h. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 30/11/2026 10h48 A ANP realizará, em 3/12, a cerimônia de entrega do Prêmio ANP de Inovação Tecnológica 2026. O evento terá transmissão ao vivo pelo canal da Agência no YouTube , a partir das 17h. No evento, serão conhecidos os vencedores das cinco categorias de projetos que utilizam recursos da Cláusula de Pesquisa, Desenvolvimento e Inovação (PD&I), três de trabalhos do Programa de Formação de Recursos Humanos da ANP (P"
     },
     {
-      "titulo": "ANA — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "titulo": "ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "30/11/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "energia"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-estudos-geologicos-e-economicos-do-bloco-sudeste-de-gato-do-mato",
+      "desc": "Notícias Oferta Permanente ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato Área está localizada na Bacia de Santos e será submetida à apreciação do Ministério de Minas e Energia. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 16h08 A Diretoria da ANP aprovou hoje (27/11) os estudos geológicos e econômicos relativos ao bloco exploratório de Sudeste de Gato do Mato, na Bacia de Santos, para possível futura inclusão na Oferta Permanente de Partilha, como parte do Calendário Estratégico Unificado de Avaliações Geológica e Econômica (2026-2027) . A documentação sobre o bloco será encaminhada para apreciação do Ministério de Minas e Ener"
+    },
+    {
+      "titulo": "ANP discute segurança operacional em instalações terrestres no X SOMAT",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "30/11/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "gas",
+        "ambiental"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-discute-seguranca-operacional-em-instalacoes-terrestres-no-x-somat",
+      "desc": "Notícias ANP discute segurança operacional em instalações terrestres no X SOMAT Evento foi parte da programação da Mossoró Oil & Gas Energy Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 10h43 Aconteceu ontem (25/11), em Mossoró, no Rio Grande do Norte, o X Seminário de Segurança Operacional e Meio Ambiente para Instalações Terrestres (X SOMAT), realizado pela ANP em parceria com a ABPIP e RedepetroRN. O evento fez parte da programação paralela da Mossoró Oil & Gas Energy e reuniu técnicos da Agência e representantes das empresas que atuam no segmento de exploração e produção de petróleo e gás (E&P). Os participantes discutiram os avanços e desafios da segura"
+    },
+    {
+      "titulo": "ANA participa de reunião do Conselho Latino-Americano da Água e destaca importância da cooperação regional",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
-      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias",
-      "desc": "ANA — Falha temporária de acesso. Próxima tentativa amanhã."
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-participa-de-reuniao-do-conselho-latino-americano-da-agua-e-destaca-importancia-da-cooperacao-regional",
+      "desc": "Notícias COOPERAÇÃO ANA participa de reunião do Conselho Latino-Americano da Água e destaca importância da cooperação regional Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 23/11/2026 18h07 Atualizado em 23/11/2026 18h14 A diretora-presidente interina da Agência Nacional de Águas e Saneamento Básico (ANA), Larissa Rêgo, participou, nesta segunda-feira (23), da reunião do Conselho Latino-Americano da Água (CLAA). Entre os temas debatidos esteve a elaboração do Informe Regional das Américas, documento que busca consolidar uma visão compartilhada sobre a situação dos recursos hídricos na região, reunindo experiências, desafios e oportunidades para o fortalecimento da gest"
     },
     {
       "titulo": "CCEE — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "CCEE",
       "tema": "Comercialização de Energia",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -150,7 +391,7 @@
       "titulo": "ONS — Página verificada sem atos relevantes hoje.",
       "orgao": "ONS",
       "tema": "Operação do Sistema",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -162,7 +403,7 @@
       "titulo": "Petrobras — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Petrobras",
       "tema": "Petróleo e Gás",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -174,7 +415,7 @@
       "titulo": "TAG — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "TAG",
       "tema": "Transporte de Gás",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -186,7 +427,7 @@
       "titulo": "ARSEPAM — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -198,7 +439,7 @@
       "titulo": "Semig nas Escolas encerra atividades de 2026 com edição para estudantes da Escola Estadual Nossa Senhora Aparecida",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -212,7 +453,7 @@
       "titulo": "Semig destaca potencial do Amazonas para Data Centers durante a 3ª edição do Amazônia Solar Business",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -226,7 +467,7 @@
       "titulo": "Semig garante mais comodidade ao público com lounges e pontos de recarga em Parintins",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -240,7 +481,7 @@
       "titulo": "Festival de Parintins 2026: Experiência de realidade virtual é destaque no estande da Semig no Turistódromo",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -251,10 +492,22 @@
       "desc": "Festival de Parintins 2026: Experiência de realidade virtual é destaque no estande da Semig no Turistódromo 01 de jul de 2026 | 11:04 Ouvir Compartilhar Tweet Tecnologia imersiva mostra a navegação pelos rios amazônicos e a inovação da rabeta elétrica Passeio virtual com óculos 3D no estande da Semig          FOTO: Divulgação/Semig A experiência de realidade virtual tem encantado moradores e turistas que visitam o estande da Secretaria de Estado de Energia, Mineração e Gás (Semig) no 59º Festival Folclórico de Parintins. A atração integra o projeto ‘Semig Transforma Parintins’ e convida o público a embarcar em um passeio imersivo pelos rios amazônicos, apresentando, de forma interativa, a tecnologia da rabeta elétrica e seu potencial para uma navegação mais sustentável. Com o uso de óculos"
     },
     {
+      "titulo": "Secretário da Fazenda recebe Título de Cidadão do Amazonas",
+      "orgao": "SEFAZ-AM",
+      "tema": "Tributação / AM",
+      "data": "30/11/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.sefaz.am.gov.br/noticias/33614",
+      "desc": "O secretário de Estado da Fazenda, Dario Paim, recebeu, nesta sexta-feira (27/11), o Título de Cidadão do Amazonas, concedido pela Assembleia Legislativa do Estado do Amazonas (Aleam). A honraria reconhece sua trajetória profissional e os serviços prestados à administração pública amazonense."
+    },
+    {
       "titulo": "Conselho de Recursos Fiscais da Sefaz-AM celebra 70 anos com debate sobre justiça fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -266,7 +519,7 @@
       "titulo": "70 Anos do Conselho de Recursos Fiscais",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -278,7 +531,7 @@
       "titulo": "Escola de Manaus representa o Amazonas em premiação nacional de Educação Fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -290,7 +543,7 @@
       "titulo": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Seinfra-AM",
       "tema": "Infraestrutura / AM",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -299,10 +552,34 @@
       "desc": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã."
     },
     {
+      "titulo": "Prefeito Renato Junior vistoria reconstrução de canteiro central no Santa Etelvina e destaca plantio de árvores adultas nas avenidas de Manaus",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "30/11/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/infraestrutura/prefeito-reconstrucao-canteiro-central/",
+      "desc": "Página Inicial Notícias Infraestrutura Prefeito Renato Junior vistoria reconstrução de canteiro central no Santa Etelvina e destaca plantio de árvores adultas nas avenidas de Manaus Prefeito Renato Junior vistoria reconstrução de canteiro central no Santa Etelvina e destaca plantio de árvores adultas nas avenidas de Manaus Por Prefeitura de Manaus 29/11/2026 14h32 Seu navegador não suporta o elemento de áudio. #Paratodosverem – Prefeito de Manaus, Renato Junior, vistoriando obra do canteiro central no Santa Etelvina. O prefeito de Manaus , Renato Junior, vistoriou, neste domingo, 29/11, as obras de reconstrução do canteiro central da avenida José Henrique Bentes, no bairro Santa Etelvina, zona Norte. Durante a visita, destacou que as intervenções nos principais corredores viários da capita"
+    },
+    {
+      "titulo": "Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "30/11/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/prevencao/prefeito-acoes-reduzir-impactos-fumaca-manaus/",
+      "desc": "Prevenção Prefeitura de Manaus oferta vacina antirrábica animal em rede de supermercados neste sábado"
+    },
+    {
       "titulo": "Prefeitura de Manaus reforça ações de combate à fumaça e proteção à saúde da população",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -314,7 +591,7 @@
       "titulo": "Prefeito Renato Junior lança sistema que permite monitorar em tempo real caminhões de coleta de lixo em Manaus",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -323,34 +600,10 @@
       "desc": "Modernização Prefeitura de Manaus facilita acesso de aposentados e pensionistas a serviços da Manausprev sem sair de casa"
     },
     {
-      "titulo": "Prefeito Renato Junior apresenta  pedras portuguesas de lioz de volta à calçada da rua gastronômica de Manaus",
-      "orgao": "Prefeitura Manaus",
-      "tema": "Gestão Municipal",
-      "data": "27/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.manaus.am.gov.br/noticia/centro-historico/prefeito-pedrasportuguesas-ruagastronomica/",
-      "desc": "Centro Histórico Obras da Prefeitura de Manaus na rua gastronômica avançam com serviços simultâneos nos dois trechos"
-    },
-    {
-      "titulo": "Equipes da prefeitura promovem ação de saúde para trabalhadores da construção civil na zona Centro-Sul",
-      "orgao": "Prefeitura Manaus",
-      "tema": "Gestão Municipal",
-      "data": "27/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.manaus.am.gov.br/noticia/atendimento/acao-saude-trabalhadores-construcao-civil-zona-centro-sul/",
-      "desc": "Atendimento Escola de Transporte Inclusivo da Prefeitura de Manaus realiza treinamento para motoristas e cobradores de ônibus"
-    },
-    {
       "titulo": "Prefeito Renato Junior sanciona lei aguardada há 25 anos que garante subsídio de até R$ 3 milhões mensais para o transporte complementar de Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -362,7 +615,7 @@
       "titulo": "Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -374,7 +627,7 @@
       "titulo": "Prefeitura de Manaus denuncia furto de mais de 300 metros de cabos semafóricos",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -387,7 +640,7 @@
       "titulo": "Prefeito Renato Junior anuncia 60% de execução das obras da primeira rua gastronômica de Manaus e destaca resgate de pedras históricas",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -399,7 +652,7 @@
       "titulo": "Prefeito Renato Junior celebra Teatro Amazonas como Patrimônio Mundial da Unesco e destaca reconhecimento do espaço mais democrático para o acesso à cultura",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -411,7 +664,7 @@
       "titulo": "Requalificação da Ferreira Pena avança com instalação de caixas para rede subterrânea de energia e telecomunicações",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "27/11/2026",
+      "data": "30/11/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
