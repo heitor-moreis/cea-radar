@@ -1,25 +1,26 @@
 {
-  "ultima_coleta": "30/11/2026 19:56",
-  "mes_ano": "Nov/2026",
-  "total": 51,
+  "ultima_coleta": "02/12/2026 04:32",
+  "mes_ano": "Dez/2026",
+  "total": 57,
   "fontes": 18,
   "fontes_com_falha": [],
   "stats": {
-    "critico": 4,
-    "alto": 11,
+    "critico": 5,
+    "alto": 19,
     "medio": 5,
-    "baixo": 31,
-    "consultas_abertas": 5
+    "baixo": 28,
+    "consultas_abertas": 4
   },
   "por_orgao": {
     "ANEEL": 8,
     "ANP": 8,
+    "ARSEPAM": 8,
     "ANA": 6,
     "SEMIG": 5,
-    "SEFAZ-AM": 4,
     "Prefeitura Manaus": 4,
+    "SEFAZ-AM": 4,
     "IMMU": 3,
-    "Implurb": 3,
+    "Implurb": 2,
     "AmE": 1,
     "Cigás": 1,
     "DOU": 1,
@@ -28,7 +29,6 @@
     "ONS": 1,
     "Petrobras": 1,
     "TAG": 1,
-    "ARSEPAM": 1,
     "Seinfra-AM": 1
   },
   "publicacoes": [
@@ -36,7 +36,7 @@
       "titulo": "Acessibilidade na Sede da ANEEL",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -48,7 +48,7 @@
       "titulo": "Contratos de Concessão e Permissão",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -60,7 +60,7 @@
       "titulo": "Informações",
       "orgao": "AmE",
       "tema": "Energia Elétrica / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "critico",
       "tags": [
         "critico",
@@ -70,25 +70,34 @@
       "desc": "Informações Decretos de Situação de Emergência Alteração de Carga Cadastro de Equipamento Vital Cliente Alta Tensão Cliente Mercado Livre Compartilhamento de infraestruturas Contrato Contribuição de Iluminação Pública por Município Decretos de Situação de Emergência Desligamentos Programados Despesas Associadas a CCC Dicas de Consumo Consciente Dicas de Segurança Direitos e Deveres Furto de energia elétrica é crime Iluminação Pública Indicadores de Continuidade Ligação Nova Ligação Provisória Localizar App na Loja Micro/Minigeração Distribuída Normas Técnicas e Manuais Notícias Orçamento de Conexão / Projeto / Vistoria Padrão de Entrada Pesquisa de Curvas de Carga e Hábitos de Consumo Poda e Arborização Programa de Eficiência Energética Programa de Eletrificação Rural Programa de Pesquisa "
     },
     {
-      "titulo": "MEIO AMBIENTE",
-      "orgao": "Cigás",
-      "tema": "Gás Natural / AM",
-      "data": "30/11/2026",
+      "titulo": "Prefeitura reforça interdição da praia da Ponta Negra com instalação de cerquite",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "02/12/2026",
       "impacto": "critico",
       "tags": [
-        "critico",
-        "energia",
-        "gas",
-        "ambiental"
+        "critico"
       ],
-      "url": "https://www.cigas.com.br/post/cigás-realiza-12º-simulado-de-emergência-para-avaliar-procedimentos-de-segurança-e-resposta-operacio",
-      "desc": "Cigás realiza 12º Simulado de Emergência para avaliar procedimentos de segurança e resposta operacional há 4 dias 4 min de leitura Exercício avaliou a capacidade de resposta das equipes e a atuação integrada dos órgãos parceiros diante de um vazamento simulado na rede de gás natural Com foco no aprimoramento contínuo dos procedimentos de segurança operacional e na avaliação dos protocolos de atendimento a situações emergenciais, a Companhia de Gás do Amazonas (Cigás) realizou, nesta quarta-feira (25), a 12ª edição do Simulado de Emergência na rede de distribuição de gás natural (RDGN). A atividade ocorreu na rua Rio Quixito, nas proximidades do City Gate Vila Buriti, zona Sul de Manaus, e reuniu equipes da Companhia e de órgãos que atuam na segurança, saúde e fiscalização. A simulação envo"
+      "url": "https://www.manaus.am.gov.br/noticia/prevencao/prefeitura-reforca-interdicao-da-praia-da-ponta-negra-com-instalacao-de-cerquite/",
+      "desc": "Prevenção Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas"
+    },
+    {
+      "titulo": "Prefeito Renato Junior vistoria revitalização do viaduto Professora Lilá Borges de Sá com 80% de execução e destaca melhorias estruturais e valorização da identidade amazônica",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "02/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/intervencao-viaria/prefeito-revitalizacao-do-viaduto-professora-lila-borges-de-sa/",
+      "desc": "Página Inicial Notícias INTERVENÇÃO VIÁRIA Prefeito Renato Junior vistoria revitalização do viaduto Professora Lilá Borges de Sá com 80% de execução e destaca melhorias estruturais e valorização da identidade amazônica Prefeito Renato Junior vistoria revitalização do viaduto Professora Lilá Borges de Sá com 80% de execução e destaca melhorias estruturais e valorização da identidade amazônica Por Prefeitura de Manaus 30/11/2026 22h23 Seu navegador não suporta o elemento de áudio. #paratodosverem – Prefeito Renato Junior vistoriando intervenções visuais de artistas em viaduto O prefeito de Manaus , Renato Junior, vistoriou, na noite desta segunda-feira, 30/11, os serviços de revitalização do viaduto Professora Lilá Borges de Sá, localizado no cruzamento das avenidas Djalma Batista e Darcy Va"
     },
     {
       "titulo": "Licitações e Contratos",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -100,7 +109,7 @@
       "titulo": "Micro e Minigeração Distribuída",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -113,7 +122,7 @@
       "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -125,7 +134,7 @@
       "titulo": "ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -138,7 +147,7 @@
       "titulo": "ANP realizará consulta e audiência públicas sobre revisão das regras para queima e perda de petróleo e gás natural",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -152,7 +161,7 @@
       "titulo": "Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -163,24 +172,10 @@
       "desc": "Notícias Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 11h20 Atualizado em 30/11/2026 12h27 A Diretoria da ANP aprovou hoje (27/11) a realização de consulta, pelo período de 15 dias, e audiência públicas sobre proposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção - UEPs (como plataformas, por exemplo), nos termos previstos na Lei nº 15.075/2024, e para a sua transferência para contratos de exploração e produção de petróleo e gás natural (E&P). A Lei nº 15.075/2024 possib"
     },
     {
-      "titulo": "Revisão da norma de instalações de movimentação de produtos será tema de consulta e audiência públicas",
-      "orgao": "ANP",
-      "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "alto",
-        "gas",
-        "consulta"
-      ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/revisao-da-norma-de-instalacoes-de-movimentacao-de-produtos-sera-tema-de-consulta-e-audiencia-publicas",
-      "desc": "Notícias Revisão da norma de instalações de movimentação de produtos será tema de consulta e audiência públicas Proposta simplifica procedimentos de autorização, atualiza exigências e busca reduzir barreiras à entrada de novos agentes Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 10h41 A Diretoria da ANP aprovou hoje (27/11) a realização de consulta, por 45 dias, e audiência públicas sobre a revisão da Resolução ANP nº 52/2015 , que regulamenta as instalações de movimentação de produtos regulados pela Agência, como petróleo, seus derivados, gás natural, GNL e biocombustíveis. Também foi aprovado o Relatório de Análise de Impacto Regulatório (AIR) que avaliou"
-    },
-    {
       "titulo": "Audiência pública discute no Ceará regularização da piscicultura no açude Castanhão",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -193,7 +188,7 @@
       "titulo": "ANA conclui emissão de outorgas que aguardavam análise há vários anos na bacia do rio Preto (MG/GO)",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -205,7 +200,7 @@
       "titulo": "ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -214,10 +209,109 @@
       "desc": "Notícias ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 25/11/2026 14h58 Com o objetivo de promover a troca de conhecimentos e experiências e discutir estratégias para a fiscalização e o monitoramento do uso de recursos hídricos, a Agência Nacional de Águas e Saneamento Básico (ANA) realiza, entre os dias 24 e 26 de novembro, a Oficina de Integração sobre Fiscalização do Uso de Recursos Hídricos. Promovida pela Superintendência de Fiscalização (SFI) da Agência, a iniciativa reúne representantes da ANA e de entidades estaduais gestoras de recursos hídricos, na sede da instituição, em Brasíli"
     },
     {
+      "titulo": "MEIO AMBIENTE",
+      "orgao": "Cigás",
+      "tema": "Gás Natural / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas",
+        "ambiental"
+      ],
+      "url": "https://www.cigas.com.br/post/cigás-celebra-16-anos-de-operação-com-recorde-histórico-na-contratação-de-novos-usuários-em-2026",
+      "desc": "Cigás celebra 16 anos de operação com recorde histórico na contratação de novos usuários em 2026 há 10 horas 2 min de leitura Concessionária soma 7.180 novas unidades consumidoras apenas nos primeiros dez meses de 2026 Neste 1º de dezembro, a Companhia de Gás do Amazonas (Cigás) chega aos 16 anos de operação comercial, comemorando o melhor desempenho de sua história na captação de novos usuários de gás natural em um único ano. De janeiro a outubro de 2026, a concessionária contratou 7.180 unidades consumidoras (UCs). O número alcançado, nesses 10 meses, superou o recorde anterior registrado em 2024, quando foram contratados 5.923 usuários. Com o avanço, a Companhia alcançou a marca de 35.924 UCs atendidas nos segmentos termelétrico, industrial, veicular, comercial, residencial e de autoger"
+    },
+    {
+      "titulo": "Arsepam define regras para destinação de créditos judiciais do gás natural",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-define-regras-para-destinacao-de-creditos-judiciais-do-gas-natural/",
+      "desc": "Arsepam define regras para destinação de créditos judiciais do gás natural 05 de nov de 2026 | 11:55 Ouvir Compartilhar Tweet Resolução estabelece que os valores recebidos pela concessionária sejam registrados em conta específica e destinados aos usuários do serviço A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) estabeleceu regras para a destinação de créditos judiciais recebidos pela concessionária de gás natural canalizado. Conforme a Resolução nº 006/2026, publicada no Diário Oficial do Estado, em 29 de outubro, os valores deverão ser registrados em uma conta específica e utilizados em benefício dos usuários do serviço, de acordo com a legislação. A norma regulamenta a destinação de créditos obtidos em decisões judiciais relacionadas à "
+    },
+    {
+      "titulo": "Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-atualiza-regras-do-passe-legal-intermunicipal-para-pessoas-com-deficiencia/",
+      "desc": "Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência 04 de nov de 2026 | 13:45 Ouvir Compartilhar Tweet Resolução autoriza normas do benefício no transporte rodoviário e hidroviário e estabelece prazo para adaptação das empresas Pessoas com Deficiência (PcD) que utilizam o transporte intermunicipal no Amazonas passam a contar com regras atualizadas para o Passe Legal Intermunicipal. A Resolução nº 007/2026, publicada no Diário Oficial do Estado, em 29 de outubro, autoriza as normas referentes ao benefício e define responsabilidades dos órgãos públicos e das empresas de transporte. A medida também contempla pessoas com Transtorno do Espectro Autista (TEA) e mantém a previsão de gratuidade e desconto, conforme os critérios estabelecidos na resolução. A Agência R"
+    },
+    {
+      "titulo": "Arsepam reforça fiscalização da gratuidade para pessoas idosas no transporte intermunicipal",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-reforca-fiscalizacao-da-gratuidade-para-pessoas-idosas-no-transporte-intermunicipal/",
+      "desc": "Arsepam reforça fiscalização da gratuidade para pessoas idosas no transporte intermunicipal 22 de jun de 2026 | 09:58 Ouvir Compartilhar Tweet Blitz integrou as ações da campanha Junho Violeta em Manaus Fotos: Arquivo/Arsepam Garantir que o direito à gratuidade da pessoa idosa seja respeitado no transporte intermunicipal exige fiscalização, orientação e a atuação integrada dos órgãos públicos. Com esse objetivo, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam), em parceria com a Secretaria de Estado de Justiça, Direitos Humanos e Cidadania (Sejusc) e o Conselho Estadual dos Direitos da Pessoa Idosa, realizou, na quarta e nesta quinta-feira (17 e 18/06), uma ação de fiscalização no Terminal Rodoviário de Manaus e no Porto de Manaus, como part"
+    },
+    {
+      "titulo": "Festival de Parintins 2026: Arsepam prorroga prazo de inscrições com vistas a autorização temporária para embarcações",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/festival-de-parintins-2026-arsepam-prorroga-prazo-de-inscricoes-com-vistas-a-autorizacao-temporaria-para-embarcacoes/",
+      "desc": "Festival de Parintins 2026: Arsepam prorroga prazo de inscrições com vistas a autorização temporária para embarcações 22 de jun de 2026 | 09:56 Ouvir Compartilhar Tweet Operadores interessados têm até sexta-feira para participar do chamamento público e reforçar a oferta do transporte hidroviário Fotos: Raquel Oliveira/Arsepam A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) prorrogou até sexta-feira (19/06) o prazo de inscrições do Edital de Chamamento Público Emergencial nº 002/2026, destinado à seleção de operadores interessados em obter autorização temporária para atuar no transporte hidroviário intermunicipal durante o Festival de Parintins 2026. A decisão estende o período para que mais operadores possam participar do processo de habili"
+    },
+    {
+      "titulo": "Governo do Amazonas abre inscrições para autorização temporária de embarcações durante o Festival de Parintins 2026",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/governo-do-amazonas-abre-inscricoes-para-autorizacao-temporaria-de-embarcacoes-durante-o-festival-de-parintins-2026/",
+      "desc": "Governo do Amazonas abre inscrições para autorização temporária de embarcações durante o Festival de Parintins 2026 16 de jun de 2026 | 12:47 Ouvir Compartilhar Tweet Autorização temporária da Arsepam está com inscrições abertas até 15 de junho para reforçar a oferta de viagens e a segurança no transporte hidroviário durante o festival Com inscrições abertas até o dia 15 de junho, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) publicou o Edital de Chamamento Público Emergencial nº 002/2026, destinado à seleção de operadores interessados em obter autorização temporária para atuar no transporte hidroviário intermunicipal durante o Festival de Parintins 2026. A autorização permitirá a atuação de embarcações no trecho Manaus–Parintins–Manaus d"
+    },
+    {
+      "titulo": "Arsepam lança Operação Parintins 2026 e reforça fiscalização do transporte hidroviário durante o festival",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-lanca-operacao-parintins-2026-e-reforca-fiscalizacao-do-transporte-hidroviario-durante-o-festival/",
+      "desc": "Arsepam lança Operação Parintins 2026 e reforça fiscalização do transporte hidroviário durante o festival 16 de jun de 2026 | 12:45 Ouvir Compartilhar Tweet Operação segue até 30 de junho com foco na segurança dos passageiros Com a aproximação do Festival de Parintins, aumenta também o movimento de passageiros nos portos de Manaus e de outros municípios do Amazonas. A expectativa é que mais de 100 mil pessoas utilizem o transporte hidroviário rumo à Ilha Tupinambarana até o 26 de junho. Para garantir viagens mais seguras e organizadas, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) inicia, nesta quarta-feira (03/06), a Operação Parintins 2026. A operação segue até o dia 30 de junho e contará com o reforço das ações de fiscalização no trans"
+    },
+    {
+      "titulo": "Arsepam passa a exigir comprovação do DPEM para embarcações do transporte hidroviário intermunicipal",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-passa-a-exigir-comprovacao-do-dpem-para-embarcacoes-do-transporte-hidroviario-intermunicipal/",
+      "desc": "Arsepam passa a exigir comprovação do DPEM para embarcações do transporte hidroviário intermunicipal 16 de jun de 2026 | 12:44 Ouvir Compartilhar Tweet Medida passa a exigir a comprovação do DPEM e fortalece a regularidade das embarcações que operam no transporte hidroviário intermunicipal do Amazonas Foto : Beatriz Aquino/Arsepam As embarcações que operam no Serviço Público de Transporte Hidroviário Intermunicipal de Passageiros e Cargas (SPTHI) no Amazonas passarão a apresentar à Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) a comprovação do Seguro Obrigatório de Danos Pessoais Causados por Embarcações ou por sua Carga (DPEM). A medida foi estabelecida pela Resolução nº 004/2026-CERCON/ARSEPAM e adequa a regulamentação estadual às exigênc"
+    },
+    {
       "titulo": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -227,10 +321,22 @@
       "desc": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves 19 de jun de 2026 | 11:31 Ouvir Compartilhar Tweet Autorização concedida pelo Ipaam fortalece a política do Governo do Amazonas para expansão da produção de gás natural e consolida o estado como polo estratégico do setor energético nacional Licença concedida à Eneva                                                                  FOTO: Divulgação/Semig A atuação do Governo do Amazonas para impulsionar o setor energético do estado ganhou mais um importante reforço nesta quinta-feira (18/06), durante a 320ª Reunião Ordinária do Conselho de Desenvolvimento do Estado do Amazonas (Codam). Na ocasião, a Eneva S.A. recebeu do Instituto de Proteção Ambiental do Amazonas (Ipaam) a Licença de Instalação (LI nº 0932/"
     },
     {
+      "titulo": "Prefeitura intensifica fiscalização e registra 50 autuações por estacionamento irregular na zona Norte de Manaus",
+      "orgao": "IMMU",
+      "tema": "Mobilidade Urbana",
+      "data": "02/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.manaus.am.gov.br/immu/ordenamento-urbano/fiscalizacao-immu-2/",
+      "desc": "Ordenamento Urbano Prefeitura alinha com entidades do comércio operação ‘Natal’ para melhorar trânsito e mobilidade no fim de ano"
+    },
+    {
       "titulo": "Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -242,7 +348,7 @@
       "titulo": "Agenda Regulatória",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -254,7 +360,7 @@
       "titulo": "Relatórios e Indicadores",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -266,7 +372,7 @@
       "titulo": "ANA anuncia tomada de subsídios com foco na modernização do Sistema Nacional de Informações sobre Segurança de Barragens",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "medio",
       "tags": [
         "medio",
@@ -279,7 +385,7 @@
       "titulo": "Resultado preliminar do primeiro chamamento do Produtor de Água reconhece 22 novos projetos de conservação de água e solo",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -291,7 +397,7 @@
       "titulo": "DOU — Página verificada sem atos relevantes hoje.",
       "orgao": "DOU",
       "tema": "Publicações Oficiais Federais",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -303,7 +409,7 @@
       "titulo": "DOE-AM — Verificado hoje sem atos relevantes",
       "orgao": "DOE-AM",
       "tema": "Atos Oficiais Estaduais",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -316,7 +422,7 @@
       "titulo": "Consultar minhas solicitações de ouvidoria",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -325,10 +431,35 @@
       "desc": "Consultar minhas solicitações de ouvidoria"
     },
     {
+      "titulo": "ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "02/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-cria-novo-canal-de-comunicacao-para-agentes-regulados-sobre-nao-conformidades-em-produtos",
+      "desc": "Notícias ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 01/12/2026 17h45 A ANP disponibilizou, em seu site , um novo canal de comunicação para que agentes econômicos informem à Agência sobre não conformidades em produtos por ela regulados (como combustíveis e biocombustíveis). Até então, essas comunicações eram feitas por e-mail e, com o novo canal, serão enviadas por formulário próprio. A ferramenta se destina, principalmente, aos distribuidores e terminais que adquirem os combustíveis dos produtores e às empresas de inspeção da qualidade que analisam os produtos importados. A"
+    },
+    {
+      "titulo": "ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "02/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "gas"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-divulga-dados-consolidados-da-producao-de-petroleo-e-gas-em-outubro-de-2026",
+      "desc": "Notícias ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 01/12/2026 16h19 Em outubro de 2026, o Brasil produziu 5,791milhões de barris de óleo equivalente por dia (boe/d) de petróleo e gás natural. Os dados foram divulgados hoje (1/12) pela ANP no Boletim Mensal da Produção de Petróleo e Gás Natural . Com relação ao petróleo, foram extraídos 4,488 milhões de barris por dia (bbl/d), um decréscimo de 4,7% na comparação com o mês anterior e um aumento de 11,4% em relação ao mesmo mês de 2025. A produção de gás natural em outubro foi de 207,05 milhões de metros cúbicos por dia (m³/d). Houve queda"
+    },
+    {
       "titulo": "Vencedores do Prêmio ANP de Inovação Tecnológica 2026 serão conhecidos em 3/12",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -340,7 +471,7 @@
       "titulo": "ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -350,24 +481,10 @@
       "desc": "Notícias Oferta Permanente ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato Área está localizada na Bacia de Santos e será submetida à apreciação do Ministério de Minas e Energia. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 16h08 A Diretoria da ANP aprovou hoje (27/11) os estudos geológicos e econômicos relativos ao bloco exploratório de Sudeste de Gato do Mato, na Bacia de Santos, para possível futura inclusão na Oferta Permanente de Partilha, como parte do Calendário Estratégico Unificado de Avaliações Geológica e Econômica (2026-2027) . A documentação sobre o bloco será encaminhada para apreciação do Ministério de Minas e Ener"
     },
     {
-      "titulo": "ANP discute segurança operacional em instalações terrestres no X SOMAT",
-      "orgao": "ANP",
-      "tema": "Gás Natural / Petróleo",
-      "data": "30/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo",
-        "gas",
-        "ambiental"
-      ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-discute-seguranca-operacional-em-instalacoes-terrestres-no-x-somat",
-      "desc": "Notícias ANP discute segurança operacional em instalações terrestres no X SOMAT Evento foi parte da programação da Mossoró Oil & Gas Energy Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 10h43 Aconteceu ontem (25/11), em Mossoró, no Rio Grande do Norte, o X Seminário de Segurança Operacional e Meio Ambiente para Instalações Terrestres (X SOMAT), realizado pela ANP em parceria com a ABPIP e RedepetroRN. O evento fez parte da programação paralela da Mossoró Oil & Gas Energy e reuniu técnicos da Agência e representantes das empresas que atuam no segmento de exploração e produção de petróleo e gás (E&P). Os participantes discutiram os avanços e desafios da segura"
-    },
-    {
       "titulo": "ANA participa de reunião do Conselho Latino-Americano da Água e destaca importância da cooperação regional",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -379,7 +496,7 @@
       "titulo": "CCEE — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "CCEE",
       "tema": "Comercialização de Energia",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -391,7 +508,7 @@
       "titulo": "ONS — Página verificada sem atos relevantes hoje.",
       "orgao": "ONS",
       "tema": "Operação do Sistema",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -403,7 +520,7 @@
       "titulo": "Petrobras — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Petrobras",
       "tema": "Petróleo e Gás",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -415,7 +532,7 @@
       "titulo": "TAG — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "TAG",
       "tema": "Transporte de Gás",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -424,22 +541,22 @@
       "desc": "TAG — Falha temporária de acesso. Próxima tentativa amanhã."
     },
     {
-      "titulo": "ARSEPAM — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "titulo": "SEPcD participa da Ouvidoria Cidadã e oferece serviços gratuitos para pessoas com deficiência em Manaus",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
-      "url": "https://www.arsepam.am.gov.br/category/noticias/",
-      "desc": "ARSEPAM — Falha temporária de acesso. Próxima tentativa amanhã."
+      "url": "https://www.arsepam.am.gov.br/sepcd-participa-da-ouvidoria-cidada-e-oferece-servicos-gratuitos-para-pessoas-com-deficiencia-em-manaus/",
+      "desc": "SEPcD participa da Ouvidoria Cidadã e oferece serviços gratuitos para pessoas com deficiência em Manaus 22 de jun de 2026 | 09:55 Ouvir Compartilhar Tweet Ação acontece nos dias 18 e 19 de junho, no Terminal Rodoviário, com orientações e solicitações de documentos como Passe Livre Intermunicipal e Ciptea Fotos: Raquel Oliveira/Arsepam A Secretaria de Estado dos Direitos da Pessoa com Deficiência (SEPcD) participará, na quinta e sexta-feira (18 e 19/06), da ação “Ouvidoria Cidadã – Inclusão em Movimento”, promovida pela Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam). A atividade será realizada no Terminal Rodoviário Engenheiro Huascar Angelim, localizado na zona centro-sul de Manaus, com atendimento ao público das 8h às 14h. Durante a ação, a"
     },
     {
       "titulo": "Semig nas Escolas encerra atividades de 2026 com edição para estudantes da Escola Estadual Nossa Senhora Aparecida",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -453,7 +570,7 @@
       "titulo": "Semig destaca potencial do Amazonas para Data Centers durante a 3ª edição do Amazônia Solar Business",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -467,7 +584,7 @@
       "titulo": "Semig garante mais comodidade ao público com lounges e pontos de recarga em Parintins",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -481,7 +598,7 @@
       "titulo": "Festival de Parintins 2026: Experiência de realidade virtual é destaque no estande da Semig no Turistódromo",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -495,7 +612,7 @@
       "titulo": "Secretário da Fazenda recebe Título de Cidadão do Amazonas",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -507,7 +624,7 @@
       "titulo": "Conselho de Recursos Fiscais da Sefaz-AM celebra 70 anos com debate sobre justiça fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -519,7 +636,7 @@
       "titulo": "70 Anos do Conselho de Recursos Fiscais",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -531,7 +648,7 @@
       "titulo": "Escola de Manaus representa o Amazonas em premiação nacional de Educação Fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -543,7 +660,7 @@
       "titulo": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Seinfra-AM",
       "tema": "Infraestrutura / AM",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -555,55 +672,31 @@
       "titulo": "Prefeito Renato Junior vistoria reconstrução de canteiro central no Santa Etelvina e destaca plantio de árvores adultas nas avenidas de Manaus",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
       "url": "https://www.manaus.am.gov.br/noticia/infraestrutura/prefeito-reconstrucao-canteiro-central/",
-      "desc": "Página Inicial Notícias Infraestrutura Prefeito Renato Junior vistoria reconstrução de canteiro central no Santa Etelvina e destaca plantio de árvores adultas nas avenidas de Manaus Prefeito Renato Junior vistoria reconstrução de canteiro central no Santa Etelvina e destaca plantio de árvores adultas nas avenidas de Manaus Por Prefeitura de Manaus 29/11/2026 14h32 Seu navegador não suporta o elemento de áudio. #Paratodosverem – Prefeito de Manaus, Renato Junior, vistoriando obra do canteiro central no Santa Etelvina. O prefeito de Manaus , Renato Junior, vistoriou, neste domingo, 29/11, as obras de reconstrução do canteiro central da avenida José Henrique Bentes, no bairro Santa Etelvina, zona Norte. Durante a visita, destacou que as intervenções nos principais corredores viários da capita"
+      "desc": "Infraestrutura Prefeitura de Manaus realiza obra emergencial para recuperar rede de drenagem profunda na avenida Kako Caminha"
     },
     {
       "titulo": "Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
       "url": "https://www.manaus.am.gov.br/noticia/prevencao/prefeito-acoes-reduzir-impactos-fumaca-manaus/",
-      "desc": "Prevenção Prefeitura de Manaus oferta vacina antirrábica animal em rede de supermercados neste sábado"
-    },
-    {
-      "titulo": "Prefeitura de Manaus reforça ações de combate à fumaça e proteção à saúde da população",
-      "orgao": "Prefeitura Manaus",
-      "tema": "Gestão Municipal",
-      "data": "30/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.manaus.am.gov.br/noticia/cuidados/acoes-de-combate-a-fumaca/",
-      "desc": "Cuidados Prefeitura de Manaus promove palestra e reforça importância do autocuidado e da prevenção à saúde masculina de servidores"
-    },
-    {
-      "titulo": "Prefeito Renato Junior lança sistema que permite monitorar em tempo real caminhões de coleta de lixo em Manaus",
-      "orgao": "Prefeitura Manaus",
-      "tema": "Gestão Municipal",
-      "data": "30/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.manaus.am.gov.br/noticia/modernizacao/sistema-de-monitoramento-semulsp/",
-      "desc": "Modernização Prefeitura de Manaus facilita acesso de aposentados e pensionistas a serviços da Manausprev sem sair de casa"
+      "desc": "Página Inicial Notícias Prevenção Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas Por Prefeitura de Manaus 27/11/2026 17h50 Seu navegador não suporta o elemento de áudio. #paratodosverem – Prefeito de Manaus, Renato Junior, participando de entrevista ao programa “Bom Dia Amazonas”, da Rede Amazônica, sobre ações para reduzir impactos da fumaça na capital O prefeito de Manaus , Renato Junior, apresentou, na manhã desta sexta-feira, 27/11, as medidas adotadas pela gestão municipal para reduzir os impactos da fumaça que atinge a capital amazonense, proveniente, principalmente, de queimadas "
     },
     {
       "titulo": "Prefeito Renato Junior sanciona lei aguardada há 25 anos que garante subsídio de até R$ 3 milhões mensais para o transporte complementar de Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -615,7 +708,7 @@
       "titulo": "Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -624,23 +717,10 @@
       "desc": "Página Inicial Notícias Trânsito Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus Por Prefeitura de Manaus 17/08/2026 21h58 #paratodosverem – prefeito Renato Junior fala sobre o painel Manaus passa a contar com uma nova ferramenta para orientar motoristas em tempo real. O primeiro Painel de Mensagem Variável (PMV) da capital foi apresentado nesta segunda-feira, 17/8, pelo prefeito Renato Junior, na avenida Mário Ypiranga Monteiro, na subida do viaduto Miguel Arraes, zona Centro-Sul. Serão exibidas informações sobre acidentes, interdições, obras, congestionamentos e outras ocorrências de trânsito. “Esse é o pri"
     },
     {
-      "titulo": "Prefeitura de Manaus denuncia furto de mais de 300 metros de cabos semafóricos",
-      "orgao": "IMMU",
-      "tema": "Mobilidade Urbana",
-      "data": "30/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo",
-        "gas"
-      ],
-      "url": "https://www.manaus.am.gov.br/immu/alerta/prefeitura-immu-furto-cabos/",
-      "desc": "Alerta Prefeito Renato Junior instaura Gabinete de Crise e coloca Manaus em estado de alerta após vazamento de gás no Distrito Industrial"
-    },
-    {
       "titulo": "Prefeito Renato Junior anuncia 60% de execução das obras da primeira rua gastronômica de Manaus e destaca resgate de pedras históricas",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -652,26 +732,13 @@
       "titulo": "Prefeito Renato Junior celebra Teatro Amazonas como Patrimônio Mundial da Unesco e destaca reconhecimento do espaço mais democrático para o acesso à cultura",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "30/11/2026",
+      "data": "02/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
       "url": "https://www.manaus.am.gov.br/implurb/teatro-patrimonio-mundial/",
       "desc": "Valorização Teatro Amazonas recebe certificado de Patrimônio Mundial e reconhecimento destaca trabalho técnico da Prefeitura de Manaus"
-    },
-    {
-      "titulo": "Requalificação da Ferreira Pena avança com instalação de caixas para rede subterrânea de energia e telecomunicações",
-      "orgao": "Implurb",
-      "tema": "Planejamento Urbano",
-      "data": "30/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo",
-        "energia"
-      ],
-      "url": "https://www.manaus.am.gov.br/implurb/requalificacao-da-ferreira-pena-avanca/",
-      "desc": "Centro Histórico Obras da Prefeitura de Manaus na rua gastronômica avançam com serviços simultâneos nos dois trechos"
     }
   ]
 }
