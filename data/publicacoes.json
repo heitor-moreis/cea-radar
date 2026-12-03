@@ -1,15 +1,15 @@
 {
-  "ultima_coleta": "02/12/2026 04:32",
+  "ultima_coleta": "03/12/2026 09:10",
   "mes_ano": "Dez/2026",
   "total": 57,
   "fontes": 18,
   "fontes_com_falha": [],
   "stats": {
-    "critico": 5,
-    "alto": 19,
+    "critico": 7,
+    "alto": 18,
     "medio": 5,
-    "baixo": 28,
-    "consultas_abertas": 4
+    "baixo": 27,
+    "consultas_abertas": 2
   },
   "por_orgao": {
     "ANEEL": 8,
@@ -36,7 +36,7 @@
       "titulo": "Acessibilidade na Sede da ANEEL",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -48,7 +48,7 @@
       "titulo": "Contratos de Concessão e Permissão",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -57,10 +57,22 @@
       "desc": "Contratos de Concessão e Permissão"
     },
     {
+      "titulo": "ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "03/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-versao-2-0-do-manual-para-solicitacao-de-autorizacoes-de-hidrogenio-de-baixa-emissao-de-carbono",
+      "desc": "Notícias ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 09h32 A ANP publicou em seu site, página Hidrogênio , a versão 2.0 do Manual para Solicitação de Autorizações \"Hidrogênio de Baixa Emissão de Carbono\", que orienta as empresas interessadas em atuar na cadeia do hidrogênio no país. A atualização, aprovada pela Diretoria da ANP, adapta o guia ao Decreto nº 13.096/2026, publicado em agosto deste ano, para regulamentar a Lei nº 14.948/2024, o marco lega"
+    },
+    {
       "titulo": "Informações",
       "orgao": "AmE",
       "tema": "Energia Elétrica / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "critico",
       "tags": [
         "critico",
@@ -70,22 +82,34 @@
       "desc": "Informações Decretos de Situação de Emergência Alteração de Carga Cadastro de Equipamento Vital Cliente Alta Tensão Cliente Mercado Livre Compartilhamento de infraestruturas Contrato Contribuição de Iluminação Pública por Município Decretos de Situação de Emergência Desligamentos Programados Despesas Associadas a CCC Dicas de Consumo Consciente Dicas de Segurança Direitos e Deveres Furto de energia elétrica é crime Iluminação Pública Indicadores de Continuidade Ligação Nova Ligação Provisória Localizar App na Loja Micro/Minigeração Distribuída Normas Técnicas e Manuais Notícias Orçamento de Conexão / Projeto / Vistoria Padrão de Entrada Pesquisa de Curvas de Carga e Hábitos de Consumo Poda e Arborização Programa de Eficiência Energética Programa de Eletrificação Rural Programa de Pesquisa "
     },
     {
+      "titulo": "Prefeitura de Manaus tem orçamento de R$ 12,4 bilhões para 2027 aprovado pela Câmara Municipal para ações e investimentos na capital",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "03/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/financas/orcamento-de-r-124-bilhoes-para-2027-aprovado-pela-cmm/",
+      "desc": "Finanças ‘Refis 2026’ da Prefeitura de Manaus oferece desconto de 100% em juros e multas para devedores de ISSQN"
+    },
+    {
       "titulo": "Prefeitura reforça interdição da praia da Ponta Negra com instalação de cerquite",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
       ],
       "url": "https://www.manaus.am.gov.br/noticia/prevencao/prefeitura-reforca-interdicao-da-praia-da-ponta-negra-com-instalacao-de-cerquite/",
-      "desc": "Prevenção Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas"
+      "desc": "Prevenção Rio Negro chega a 15,82 metros e prefeitura reforça alerta sobre risco de banho na Ponta Negra"
     },
     {
       "titulo": "Prefeito Renato Junior vistoria revitalização do viaduto Professora Lilá Borges de Sá com 80% de execução e destaca melhorias estruturais e valorização da identidade amazônica",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -97,7 +121,7 @@
       "titulo": "Licitações e Contratos",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -109,7 +133,7 @@
       "titulo": "Micro e Minigeração Distribuída",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -122,7 +146,7 @@
       "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -134,7 +158,7 @@
       "titulo": "ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -144,38 +168,35 @@
       "desc": "Notícias ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 15h33 Atualizado em 27/11/2026 16h05 A Diretoria Colegiada da ANP aprovou hoje (27/11) o Relatório de Análise de Impacto Regulatório (AIR) referente a regras para a autorização de operação de instalações de abastecimento de veículos com gás natural comprimido (GNC/GNV) ou gás natural liquefeito (GNL/GNLV), inclusive biometano, e que o tema seja incluído na Agenda Regulatória da Agência. A ação se refere a dois tipos de instalações: 1- Instalações de consumo próprio: destinadas ao abastecimento de veículos da própria empresa, d"
     },
     {
-      "titulo": "ANP realizará consulta e audiência públicas sobre revisão das regras para queima e perda de petróleo e gás natural",
-      "orgao": "ANP",
-      "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "titulo": "ANA declara situação de escassez hídrica nos rios Purus, Acre, Iaco e Juruá (AC/AM) até fevereiro de 2027",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
-        "alto",
-        "gas",
-        "consulta"
+        "alto"
       ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realizara-consulta-e-audiencia-publicas-sobre-revisao-das-regras-para-queima-e-perda-de-petroleo-e-gas-natural",
-      "desc": "Notícias ANP realizará consulta e audiência públicas sobre revisão das regras para queima e perda de petróleo e gás natural Proposta busca ampliar o aproveitamento do gás natural e contribuir para a redução das emissões Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 15h27 A Diretoria da ANP aprovou hoje (27/11) a realização de consulta, por 60 dias, e audiência públicas sobre minuta que revisa e atualiza a Resolução ANP nº 806/2020 , que regulamenta os procedimentos para controle de queima e perda de petróleo e de gás natural. O objetivo é incorporar à regulamentação as diretrizes de promoção da descarbonização das atividades de exploração e produção de petró"
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-declara-situacao-de-escassez-hidrica-nos-rios-purus-acre-iaco-e-jurua-ac-am-ate-fevereiro-de-2027",
+      "desc": "Notícias ANA declara situação de escassez hídrica nos rios Purus, Acre, Iaco e Juruá (AC/AM) até fevereiro de 2027 Declaração da Agência se deve à forte redução das chuvas no início do período chuvoso. Rio Acre (AC/AM) registra os menores níveis da série histórica para a época do ano em Brasiléia, Xapuri e Rio Branco (AC). Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 08h21 - Foto:\n    Marcus Fuckner O Diário Oficial da União desta quinta-feira (3), publica a Resolução nº 315, de 2 de dezembro de 2026 (aprovada ad referendum da Diretoria Colegiada). Por meio desse documento, a Agência Nacional de Águas e Saneamento Básico (ANA) declara situação crítica de es"
     },
     {
-      "titulo": "Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local",
-      "orgao": "ANP",
-      "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "titulo": "Diretoria Colegiada da ANA defere outorga preventiva na Bahia, renova declaração de reserva hídrica no Paraná e julga recursos de fiscalização",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
-        "gas",
-        "consulta"
+        "energia"
       ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conteudo-local-anp-faz-consulta-e-audiencia-publicas-sobre-excedentes-de-conteudo-local",
-      "desc": "Notícias Conteúdo local: ANP faz consulta e audiência públicas sobre excedentes de conteúdo local Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 11h20 Atualizado em 30/11/2026 12h27 A Diretoria da ANP aprovou hoje (27/11) a realização de consulta, pelo período de 15 dias, e audiência públicas sobre proposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção - UEPs (como plataformas, por exemplo), nos termos previstos na Lei nº 15.075/2024, e para a sua transferência para contratos de exploração e produção de petróleo e gás natural (E&P). A Lei nº 15.075/2024 possib"
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/diretoria-colegiada-da-ana-defere-outorga-preventiva-na-bahia-renova-declaracao-de-reserva-hidrica-no-parana-e-julga-recursos-de-fiscalizacao",
+      "desc": "Notícias Diretoria Colegiada da ANA defere outorga preventiva na Bahia, renova declaração de reserva hídrica no Paraná e julga recursos de fiscalização Em sua 963ª Reunião Deliberativa Ordinária, realizada nesta terça-feira (1º), colegiado deliberou sobre outorga para projetos de irrigação e geração hidrelétrica e analisou sanções em São Paulo e Pernambuco Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 02/12/2026 12h02 Atualizado em 02/12/2026 13h09 Nesta terça-feira, 1º de dezembro, às 15h, em Brasília, a Diretoria Colegiada da Agência Nacional de Águas e Saneamento Básico (ANA) realizou sua 963ª Reunião Deliberativa Ordinária. A pauta reuniu cinco processos voltados à"
     },
     {
       "titulo": "Audiência pública discute no Ceará regularização da piscicultura no açude Castanhão",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -188,7 +209,7 @@
       "titulo": "ANA conclui emissão de outorgas que aguardavam análise há vários anos na bacia do rio Preto (MG/GO)",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -200,7 +221,7 @@
       "titulo": "ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -212,7 +233,7 @@
       "titulo": "MEIO AMBIENTE",
       "orgao": "Cigás",
       "tema": "Gás Natural / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -220,13 +241,13 @@
         "ambiental"
       ],
       "url": "https://www.cigas.com.br/post/cigás-celebra-16-anos-de-operação-com-recorde-histórico-na-contratação-de-novos-usuários-em-2026",
-      "desc": "Cigás celebra 16 anos de operação com recorde histórico na contratação de novos usuários em 2026 há 10 horas 2 min de leitura Concessionária soma 7.180 novas unidades consumidoras apenas nos primeiros dez meses de 2026 Neste 1º de dezembro, a Companhia de Gás do Amazonas (Cigás) chega aos 16 anos de operação comercial, comemorando o melhor desempenho de sua história na captação de novos usuários de gás natural em um único ano. De janeiro a outubro de 2026, a concessionária contratou 7.180 unidades consumidoras (UCs). O número alcançado, nesses 10 meses, superou o recorde anterior registrado em 2024, quando foram contratados 5.923 usuários. Com o avanço, a Companhia alcançou a marca de 35.924 UCs atendidas nos segmentos termelétrico, industrial, veicular, comercial, residencial e de autoger"
+      "desc": "Cigás celebra 16 anos de operação com recorde histórico na contratação de novos usuários em 2026 há 1 dia 2 min de leitura Concessionária soma 7.180 novas unidades consumidoras apenas nos primeiros dez meses de 2026 Neste 1º de dezembro, a Companhia de Gás do Amazonas (Cigás) chega aos 16 anos de operação comercial, comemorando o melhor desempenho de sua história na captação de novos usuários de gás natural em um único ano. De janeiro a outubro de 2026, a concessionária contratou 7.180 unidades consumidoras (UCs). O número alcançado, nesses 10 meses, superou o recorde anterior registrado em 2024, quando foram contratados 5.923 usuários. Com o avanço, a Companhia alcançou a marca de 35.924 UCs atendidas nos segmentos termelétrico, industrial, veicular, comercial, residencial e de autogeraçã"
     },
     {
       "titulo": "Arsepam define regras para destinação de créditos judiciais do gás natural",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -239,7 +260,7 @@
       "titulo": "Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -251,7 +272,7 @@
       "titulo": "Arsepam reforça fiscalização da gratuidade para pessoas idosas no transporte intermunicipal",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -263,7 +284,7 @@
       "titulo": "Festival de Parintins 2026: Arsepam prorroga prazo de inscrições com vistas a autorização temporária para embarcações",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -275,7 +296,7 @@
       "titulo": "Governo do Amazonas abre inscrições para autorização temporária de embarcações durante o Festival de Parintins 2026",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -287,7 +308,7 @@
       "titulo": "Arsepam lança Operação Parintins 2026 e reforça fiscalização do transporte hidroviário durante o festival",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -299,7 +320,7 @@
       "titulo": "Arsepam passa a exigir comprovação do DPEM para embarcações do transporte hidroviário intermunicipal",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -311,7 +332,7 @@
       "titulo": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -321,22 +342,10 @@
       "desc": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves 19 de jun de 2026 | 11:31 Ouvir Compartilhar Tweet Autorização concedida pelo Ipaam fortalece a política do Governo do Amazonas para expansão da produção de gás natural e consolida o estado como polo estratégico do setor energético nacional Licença concedida à Eneva                                                                  FOTO: Divulgação/Semig A atuação do Governo do Amazonas para impulsionar o setor energético do estado ganhou mais um importante reforço nesta quinta-feira (18/06), durante a 320ª Reunião Ordinária do Conselho de Desenvolvimento do Estado do Amazonas (Codam). Na ocasião, a Eneva S.A. recebeu do Instituto de Proteção Ambiental do Amazonas (Ipaam) a Licença de Instalação (LI nº 0932/"
     },
     {
-      "titulo": "Prefeitura intensifica fiscalização e registra 50 autuações por estacionamento irregular na zona Norte de Manaus",
-      "orgao": "IMMU",
-      "tema": "Mobilidade Urbana",
-      "data": "02/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "alto"
-      ],
-      "url": "https://www.manaus.am.gov.br/immu/ordenamento-urbano/fiscalizacao-immu-2/",
-      "desc": "Ordenamento Urbano Prefeitura alinha com entidades do comércio operação ‘Natal’ para melhorar trânsito e mobilidade no fim de ano"
-    },
-    {
       "titulo": "Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -348,7 +357,7 @@
       "titulo": "Agenda Regulatória",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -360,7 +369,7 @@
       "titulo": "Relatórios e Indicadores",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -369,10 +378,22 @@
       "desc": "Relatórios e Indicadores"
     },
     {
+      "titulo": "ANP prorroga até 11/12  a consulta prévia sobre a Agenda Regulatória 2027-2028",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "03/12/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028",
+      "desc": "Notícias ANP prorroga até 11/12  a consulta prévia sobre a Agenda Regulatória 2027-2028 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 02/12/2026 09h35 A Diretoria da ANP prorrogou por 15 dias o prazo da Consulta Prévia nº 2/2026 , referente à construção da Agenda Regulatória 2027-2028. Com a decisão, o período para o envio de sugestões foi estendido de 26/11 para 11/12/2026. A ampliação do prazo visa qualificar ainda mais o processo de participação social. Esses 15 dias adicionais oferecem aos agentes regulados, instituições e à sociedade em geral uma janela mais robusta para aprofundar a análise sobre as propostas em debate, apresentar subsídios técnicos consistentes "
+    },
+    {
       "titulo": "ANA anuncia tomada de subsídios com foco na modernização do Sistema Nacional de Informações sobre Segurança de Barragens",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "medio",
       "tags": [
         "medio",
@@ -382,22 +403,10 @@
       "desc": "Notícias SANEAMENTO ANA anuncia tomada de subsídios com foco na modernização do Sistema Nacional de Informações sobre Segurança de Barragens Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 23/11/2026 18h27 Atualizado em 24/11/2026 11h01 No Diário Oficial da União desta segunda-feira, 23 de novembro, a Agência Nacional de Águas e Saneamento Básico (ANA) publicou o Aviso de Tomada de Subsídios nº 06/2026 . Esse processo de participação social tem como objetivo coletar sugestões da sociedade para o desenvolvimento da nova versão do Sistema Nacional de Informações sobre Segurança de Barragens (SNISB) . As contribuições devem ser enviadas via Sistema de Participação Social na"
     },
     {
-      "titulo": "Resultado preliminar do primeiro chamamento do Produtor de Água reconhece 22 novos projetos de conservação de água e solo",
-      "orgao": "ANA",
-      "tema": "Recursos Hídricos",
-      "data": "02/12/2026",
-      "impacto": "medio",
-      "tags": [
-        "medio"
-      ],
-      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/resultado-preliminar-do-primeiro-chamamento-do-produtor-de-agua-reconhece-22-novos-projetos-de-conservacao-de-agua-e-solo",
-      "desc": "Notícias PRODUTOR DE ÁGUA Resultado preliminar do primeiro chamamento do Produtor de Água reconhece 22 novos projetos de conservação de água e solo Iniciativas de nove unidades da Federação, nas cinco regiões do País, passam a integrar o portfólio do Programa Produtor de Água; prazo para recursos termina em 1º de dezembro Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 19/11/2026 18h11 Atualizado em 19/11/2026 18h19 Projeto Produtor de Água no Pipiripau (DF)\n    - Foto:\n    Raylton Alves / Banco de Imagens ANA Vinte e dois novos programas e projetos de conservação de água e solo foram reconhecidos no resultado preliminar do primeiro edital de chamamento público do Progra"
-    },
-    {
       "titulo": "DOU — Página verificada sem atos relevantes hoje.",
       "orgao": "DOU",
       "tema": "Publicações Oficiais Federais",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -409,7 +418,7 @@
       "titulo": "DOE-AM — Verificado hoje sem atos relevantes",
       "orgao": "DOE-AM",
       "tema": "Atos Oficiais Estaduais",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -422,7 +431,7 @@
       "titulo": "Consultar minhas solicitações de ouvidoria",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -434,7 +443,7 @@
       "titulo": "ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -446,7 +455,7 @@
       "titulo": "ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -459,7 +468,7 @@
       "titulo": "Vencedores do Prêmio ANP de Inovação Tecnológica 2026 serão conhecidos em 3/12",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -471,7 +480,7 @@
       "titulo": "ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -481,22 +490,10 @@
       "desc": "Notícias Oferta Permanente ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato Área está localizada na Bacia de Santos e será submetida à apreciação do Ministério de Minas e Energia. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 16h08 A Diretoria da ANP aprovou hoje (27/11) os estudos geológicos e econômicos relativos ao bloco exploratório de Sudeste de Gato do Mato, na Bacia de Santos, para possível futura inclusão na Oferta Permanente de Partilha, como parte do Calendário Estratégico Unificado de Avaliações Geológica e Econômica (2026-2027) . A documentação sobre o bloco será encaminhada para apreciação do Ministério de Minas e Ener"
     },
     {
-      "titulo": "ANA participa de reunião do Conselho Latino-Americano da Água e destaca importância da cooperação regional",
-      "orgao": "ANA",
-      "tema": "Recursos Hídricos",
-      "data": "02/12/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-participa-de-reuniao-do-conselho-latino-americano-da-agua-e-destaca-importancia-da-cooperacao-regional",
-      "desc": "Notícias COOPERAÇÃO ANA participa de reunião do Conselho Latino-Americano da Água e destaca importância da cooperação regional Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 23/11/2026 18h07 Atualizado em 23/11/2026 18h14 A diretora-presidente interina da Agência Nacional de Águas e Saneamento Básico (ANA), Larissa Rêgo, participou, nesta segunda-feira (23), da reunião do Conselho Latino-Americano da Água (CLAA). Entre os temas debatidos esteve a elaboração do Informe Regional das Américas, documento que busca consolidar uma visão compartilhada sobre a situação dos recursos hídricos na região, reunindo experiências, desafios e oportunidades para o fortalecimento da gest"
-    },
-    {
       "titulo": "CCEE — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "CCEE",
       "tema": "Comercialização de Energia",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -508,7 +505,7 @@
       "titulo": "ONS — Página verificada sem atos relevantes hoje.",
       "orgao": "ONS",
       "tema": "Operação do Sistema",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -520,7 +517,7 @@
       "titulo": "Petrobras — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Petrobras",
       "tema": "Petróleo e Gás",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -532,7 +529,7 @@
       "titulo": "TAG — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "TAG",
       "tema": "Transporte de Gás",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -544,7 +541,7 @@
       "titulo": "SEPcD participa da Ouvidoria Cidadã e oferece serviços gratuitos para pessoas com deficiência em Manaus",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -556,7 +553,7 @@
       "titulo": "Semig nas Escolas encerra atividades de 2026 com edição para estudantes da Escola Estadual Nossa Senhora Aparecida",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -570,7 +567,7 @@
       "titulo": "Semig destaca potencial do Amazonas para Data Centers durante a 3ª edição do Amazônia Solar Business",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -584,7 +581,7 @@
       "titulo": "Semig garante mais comodidade ao público com lounges e pontos de recarga em Parintins",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -598,7 +595,7 @@
       "titulo": "Festival de Parintins 2026: Experiência de realidade virtual é destaque no estande da Semig no Turistódromo",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -612,7 +609,7 @@
       "titulo": "Secretário da Fazenda recebe Título de Cidadão do Amazonas",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -624,7 +621,7 @@
       "titulo": "Conselho de Recursos Fiscais da Sefaz-AM celebra 70 anos com debate sobre justiça fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -636,7 +633,7 @@
       "titulo": "70 Anos do Conselho de Recursos Fiscais",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -648,7 +645,7 @@
       "titulo": "Escola de Manaus representa o Amazonas em premiação nacional de Educação Fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -660,7 +657,7 @@
       "titulo": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Seinfra-AM",
       "tema": "Infraestrutura / AM",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -669,34 +666,22 @@
       "desc": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã."
     },
     {
-      "titulo": "Prefeito Renato Junior vistoria reconstrução de canteiro central no Santa Etelvina e destaca plantio de árvores adultas nas avenidas de Manaus",
+      "titulo": "Ganhadores do 9º sorteio da Nota Premiada Manaus 2026 recebem premiações",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
-      "url": "https://www.manaus.am.gov.br/noticia/infraestrutura/prefeito-reconstrucao-canteiro-central/",
-      "desc": "Infraestrutura Prefeitura de Manaus realiza obra emergencial para recuperar rede de drenagem profunda na avenida Kako Caminha"
-    },
-    {
-      "titulo": "Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas",
-      "orgao": "Prefeitura Manaus",
-      "tema": "Gestão Municipal",
-      "data": "02/12/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.manaus.am.gov.br/noticia/prevencao/prefeito-acoes-reduzir-impactos-fumaca-manaus/",
-      "desc": "Página Inicial Notícias Prevenção Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas Prefeito Renato Junior apresenta ações para reduzir impactos da fumaça em Manaus e reforça articulação de combate às queimadas Por Prefeitura de Manaus 27/11/2026 17h50 Seu navegador não suporta o elemento de áudio. #paratodosverem – Prefeito de Manaus, Renato Junior, participando de entrevista ao programa “Bom Dia Amazonas”, da Rede Amazônica, sobre ações para reduzir impactos da fumaça na capital O prefeito de Manaus , Renato Junior, apresentou, na manhã desta sexta-feira, 27/11, as medidas adotadas pela gestão municipal para reduzir os impactos da fumaça que atinge a capital amazonense, proveniente, principalmente, de queimadas "
+      "url": "https://www.manaus.am.gov.br/noticia/campanha/ganhadores-do-9o-sorteio-da-nota-premiada-manaus-2026/",
+      "desc": "Campanha Prefeitura de Manaus encerra ações do Novembro Azul com programação de saúde, homenagens e cultura"
     },
     {
       "titulo": "Prefeito Renato Junior sanciona lei aguardada há 25 anos que garante subsídio de até R$ 3 milhões mensais para o transporte complementar de Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -708,7 +693,7 @@
       "titulo": "Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -717,10 +702,22 @@
       "desc": "Página Inicial Notícias Trânsito Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus Por Prefeitura de Manaus 17/08/2026 21h58 #paratodosverem – prefeito Renato Junior fala sobre o painel Manaus passa a contar com uma nova ferramenta para orientar motoristas em tempo real. O primeiro Painel de Mensagem Variável (PMV) da capital foi apresentado nesta segunda-feira, 17/8, pelo prefeito Renato Junior, na avenida Mário Ypiranga Monteiro, na subida do viaduto Miguel Arraes, zona Centro-Sul. Serão exibidas informações sobre acidentes, interdições, obras, congestionamentos e outras ocorrências de trânsito. “Esse é o pri"
     },
     {
+      "titulo": "Prefeitura de Manaus realiza ação educativa sobre nova opção de tráfego na Djalma Batista",
+      "orgao": "IMMU",
+      "tema": "Mobilidade Urbana",
+      "data": "03/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/immu/transito/prefeitura-immu-acao-educativa-trafego-djalma-batista/",
+      "desc": "Página Inicial Notícias Trânsito Prefeitura de Manaus realiza ação educativa sobre nova opção de tráfego na Djalma Batista Prefeitura de Manaus realiza ação educativa sobre nova opção de tráfego na Djalma Batista Por Prefeitura de Manaus 02/12/2026 14h19 #paratodosverem – Equipe de educação de trânsito do IMMU, na Djalma Batista, para orientação dos motoristas sobre nova opção de desvio A Prefeitura de Manaus , por meio do Instituto Municipal de Mobilidade Urbana (IMMU), realizou, nesta quarta-feira, 2/12, uma ação educativa na avenida no cruzamento das avenidas Djalma Batista e Pedro Teixeira para orientar os motoristas sobre a nova opção de desvio. Com a mudança, os condutores vindos da Djalma Batista poderão dobrar à direita na avenida Pedro Teixeira e seguir em direção à avenida Consta"
+    },
+    {
       "titulo": "Prefeito Renato Junior anuncia 60% de execução das obras da primeira rua gastronômica de Manaus e destaca resgate de pedras históricas",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -732,7 +729,7 @@
       "titulo": "Prefeito Renato Junior celebra Teatro Amazonas como Patrimônio Mundial da Unesco e destaca reconhecimento do espaço mais democrático para o acesso à cultura",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "02/12/2026",
+      "data": "03/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
