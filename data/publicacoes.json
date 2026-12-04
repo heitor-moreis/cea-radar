@@ -1,15 +1,15 @@
 {
-  "ultima_coleta": "03/12/2026 09:10",
+  "ultima_coleta": "04/12/2026 15:40",
   "mes_ano": "Dez/2026",
-  "total": 57,
+  "total": 58,
   "fontes": 18,
   "fontes_com_falha": [],
   "stats": {
     "critico": 7,
-    "alto": 18,
+    "alto": 19,
     "medio": 5,
     "baixo": 27,
-    "consultas_abertas": 2
+    "consultas_abertas": 3
   },
   "por_orgao": {
     "ANEEL": 8,
@@ -19,8 +19,8 @@
     "SEMIG": 5,
     "Prefeitura Manaus": 4,
     "SEFAZ-AM": 4,
+    "Implurb": 3,
     "IMMU": 3,
-    "Implurb": 2,
     "AmE": 1,
     "Cigás": 1,
     "DOU": 1,
@@ -36,7 +36,7 @@
       "titulo": "Acessibilidade na Sede da ANEEL",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -48,7 +48,7 @@
       "titulo": "Contratos de Concessão e Permissão",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -60,19 +60,19 @@
       "titulo": "ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
       ],
       "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-versao-2-0-do-manual-para-solicitacao-de-autorizacoes-de-hidrogenio-de-baixa-emissao-de-carbono",
-      "desc": "Notícias ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 09h32 A ANP publicou em seu site, página Hidrogênio , a versão 2.0 do Manual para Solicitação de Autorizações \"Hidrogênio de Baixa Emissão de Carbono\", que orienta as empresas interessadas em atuar na cadeia do hidrogênio no país. A atualização, aprovada pela Diretoria da ANP, adapta o guia ao Decreto nº 13.096/2026, publicado em agosto deste ano, para regulamentar a Lei nº 14.948/2024, o marco lega"
+      "desc": "Notícias ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 09h32 Atualizado em 03/12/2026 19h58 A ANP publicou em seu site, página Hidrogênio , a versão 2.0 do Manual para Solicitação de Autorizações \"Hidrogênio de Baixa Emissão de Carbono\", que orienta as empresas interessadas em atuar na cadeia do hidrogênio no país. A atualização, aprovada pela Diretoria da ANP, adapta o guia ao Decreto nº 13.096/2026, publicado em agosto deste ano, para regulamentar a L"
     },
     {
       "titulo": "Informações",
       "orgao": "AmE",
       "tema": "Energia Elétrica / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "critico",
       "tags": [
         "critico",
@@ -82,10 +82,24 @@
       "desc": "Informações Decretos de Situação de Emergência Alteração de Carga Cadastro de Equipamento Vital Cliente Alta Tensão Cliente Mercado Livre Compartilhamento de infraestruturas Contrato Contribuição de Iluminação Pública por Município Decretos de Situação de Emergência Desligamentos Programados Despesas Associadas a CCC Dicas de Consumo Consciente Dicas de Segurança Direitos e Deveres Furto de energia elétrica é crime Iluminação Pública Indicadores de Continuidade Ligação Nova Ligação Provisória Localizar App na Loja Micro/Minigeração Distribuída Normas Técnicas e Manuais Notícias Orçamento de Conexão / Projeto / Vistoria Padrão de Entrada Pesquisa de Curvas de Carga e Hábitos de Consumo Poda e Arborização Programa de Eficiência Energética Programa de Eletrificação Rural Programa de Pesquisa "
     },
     {
+      "titulo": "MEIO AMBIENTE",
+      "orgao": "Cigás",
+      "tema": "Gás Natural / AM",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico",
+        "gas",
+        "ambiental"
+      ],
+      "url": "https://www.cigas.com.br/post/cigás-programa-intervenção-na-avenida-nossa-senhora-da-conceição-no-bairro-cidade-de-deus",
+      "desc": "Cigás programa intervenção na avenida Nossa Senhora da Conceição, no bairro Cidade de Deus há 20 minutos 2 min de leitura Serviço ocorrerá entre os dias 9 e 11 de dezembro e integra a reta final das obras do Gasoduto Norte-Leste A Companhia de Gás do Amazonas (Cigás) realizará, entre os dias 9 e 11 de dezembro, uma intervenção pontual na avenida Nossa Senhora da Conceição, no cruzamento com a Rua Santa Ana, em frente ao 13º Distrito Integrado de Polícia (DIP), no bairro Cidade de Deus, zona leste de Manaus. Os trabalhos serão executados das 21h às 5h, para minimizar as interferências no trânsito e na rotina da população. A atividade integra o empreendimento Gasoduto Norte-Leste e envolve a instalação de um componente do sistema de proteção do gasoduto, contribuindo para a integridade e a v"
+    },
+    {
       "titulo": "Prefeitura de Manaus tem orçamento de R$ 12,4 bilhões para 2027 aprovado pela Câmara Municipal para ações e investimentos na capital",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
@@ -95,33 +109,21 @@
     },
     {
       "titulo": "Prefeitura reforça interdição da praia da Ponta Negra com instalação de cerquite",
-      "orgao": "Prefeitura Manaus",
-      "tema": "Gestão Municipal",
-      "data": "03/12/2026",
+      "orgao": "Implurb",
+      "tema": "Planejamento Urbano",
+      "data": "04/12/2026",
       "impacto": "critico",
       "tags": [
         "critico"
       ],
-      "url": "https://www.manaus.am.gov.br/noticia/prevencao/prefeitura-reforca-interdicao-da-praia-da-ponta-negra-com-instalacao-de-cerquite/",
+      "url": "https://www.manaus.am.gov.br/implurb/prefeitura-reforca-interdicao-da-praia-da-ponta-negra-com-instalacao-de-cerquite/",
       "desc": "Prevenção Rio Negro chega a 15,82 metros e prefeitura reforça alerta sobre risco de banho na Ponta Negra"
-    },
-    {
-      "titulo": "Prefeito Renato Junior vistoria revitalização do viaduto Professora Lilá Borges de Sá com 80% de execução e destaca melhorias estruturais e valorização da identidade amazônica",
-      "orgao": "Prefeitura Manaus",
-      "tema": "Gestão Municipal",
-      "data": "03/12/2026",
-      "impacto": "critico",
-      "tags": [
-        "critico"
-      ],
-      "url": "https://www.manaus.am.gov.br/noticia/intervencao-viaria/prefeito-revitalizacao-do-viaduto-professora-lila-borges-de-sa/",
-      "desc": "Página Inicial Notícias INTERVENÇÃO VIÁRIA Prefeito Renato Junior vistoria revitalização do viaduto Professora Lilá Borges de Sá com 80% de execução e destaca melhorias estruturais e valorização da identidade amazônica Prefeito Renato Junior vistoria revitalização do viaduto Professora Lilá Borges de Sá com 80% de execução e destaca melhorias estruturais e valorização da identidade amazônica Por Prefeitura de Manaus 30/11/2026 22h23 Seu navegador não suporta o elemento de áudio. #paratodosverem – Prefeito Renato Junior vistoriando intervenções visuais de artistas em viaduto O prefeito de Manaus , Renato Junior, vistoriou, na noite desta segunda-feira, 30/11, os serviços de revitalização do viaduto Professora Lilá Borges de Sá, localizado no cruzamento das avenidas Djalma Batista e Darcy Va"
     },
     {
       "titulo": "Licitações e Contratos",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -133,7 +135,7 @@
       "titulo": "Micro e Minigeração Distribuída",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -143,35 +145,62 @@
       "desc": "As regras aplicáveis à MMGD foram alteradas pela ANEEL, com aprimoramentos que modificaram, entre outras disposições, os limites de potência instalada e as modalidades de participação no SCEE. Isso ocorreu, por exemplo, por meio das Resoluções Normativas nº 687, de 24 de novembro de 2015, e nº 786, de 17 de outubro de 2017. Nova atualização, prevista inicialmente para 2019, foi realizada por meio da Resolução Normativa nº 1.059, de 7 de fevereiro de 2023. Esse Ato promoveu adequações dos regulamentos da ANEEL às disposições da Lei nº 14.300, de 7 de janeiro de 2022, bem como aos estudos promovidos desde 2018, além de consolidar as disposições referentes à MMGD e ao SCEE nas condições gerais de fornecimento de energia (Resolução Normativa nº 1.000/2021). É importante lembrar, ainda, da veda"
     },
     {
-      "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
+      "titulo": "ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento",
+      "desc": "Notícias ABASTECIMENTO ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento Ação integra a implantação da Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis (PISTA). Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 15h21 A ANP iniciou hoje (4/12) a consulta pública referente à minuta de resolução que dispõe sobre a obrigatoriedade de os agentes regulados autorizarem os órgãos fazendários a concederem à ANP acesso aos documentos fiscais eletrônicos por eles emitidos ou a eles destinados. A consulta terá prazo de 45 dias, encerrando-se em 17/01/2027, e a audiência pública sobre o te"
+    },
+    {
+      "titulo": "ANP fiscaliza mercado de abastecimento em 14 estados brasileiros",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
       ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-apreende-5-milhoes-de-litros-de-combustiveis-em-goias",
-      "desc": "Notícias ANP apreende 5 milhões de litros de combustíveis em Goiás Ação aconteceu no município de Senador Canedo, em uma distribuidora de combustíveis que não tinha autorização para funcionamento. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 17h07 Atualizado em 30/11/2026 10h41 Entre os dias 16 e 27/11, a ANP fiscalizou o mercado de abastecimento em 22 unidades da Federação. Nas ações, os fiscais da Agência verificaram a qualidade dos combustíveis, fornecimento do volume correto pelas bombas medidoras, adequação de equipamentos, documentações, entre outros aspectos das normas da Agência. No período, o destaque foi a apreensão de 5 milhões de litros de combu"
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fiscaliza-mercado-de-abastecimento-em-14-estados-brasileiros",
+      "desc": "Notícias ANP fiscaliza mercado de abastecimento em 14 estados brasileiros Foram verificados o fornecimento correto e a qualidade dos combustíveis, dentre outras normas da Agência. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 15h20 Entre os dias 30/11 e 4/12, a ANP fiscalizou o mercado de abastecimento em 14 unidades da Federação. Nas ações, os fiscais da Agência verificaram a qualidade dos combustíveis, fornecimento do volume correto pelas bombas medidoras, adequação de equipamentos, documentações, entre outros aspectos das normas da Agência. A Agência segue ainda com as ações com foco em preços abusivos, conforme o plano de fiscalização iniciado em 1º de o"
     },
     {
-      "titulo": "ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano",
+      "titulo": "NAVE: ANP aprova edital da 2ª edição de seu programa de empreendedorismo",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
+        "energia",
         "gas"
       ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-medidas-sobre-abastecimento-de-veiculos-com-gas-natural-e-biometano",
-      "desc": "Notícias ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 15h33 Atualizado em 27/11/2026 16h05 A Diretoria Colegiada da ANP aprovou hoje (27/11) o Relatório de Análise de Impacto Regulatório (AIR) referente a regras para a autorização de operação de instalações de abastecimento de veículos com gás natural comprimido (GNC/GNV) ou gás natural liquefeito (GNL/GNLV), inclusive biometano, e que o tema seja incluído na Agenda Regulatória da Agência. A ação se refere a dois tipos de instalações: 1- Instalações de consumo próprio: destinadas ao abastecimento de veículos da própria empresa, d"
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-aprova-edital-da-2a-edicao-de-seu-programa-de-empreendedorismo",
+      "desc": "Notícias NAVE: ANP aprova edital da 2ª edição de seu programa de empreendedorismo Nova versão visa aumentar a efetividade, a governança e o alcance dos investimentos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 13h00 Atualizado em 04/12/2026 15h17 A Diretoria da ANP aprovou hoje (4/12) o edital da 2ª edição do NAVE - Programa ANP de Empreendedorismo. Lançado em 2024, o programa conecta empresas de energia, startups e ICTs, transformando em soluções tecnológicas os investimentos obrigatórios da Cláusula de Pesquisa, Desenvolvimento e Inovação (PD&I) dos contratos de exploração e produção de petróleo e gás. O edital da 2ª edição do NAVE-ANP incorpora ajustes "
+    },
+    {
+      "titulo": "ANP propõe aperfeiçoamentos nas regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-propoe-aperfeicoamentos-nas-regras-do-novo-programa-de-monitoramento-da-qualidade-dos-combustiveis",
+      "desc": "Notícias ANP propõe aperfeiçoamentos nas regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 11h35 A Diretoria da ANP aprovou hoje (4/12) a realização de consulta e audiência públicas sobre a revisão das regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis (PMQC) . O Novo PMQC foi instituído em 2019, pela Resolução ANP nº 790/2019 , e teve projeto piloto implementado em Goiás e do Distrito Federal. O Programa tem como objetivo acompanhar a qualidade dos combustíveis comercializados no país (diesel, etanol e gasolina), por meio de coletas e análises realizadas por laboratórios "
     },
     {
       "titulo": "ANA declara situação de escassez hídrica nos rios Purus, Acre, Iaco e Juruá (AC/AM) até fevereiro de 2027",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -183,7 +212,7 @@
       "titulo": "Diretoria Colegiada da ANA defere outorga preventiva na Bahia, renova declaração de reserva hídrica no Paraná e julga recursos de fiscalização",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -196,7 +225,7 @@
       "titulo": "Audiência pública discute no Ceará regularização da piscicultura no açude Castanhão",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -209,7 +238,7 @@
       "titulo": "ANA conclui emissão de outorgas que aguardavam análise há vários anos na bacia do rio Preto (MG/GO)",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -221,7 +250,7 @@
       "titulo": "ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -230,24 +259,10 @@
       "desc": "Notícias ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 25/11/2026 14h58 Com o objetivo de promover a troca de conhecimentos e experiências e discutir estratégias para a fiscalização e o monitoramento do uso de recursos hídricos, a Agência Nacional de Águas e Saneamento Básico (ANA) realiza, entre os dias 24 e 26 de novembro, a Oficina de Integração sobre Fiscalização do Uso de Recursos Hídricos. Promovida pela Superintendência de Fiscalização (SFI) da Agência, a iniciativa reúne representantes da ANA e de entidades estaduais gestoras de recursos hídricos, na sede da instituição, em Brasíli"
     },
     {
-      "titulo": "MEIO AMBIENTE",
-      "orgao": "Cigás",
-      "tema": "Gás Natural / AM",
-      "data": "03/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "alto",
-        "gas",
-        "ambiental"
-      ],
-      "url": "https://www.cigas.com.br/post/cigás-celebra-16-anos-de-operação-com-recorde-histórico-na-contratação-de-novos-usuários-em-2026",
-      "desc": "Cigás celebra 16 anos de operação com recorde histórico na contratação de novos usuários em 2026 há 1 dia 2 min de leitura Concessionária soma 7.180 novas unidades consumidoras apenas nos primeiros dez meses de 2026 Neste 1º de dezembro, a Companhia de Gás do Amazonas (Cigás) chega aos 16 anos de operação comercial, comemorando o melhor desempenho de sua história na captação de novos usuários de gás natural em um único ano. De janeiro a outubro de 2026, a concessionária contratou 7.180 unidades consumidoras (UCs). O número alcançado, nesses 10 meses, superou o recorde anterior registrado em 2024, quando foram contratados 5.923 usuários. Com o avanço, a Companhia alcançou a marca de 35.924 UCs atendidas nos segmentos termelétrico, industrial, veicular, comercial, residencial e de autogeraçã"
-    },
-    {
       "titulo": "Arsepam define regras para destinação de créditos judiciais do gás natural",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -260,7 +275,7 @@
       "titulo": "Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -272,7 +287,7 @@
       "titulo": "Arsepam reforça fiscalização da gratuidade para pessoas idosas no transporte intermunicipal",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -284,7 +299,7 @@
       "titulo": "Festival de Parintins 2026: Arsepam prorroga prazo de inscrições com vistas a autorização temporária para embarcações",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -296,7 +311,7 @@
       "titulo": "Governo do Amazonas abre inscrições para autorização temporária de embarcações durante o Festival de Parintins 2026",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -308,7 +323,7 @@
       "titulo": "Arsepam lança Operação Parintins 2026 e reforça fiscalização do transporte hidroviário durante o festival",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -320,7 +335,7 @@
       "titulo": "Arsepam passa a exigir comprovação do DPEM para embarcações do transporte hidroviário intermunicipal",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto"
@@ -332,7 +347,7 @@
       "titulo": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "alto",
       "tags": [
         "alto",
@@ -345,7 +360,7 @@
       "titulo": "Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -357,7 +372,7 @@
       "titulo": "Agenda Regulatória",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -369,7 +384,7 @@
       "titulo": "Relatórios e Indicadores",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -381,7 +396,7 @@
       "titulo": "ANP prorroga até 11/12  a consulta prévia sobre a Agenda Regulatória 2027-2028",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "medio",
       "tags": [
         "medio"
@@ -390,23 +405,22 @@
       "desc": "Notícias ANP prorroga até 11/12  a consulta prévia sobre a Agenda Regulatória 2027-2028 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 02/12/2026 09h35 A Diretoria da ANP prorrogou por 15 dias o prazo da Consulta Prévia nº 2/2026 , referente à construção da Agenda Regulatória 2027-2028. Com a decisão, o período para o envio de sugestões foi estendido de 26/11 para 11/12/2026. A ampliação do prazo visa qualificar ainda mais o processo de participação social. Esses 15 dias adicionais oferecem aos agentes regulados, instituições e à sociedade em geral uma janela mais robusta para aprofundar a análise sobre as propostas em debate, apresentar subsídios técnicos consistentes "
     },
     {
-      "titulo": "ANA anuncia tomada de subsídios com foco na modernização do Sistema Nacional de Informações sobre Segurança de Barragens",
+      "titulo": "ANA lança amanhã (4) relatório sobre a situação dos recursos hídricos no Brasil",
       "orgao": "ANA",
       "tema": "Recursos Hídricos",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "medio",
       "tags": [
-        "medio",
-        "consulta"
+        "medio"
       ],
-      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-anuncia-tomada-de-subsidios-com-foco-na-modernizacao-do-sistema-nacional-de-informacoes-sobre-seguranca-de-barragens",
-      "desc": "Notícias SANEAMENTO ANA anuncia tomada de subsídios com foco na modernização do Sistema Nacional de Informações sobre Segurança de Barragens Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 23/11/2026 18h27 Atualizado em 24/11/2026 11h01 No Diário Oficial da União desta segunda-feira, 23 de novembro, a Agência Nacional de Águas e Saneamento Básico (ANA) publicou o Aviso de Tomada de Subsídios nº 06/2026 . Esse processo de participação social tem como objetivo coletar sugestões da sociedade para o desenvolvimento da nova versão do Sistema Nacional de Informações sobre Segurança de Barragens (SNISB) . As contribuições devem ser enviadas via Sistema de Participação Social na"
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-lanca-amanha-4-relatorio-sobre-a-situacao-dos-recursos-hidricos-no-brasil",
+      "desc": "Notícias ANA lança amanhã (4) relatório sobre a situação dos recursos hídricos no Brasil Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 14h26 Nesta sexta-feira, 4 de dezembro, a Agência Nacional de Águas e Saneamento Básico (ANA) lançará o Conjuntura dos Recursos Hídricos no Brasil 2026 – Informe Anual. O evento acontecerá das 14h30 às 16h, com transmissão ao vivo pelo canal da ANA no YouTube . Referência para o acompanhamento da situação das águas no País, a publicação atualiza dados e indicadores sobre a disponibilidade, a qualidade, os usos, a gestão e a regulação dos recursos hídricos brasileiros. O Informe Anual 2026 é o segundo dos quatro documentos que"
     },
     {
       "titulo": "DOU — Página verificada sem atos relevantes hoje.",
       "orgao": "DOU",
       "tema": "Publicações Oficiais Federais",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -418,7 +432,7 @@
       "titulo": "DOE-AM — Verificado hoje sem atos relevantes",
       "orgao": "DOE-AM",
       "tema": "Atos Oficiais Estaduais",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -431,7 +445,7 @@
       "titulo": "Consultar minhas solicitações de ouvidoria",
       "orgao": "ANEEL",
       "tema": "Energia Elétrica",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -440,60 +454,35 @@
       "desc": "Consultar minhas solicitações de ouvidoria"
     },
     {
-      "titulo": "ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos",
+      "titulo": "Combate ao desvio de metanol é tema de workshop da ANP",
       "orgao": "ANP",
       "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-cria-novo-canal-de-comunicacao-para-agentes-regulados-sobre-nao-conformidades-em-produtos",
-      "desc": "Notícias ANP cria novo canal de comunicação para agentes regulados sobre não conformidades em produtos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 01/12/2026 17h45 A ANP disponibilizou, em seu site , um novo canal de comunicação para que agentes econômicos informem à Agência sobre não conformidades em produtos por ela regulados (como combustíveis e biocombustíveis). Até então, essas comunicações eram feitas por e-mail e, com o novo canal, serão enviadas por formulário próprio. A ferramenta se destina, principalmente, aos distribuidores e terminais que adquirem os combustíveis dos produtores e às empresas de inspeção da qualidade que analisam os produtos importados. A"
-    },
-    {
-      "titulo": "ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026",
-      "orgao": "ANP",
-      "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo",
-        "gas"
-      ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-divulga-dados-consolidados-da-producao-de-petroleo-e-gas-em-outubro-de-2026",
-      "desc": "Notícias ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 01/12/2026 16h19 Em outubro de 2026, o Brasil produziu 5,791milhões de barris de óleo equivalente por dia (boe/d) de petróleo e gás natural. Os dados foram divulgados hoje (1/12) pela ANP no Boletim Mensal da Produção de Petróleo e Gás Natural . Com relação ao petróleo, foram extraídos 4,488 milhões de barris por dia (bbl/d), um decréscimo de 4,7% na comparação com o mês anterior e um aumento de 11,4% em relação ao mesmo mês de 2025. A produção de gás natural em outubro foi de 207,05 milhões de metros cúbicos por dia (m³/d). Houve queda"
-    },
-    {
-      "titulo": "Vencedores do Prêmio ANP de Inovação Tecnológica 2026 serão conhecidos em 3/12",
-      "orgao": "ANP",
-      "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
-      "impacto": "baixo",
-      "tags": [
-        "baixo"
-      ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/vencedores-do-premio-anp-de-inovacao-tecnologica-2026-serao-conhecidos-em-3-12",
-      "desc": "Notícias Tecnologia e Inovação Vencedores do Prêmio ANP de Inovação Tecnológica 2026 serão conhecidos em 3/12 Cerimônia de premiação será transmitida ao vivo pelo canal da ANP no YouTube, a partir das 17h. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 30/11/2026 10h48 A ANP realizará, em 3/12, a cerimônia de entrega do Prêmio ANP de Inovação Tecnológica 2026. O evento terá transmissão ao vivo pelo canal da Agência no YouTube , a partir das 17h. No evento, serão conhecidos os vencedores das cinco categorias de projetos que utilizam recursos da Cláusula de Pesquisa, Desenvolvimento e Inovação (PD&I), três de trabalhos do Programa de Formação de Recursos Humanos da ANP (P"
-    },
-    {
-      "titulo": "ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato",
-      "orgao": "ANP",
-      "tema": "Gás Natural / Petróleo",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
         "energia"
       ],
-      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-estudos-geologicos-e-economicos-do-bloco-sudeste-de-gato-do-mato",
-      "desc": "Notícias Oferta Permanente ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato Área está localizada na Bacia de Santos e será submetida à apreciação do Ministério de Minas e Energia. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 27/11/2026 16h08 A Diretoria da ANP aprovou hoje (27/11) os estudos geológicos e econômicos relativos ao bloco exploratório de Sudeste de Gato do Mato, na Bacia de Santos, para possível futura inclusão na Oferta Permanente de Partilha, como parte do Calendário Estratégico Unificado de Avaliações Geológica e Econômica (2026-2027) . A documentação sobre o bloco será encaminhada para apreciação do Ministério de Minas e Ener"
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/combate-ao-desvio-de-metanol-e-tema-de-workshop-da-anp",
+      "desc": "Notícias Combate ao desvio de metanol é tema de workshop da ANP Encontro reuniu agentes regulados para troca de experiências e estudos de caso Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 10h32 A ANP realizou ontem (3/12) o Workshop sobre Metanol . O encontro virtual reuniu produtores de biodiesel e representantes de entidades setoriais para apresentar experiências, estudos de caso e iniciativas relevantes no setor, com foco no combate ao desvio de metanol. Na abertura, o superintendente-adjunto de Distribuição e Logística (SDL), Rômulo Prejioni Hansen, destacou a importância de manter um diálogo constante com os agentes econômicos, a fim de inibir o desvio"
+    },
+    {
+      "titulo": "Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conheca-os-vencedores-do-premio-anp-de-inovacao-tecnologica-2026",
+      "desc": "Notícias Prêmio ANP Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026 Cerimônia de premiação aconteceu no Rio de Janeiro e gravação pode ser vista no YouTube. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 20h04 A ANP realizou hoje (3/12), no Rio de Janeiro, a cerimônia de entrega da edição 2026 do Prêmio ANP de Inovação Tecnológica. O evento teve transmissão ao vivo pelo canal da ANP no YouTube . O Diretor-Geral da Agência, Artur Watt, realizou a abertura da cerimônia e a Diretora substituta Amanda Gondim falou no encerramento. Eles e os demais Diretores da ANP - Symone Araújo, Pietro Mendes e o Diretor substituto Julio Nishida - fizeram as en"
     },
     {
       "titulo": "CCEE — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "CCEE",
       "tema": "Comercialização de Energia",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -505,7 +494,7 @@
       "titulo": "ONS — Página verificada sem atos relevantes hoje.",
       "orgao": "ONS",
       "tema": "Operação do Sistema",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -517,7 +506,7 @@
       "titulo": "Petrobras — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Petrobras",
       "tema": "Petróleo e Gás",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -529,7 +518,7 @@
       "titulo": "TAG — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "TAG",
       "tema": "Transporte de Gás",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -541,7 +530,7 @@
       "titulo": "SEPcD participa da Ouvidoria Cidadã e oferece serviços gratuitos para pessoas com deficiência em Manaus",
       "orgao": "ARSEPAM",
       "tema": "Regulação Estadual / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -553,7 +542,7 @@
       "titulo": "Semig nas Escolas encerra atividades de 2026 com edição para estudantes da Escola Estadual Nossa Senhora Aparecida",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -567,7 +556,7 @@
       "titulo": "Semig destaca potencial do Amazonas para Data Centers durante a 3ª edição do Amazônia Solar Business",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -581,7 +570,7 @@
       "titulo": "Semig garante mais comodidade ao público com lounges e pontos de recarga em Parintins",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -595,7 +584,7 @@
       "titulo": "Festival de Parintins 2026: Experiência de realidade virtual é destaque no estande da Semig no Turistódromo",
       "orgao": "SEMIG",
       "tema": "Política Energética / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo",
@@ -609,7 +598,7 @@
       "titulo": "Secretário da Fazenda recebe Título de Cidadão do Amazonas",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -621,7 +610,7 @@
       "titulo": "Conselho de Recursos Fiscais da Sefaz-AM celebra 70 anos com debate sobre justiça fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -633,7 +622,7 @@
       "titulo": "70 Anos do Conselho de Recursos Fiscais",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -645,7 +634,7 @@
       "titulo": "Escola de Manaus representa o Amazonas em premiação nacional de Educação Fiscal",
       "orgao": "SEFAZ-AM",
       "tema": "Tributação / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -657,7 +646,7 @@
       "titulo": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã.",
       "orgao": "Seinfra-AM",
       "tema": "Infraestrutura / AM",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -666,22 +655,46 @@
       "desc": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã."
     },
     {
-      "titulo": "Ganhadores do 9º sorteio da Nota Premiada Manaus 2026 recebem premiações",
+      "titulo": "Prefeito Renato Junior dá posse ao novo presidente da Junta de Serviço Militar e destaca oportunidades para a juventude de Manaus",
       "orgao": "Prefeitura Manaus",
       "tema": "Gestão Municipal",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
       ],
-      "url": "https://www.manaus.am.gov.br/noticia/campanha/ganhadores-do-9o-sorteio-da-nota-premiada-manaus-2026/",
-      "desc": "Campanha Prefeitura de Manaus encerra ações do Novembro Azul com programação de saúde, homenagens e cultura"
+      "url": "https://www.manaus.am.gov.br/noticia/integracao/novo-presidente-da-junta-de-servico-militar/",
+      "desc": "Integração Defesa Civil de Manaus destaca importância do planejamento preventivo durante encontro sobre a cheia de 2027"
+    },
+    {
+      "titulo": "Prefeito Renato Junior destaca ampliação da autonomia de Manaus no abastecimento de oxigênio durante inauguração de indústria",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/investimento/rascunho-automatico-prefeito-renato-junior-destaca-ampliacao-da-autonomia-de-manaus-no-abastecimento-de-oxigenio/",
+      "desc": "Investimento Prefeito Renato Junior anuncia construção de novo complexo esportivo no bairro Colônia Santo Antônio e amplia áreas de esporte e lazer para os moradores da região"
+    },
+    {
+      "titulo": "Semsa Manaus alerta para a necessidade de atualização vacinal para matrículas na rede de ensino",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/saude/atualizacao-vacinal-para-matriculas-na-rede-de-ensino/",
+      "desc": "Saúde Médicos da Prefeitura de Manaus participam de treinamento para oferta da insulina Glargina na rede básica"
     },
     {
       "titulo": "Prefeito Renato Junior sanciona lei aguardada há 25 anos que garante subsídio de até R$ 3 milhões mensais para o transporte complementar de Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -693,7 +706,7 @@
       "titulo": "Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -705,7 +718,7 @@
       "titulo": "Prefeitura de Manaus realiza ação educativa sobre nova opção de tráfego na Djalma Batista",
       "orgao": "IMMU",
       "tema": "Mobilidade Urbana",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -717,7 +730,7 @@
       "titulo": "Prefeito Renato Junior anuncia 60% de execução das obras da primeira rua gastronômica de Manaus e destaca resgate de pedras históricas",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
@@ -729,7 +742,7 @@
       "titulo": "Prefeito Renato Junior celebra Teatro Amazonas como Patrimônio Mundial da Unesco e destaca reconhecimento do espaço mais democrático para o acesso à cultura",
       "orgao": "Implurb",
       "tema": "Planejamento Urbano",
-      "data": "03/12/2026",
+      "data": "04/12/2026",
       "impacto": "baixo",
       "tags": [
         "baixo"
