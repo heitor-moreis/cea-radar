@@ -1,8 +1,8 @@
 {
  "versao": 2,
- "ultima_coleta": "05/12/2026 01:05",
+ "ultima_coleta": "05/12/2026 01:10",
  "mes_ano": "Dez/2026",
- "total": 79,
+ "total": 72,
  "fontes": 20,
  "fontes_ok": 19,
  "fontes_com_falha": [
@@ -16,9 +16,9 @@
    "critica": true,
    "itens_lidos": 0,
    "relevantes": 0,
-   "erro": "HTTP 404 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)",
+   "erro": "HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)",
    "ultima_ok": null,
-   "falhas_seguidas": 1,
+   "falhas_seguidas": 2,
    "via": null
   },
   "DOE-AM": {
@@ -27,9 +27,9 @@
    "tema": "Atos Oficiais Estaduais",
    "critica": true,
    "itens_lidos": 527,
-   "relevantes": 4,
+   "relevantes": 2,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -41,7 +41,7 @@
    "itens_lidos": 25,
    "relevantes": 16,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -53,7 +53,7 @@
    "itens_lidos": 30,
    "relevantes": 10,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -65,7 +65,7 @@
    "itens_lidos": 31,
    "relevantes": 6,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -77,7 +77,7 @@
    "itens_lidos": 30,
    "relevantes": 12,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -89,7 +89,7 @@
    "itens_lidos": 30,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -101,7 +101,7 @@
    "itens_lidos": 30,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -113,7 +113,7 @@
    "itens_lidos": 48,
    "relevantes": 8,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -123,9 +123,9 @@
    "tema": "Operação do Sistema",
    "critica": false,
    "itens_lidos": 14,
-   "relevantes": 9,
+   "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -137,7 +137,7 @@
    "itens_lidos": 62,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -149,7 +149,7 @@
    "itens_lidos": 1,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -161,7 +161,7 @@
    "itens_lidos": 9,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -173,7 +173,7 @@
    "itens_lidos": 20,
    "relevantes": 10,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -183,9 +183,9 @@
    "tema": "Regulação Estadual / AM",
    "critica": true,
    "itens_lidos": 5,
-   "relevantes": 2,
+   "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -195,9 +195,9 @@
    "tema": "Regulação Estadual / AM",
    "critica": true,
    "itens_lidos": 139,
-   "relevantes": 3,
+   "relevantes": 2,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -209,7 +209,7 @@
    "itens_lidos": 10,
    "relevantes": 3,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -221,7 +221,7 @@
    "itens_lidos": 10,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -233,7 +233,7 @@
    "itens_lidos": 1,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -245,20 +245,20 @@
    "itens_lidos": 15,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 01:01",
+   "ultima_ok": "05/12/2026 01:06",
    "falhas_seguidas": 0,
    "via": null
   }
  },
  "stats": {
-  "critico": 10,
-  "alto": 23,
-  "medio": 26,
-  "baixo": 20,
-  "consultas_abertas": 10,
-  "prazos_ativos": 12,
-  "prazos_15_dias": 2,
-  "novas_hoje": 79
+  "critico": 6,
+  "alto": 30,
+  "medio": 20,
+  "baixo": 16,
+  "consultas_abertas": 11,
+  "prazos_ativos": 13,
+  "prazos_15_dias": 3,
+  "novas_hoje": 72
  },
  "por_orgao": {
   "ANEEL": 16,
@@ -267,13 +267,13 @@
   "Cigás": 10,
   "CCEE": 7,
   "ANP — Consultas": 6,
-  "DOE-AM": 4,
-  "ONS": 4,
-  "ARSEPAM — Legislação": 3,
   "SEMIG": 3,
-  "ARSEPAM": 2,
+  "DOE-AM": 2,
+  "ARSEPAM — Legislação": 2,
+  "ARSEPAM": 1,
   "SEFAZ-AM": 1,
-  "TAG": 1
+  "TAG": 1,
+  "ONS": 1
  },
  "publicacoes": [
   {
@@ -298,11 +298,12 @@
    "prazo": "17/01/2027",
    "prazo_trecho": "eletrônicos por eles emitidos ou a eles destinados. A consulta terá prazo de 45 dias, encerrando-se em 17/01/2027, e a audiência pública sobre o tema est",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "f5e4c8ff9a82",
-   "titulo": "ANP — Consulta e Audiência Públicas nº 31/2026: Info Consulta e Audiência Públicas nº 31/2026 Dia 12/01 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por Linked",
+   "titulo": "Consulta e Audiência Públicas nº 31/2026 — Obtenção de subsídios sobre a minuta de Resolução que altera a Resolução da ANP nº 948/2023 no que se refere ao tratamento da fidelidade à bandeira por revendedores de combustív",
    "orgao": "ANP — Consultas",
    "tema": "Consultas e Audiências Públicas",
    "data": "04/12/2026",
@@ -323,66 +324,12 @@
    "prazo": "21/12/2026",
    "prazo_trecho": "responsável: Superintendência de Distribuição e Logística Período da Consulta Pública : 07/12/2026 a 21/12/2026 Data da Audiência Pública : 12/01/2027",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "2431d6b9d922",
-   "titulo": "ANP — Consulta e Audiência Públicas nº 30/2026: Info Consulta e Audiência Públicas nº 30/2026 Dia 25/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por Linked",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "gas",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Minuta de resolução",
-    "Prazo para contribuições",
-    "Agenda regulatória"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-30-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 30/2026 Dia 25/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 18h35 Atualizado em 04/12/2026 15h24 Objetivo: Obtenção de subsídios sobre a minuta de resolução que revisa a Resolução ANP nº 806, de 2020, normativo que regulamenta os procedimentos para controle de queima e perda de petróleo e de gás natural, tendo em vista as",
-   "prazo": "01/02/2027",
-   "prazo_trecho": "responsável: Superintendência de Desenvolvimento e Produção Período da Consulta Pública : 04/12/2026 a 01/02/2027 Data da Audiência Pública : 25/02/2027",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "92378a61f5fd",
-   "titulo": "ANP — Consulta e Audiência Públicas nº 29/2026: Info Consulta e Audiência Públicas nº 29/2026 Dia 27/01 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por Linked",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Minuta de resolução",
-    "Prazo para contribuições",
-    "Agenda regulatória"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-29-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 29/2026 Dia 27/01 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 13h39 Atualizado em 03/12/2026 18h12 Objetivo: Obter subsídios e contribuições da sociedade sobre a minuta de resolução que dispõe sobre a autorização a ser concedida pelos agentes regulados para que a ANP acesse, junto aos órgãos fazendários, os documentos fiscai",
-   "prazo": "17/01/2027",
-   "prazo_trecho": "responsável: Superintendência de Defesa da Concorrência (SDC) Período da Consulta Pública: 04/12/2026 a 17/01/2027 (45 dias) Data da Audiência Pública: 27",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "ae40f7a44eff",
-   "titulo": "ANP — Consulta e Audiência Públicas nº 28/2026: Info Consulta e Audiência Públicas nº 28/2026 Dia 17/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por Linked",
+   "titulo": "Consulta e Audiência Públicas nº 28/2026 — obter subsídios sobre a minuta de resolução que estabelece os requisitos de outorga de autorização para instalações de movimentação dos produtos regulados pela ANP",
    "orgao": "ANP — Consultas",
    "tema": "Consultas e Audiências Públicas",
    "data": "03/12/2026",
@@ -407,31 +354,8 @@
    "prazo": "17/01/2027",
    "prazo_trecho": "Superintendência de Infraestrutura e Movimentação (SIM) Período da Consulta Pública: 04/12/2026 a 17/01/2027 Data da Audiência Pública: 17/02/2027 H",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "40948833223e",
-   "titulo": "ANP — Consulta e Audiência Públicas nº 27/2026: Info Consulta e Audiência Públicas nº 27/2026 Dia 02/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por Linked",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "consulta"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Prazo para contribuições"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-27-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 27/2026 Dia 02/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 11h59 Assunto: Atualização dos modelos de seguro garantia adotados nos editais de licitações da Oferta Permanente de Concessão e da Oferta Permanente de Partilha de Produção, em decorrência da entrada em vigor da Lei nº 15.040/2024. Programação O processo de consu",
-   "prazo": "18/01/2027",
-   "prazo_trecho": "Unidade responsável: Superintendência de Promoção de Licitações Período da consulta pública: 4/12/2026 a 18/1/2027 Data da audiência pública: 2/2/2027 Hor",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "5d5d939e4a11",
@@ -456,7 +380,8 @@
    "prazo": "28/02/2027",
    "prazo_trecho": "aprimorar o Banco de Preços de Referência da ANEEL. Período de contribuições vai de 3 de dezembro de 2026 a 28 de fevereiro de 2027. As contribuições serão recebidas do di",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "a1cd8cda2631",
@@ -483,33 +408,8 @@
    "prazo": "03/03/2027",
    "prazo_trecho": "caráter obrigatório; As contribuições para a consulta pública podem ser enviadas de 3 de dezembro de 2026 a 3 de março de 2027, na modalidade intercâmbio documental,",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "efe60690b943",
-   "titulo": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "energia",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Sistema isolado",
-    "CDE"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
-   "desc": "Cerca de 2,7 milhões de famílias beneficiárias da Tarifa Social precisam ajustar a titularidade da conta de luz ou o endereço para continuar a receber o desconto",
-   "prazo": "31/12/2026",
-   "prazo_trecho": "Elétrica ganharam quatro meses para regularizar o cadastro. O prazo de regularização, que terminaria em 31 de dezembro, foi estendido até 30 de abril de 2027",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "12d59f23dfb8",
@@ -532,7 +432,8 @@
    "prazo": "25/01/2027",
    "prazo_trecho": "denado pelo MME, em reunião marcada para 4 de dezembro de 2026. O comitê terá o prazo de 60 dias para aprovar o planejamento financeiro. Com a aprovação, a ANEEL autoriza o recolhimento dos recursos e",
    "prazo_estimado": true,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "4b76cb280cdb",
@@ -556,7 +457,31 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "79000f7a9858",
+   "titulo": "ANP fiscaliza mercado de abastecimento em 14 estados brasileiros",
+   "orgao": "ANP",
+   "tema": "Gás Natural / Petróleo",
+   "data": "04/12/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "seguranca"
+   ],
+   "palavras": [
+    "Auto de infração"
+   ],
+   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fiscaliza-mercado-de-abastecimento-em-14-estados-brasileiros",
+   "desc": "Foram verificados o fornecimento correto e a qualidade dos combustíveis, dentre outras normas da Agência.",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "441e6463d450",
@@ -580,7 +505,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "1552a9aa4a38",
@@ -604,7 +530,8 @@
    "prazo": "11/12/2026",
    "prazo_trecho": "da Conceição, cruzamento com a Rua Santa Ana, bairro Cidade de Deus, zona Leste de Manaus Período: 9 a 11 de dezembro Horário: das 21h às 5h Atendimento à po",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "66f4b6834e34",
@@ -627,7 +554,90 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "2431d6b9d922",
+   "titulo": "Consulta e Audiência Públicas nº 30/2026",
+   "orgao": "ANP — Consultas",
+   "tema": "Consultas e Audiências Públicas",
+   "data": "03/12/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "gas",
+    "consulta",
+    "tarifa"
+   ],
+   "palavras": [
+    "Consulta pública",
+    "Audiência pública",
+    "Minuta de resolução",
+    "Prazo para contribuições",
+    "Agenda regulatória"
+   ],
+   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-30-2026",
+   "desc": "Info Consulta e Audiência Públicas nº 30/2026 Dia 25/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 18h35 Atualizado em 04/12/2026 15h24 Objetivo: Obtenção de subsídios sobre a minuta de resolução que revisa a Resolução ANP nº 806, de 2020, normativo que regulamenta os procedimentos para controle de queima e perda de petróleo e de gás natural, tendo em vista as",
+   "prazo": "01/02/2027",
+   "prazo_trecho": "responsável: Superintendência de Desenvolvimento e Produção Período da Consulta Pública : 04/12/2026 a 01/02/2027 Data da Audiência Pública : 25/02/2027",
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "92378a61f5fd",
+   "titulo": "Consulta e Audiência Públicas nº 29/2026",
+   "orgao": "ANP — Consultas",
+   "tema": "Consultas e Audiências Públicas",
+   "data": "03/12/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "consulta",
+    "tarifa"
+   ],
+   "palavras": [
+    "Consulta pública",
+    "Audiência pública",
+    "Minuta de resolução",
+    "Prazo para contribuições",
+    "Agenda regulatória"
+   ],
+   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-29-2026",
+   "desc": "Info Consulta e Audiência Públicas nº 29/2026 Dia 27/01 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 13h39 Atualizado em 03/12/2026 18h12 Objetivo: Obter subsídios e contribuições da sociedade sobre a minuta de resolução que dispõe sobre a autorização a ser concedida pelos agentes regulados para que a ANP acesse, junto aos órgãos fazendários, os documentos fiscai",
+   "prazo": "17/01/2027",
+   "prazo_trecho": "responsável: Superintendência de Defesa da Concorrência (SDC) Período da Consulta Pública: 04/12/2026 a 17/01/2027 (45 dias) Data da Audiência Pública: 27",
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "40948833223e",
+   "titulo": "Consulta e Audiência Públicas nº 27/2026",
+   "orgao": "ANP — Consultas",
+   "tema": "Consultas e Audiências Públicas",
+   "data": "03/12/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "consulta"
+   ],
+   "palavras": [
+    "Consulta pública",
+    "Audiência pública",
+    "Prazo para contribuições"
+   ],
+   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-27-2026",
+   "desc": "Info Consulta e Audiência Públicas nº 27/2026 Dia 02/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 11h59 Assunto: Atualização dos modelos de seguro garantia adotados nos editais de licitações da Oferta Permanente de Concessão e da Oferta Permanente de Partilha de Produção, em decorrência da entrada em vigor da Lei nº 15.040/2024. Programação O processo de consu",
+   "prazo": "18/01/2027",
+   "prazo_trecho": "Unidade responsável: Superintendência de Promoção de Licitações Período da consulta pública: 4/12/2026 a 18/1/2027 Data da audiência pública: 2/2/2027 Hor",
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "7698e88f5001",
@@ -651,7 +661,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "6ed1269ef4b6",
@@ -675,7 +686,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "43d365dc45a0",
@@ -704,7 +716,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "2de3ad255ff4",
@@ -726,7 +739,8 @@
    "prazo": "11/12/2026",
    "prazo_trecho": "ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regula",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "47c8d5c514f0",
@@ -748,10 +762,11 @@
    ],
    "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/leilao-inedito-de-baterias-contrata-para-modernizar-o-setor-eletrico",
    "desc": "Com regras de conteúdo nacional certificadas pelo BNDES, o certame integra o Novo PAC. A tecnologia amplia o aproveitamento de fontes renováveis a partir de 2028",
-   "prazo": "02/12/2026",
-   "prazo_trecho": "de fontes renováveis a partir de 2028. O Ministério de Minas e Energia (MME) promoveu, nesta quarta-feira (2/12), o primeiro Leilão de Reserva de Capac",
+   "prazo": null,
+   "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "fa7e289c0408",
@@ -773,7 +788,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
@@ -797,7 +813,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
@@ -821,7 +838,35 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "efe60690b943",
+   "titulo": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro",
+   "orgao": "ANEEL",
+   "tema": "Energia Elétrica",
+   "data": "01/12/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "energia",
+    "consulta",
+    "tarifa"
+   ],
+   "palavras": [
+    "Consulta pública",
+    "Sistema isolado",
+    "CDE"
+   ],
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
+   "desc": "Cerca de 2,7 milhões de famílias beneficiárias da Tarifa Social precisam ajustar a titularidade da conta de luz ou o endereço para continuar a receber o desconto",
+   "prazo": "31/12/2026",
+   "prazo_trecho": "Elétrica ganharam quatro meses para regularizar o cadastro. O prazo de regularização, que terminaria em 31 de dezembro, foi estendido até 30 de abril de 2027",
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "eca0a80f26d2",
@@ -846,7 +891,33 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "62a1082271fa",
+   "titulo": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país",
+   "orgao": "MME",
+   "tema": "Política Energética",
+   "data": "01/12/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "energia",
+    "seguranca"
+   ],
+   "palavras": [
+    "Leilão de energia",
+    "Segurança operacional"
+   ],
+   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-investimento-de-r-234-milhoes-nova-linha-de-transmissao-fortalece-infraestrutura-eletrica-no-norte-do-pais",
+   "desc": "Empreendimento em Manaus foi concluído com 11 meses de antecedência e mobilizou cerca de 250 postos de trabalho diretos e indiretos",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "a3b0da518974",
@@ -874,7 +945,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "560c766de9f7",
@@ -900,7 +972,62 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "b91051b1e9b7",
+   "titulo": "Consulta e Audiência Públicas nº 26/2026",
+   "orgao": "ANP — Consultas",
+   "tema": "Consultas e Audiências Públicas",
+   "data": "30/11/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "gas",
+    "consulta"
+   ],
+   "palavras": [
+    "Consulta pública",
+    "Audiência pública",
+    "Proposta de resolução",
+    "Minuta de resolução",
+    "Prazo para contribuições"
+   ],
+   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-26-2026",
+   "desc": "Info Consulta e Audiência Públicas nº 26/2026 Dia 30/11 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 30/11/2026 11h37 Atualizado em 30/11/2026 11h43 Proposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção, nos termos previstos na Lei nº 15.075, de 26 de dezembro de 2024, e pa",
+   "prazo": "15/12/2026",
+   "prazo_trecho": "Unidade responsável : Superintendência de Conteúdo Local Período da consulta pública: 01/12/2026 a 15/12/2026 Data da audiência pública : 21/12/2026",
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "2e67d833246b",
+   "titulo": "Novas instalações do setor elétrico ampliam oferta de energia e reforçam segurança do abastecimento",
+   "orgao": "MME",
+   "tema": "Política Energética",
+   "data": "30/11/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "energia"
+   ],
+   "palavras": [
+    "Geração termelétrica",
+    "Usina termelétrica",
+    "Leilão de energia",
+    "Reserva de capacidade"
+   ],
+   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/novas-instalacoes-do-setor-eletrico-ampliam-oferta-de-energia-e-reforcam-seguranca-do-abastecimento",
+   "desc": "Entre julho e outubro de 2026, Brasil acrescentou 2.476 MW à capacidade de geração e 1.763 quilômetros à rede de transmissão",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "e7c189679c50",
@@ -925,7 +1052,32 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
+  },
+  {
+   "id": "291bb89865be",
+   "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
+   "orgao": "ANP",
+   "tema": "Gás Natural / Petróleo",
+   "data": "27/11/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "tags": [
+    "alto",
+    "ambiental",
+    "seguranca"
+   ],
+   "palavras": [
+    "Auto de infração"
+   ],
+   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-apreende-5-milhoes-de-litros-de-combustiveis-em-goias",
+   "desc": "Ação aconteceu no município de Senador Canedo, em uma distribuidora de combustíveis que não tinha autorização para funcionamento.",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "6b868e9dab32",
@@ -948,7 +1100,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "9703dbf9d726",
@@ -975,7 +1128,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "f9974a5201c8",
@@ -998,46 +1152,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
-  },
-  {
-   "id": "5ab7de245f3f",
-   "titulo": "Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência",
-   "orgao": "ARSEPAM",
-   "tema": "Regulação Estadual / AM",
-   "data": "04/11/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto"
-   ],
-   "palavras": [],
-   "url": "https://www.arsepam.am.gov.br/arsepam-atualiza-regras-do-passe-legal-intermunicipal-para-pessoas-com-deficiencia/",
-   "desc": "Resolução autoriza normas do benefício no transporte rodoviário e hidroviário e estabelece prazo para adaptação das empresas Pessoas com Deficiência (PcD) que utilizam o transporte intermunicipal no Amazonas passam a contar com regras atualizadas para o Passe Legal Intermunicipal. A Resolução nº 007/2026, publicada no Diário Oficial do Estado, em 29 de outubro, autoriza as […]",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
-  },
-  {
-   "id": "7d26cfc3d48e",
-   "titulo": "ARSEPAM — RESOLUÇÃO Nº 007/2026 – CERCON/ARSEPAM – Dispõe sobre o Passe Legal Intermunicipal no serviço público de transporte coletivo rodoviário e hidroviário intermunicipal de passageiros no Estado do Amazona",
-   "orgao": "ARSEPAM — Legislação",
-   "tema": "Regulação Estadual / AM",
-   "data": "01/11/2026",
-   "data_estimada": true,
-   "impacto": "alto",
-   "tags": [
-    "alto"
-   ],
-   "palavras": [],
-   "url": "https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/RESOLUCAO-No-007-2026-CERCON-ARSEPAM.pdf",
-   "desc": "RESOLUÇÃO Nº 007/2026 – CERCON/ARSEPAM – Dispõe sobre o Passe Legal Intermunicipal no serviço público de transporte coletivo rodoviário e hidroviário intermunicipal de passageiros no Estado do Amazonas.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
-   "tipo": "Legislação"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "3f9bc43dcbab",
@@ -1059,7 +1175,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3,
    "tipo": "Legislação"
   },
   {
@@ -1074,36 +1191,17 @@
     "alto",
     "tarifa"
    ],
-   "palavras": [],
+   "palavras": [
+    "Reajuste tarifário"
+   ],
    "url": "https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/RESOLUCAO-No-008-2026-CERCON-ARSEPAM.pdf",
    "desc": "RESOLUÇÃO Nº 008/2026 – CERCON/ARSEPAM – Dispõe sobre o reajuste das tarifas do Serviço Regular do Transporte Rodoviário Intermunicipal Coletivo de Passageiros do Estado do Amazonas.",
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3,
    "tipo": "Legislação"
-  },
-  {
-   "id": "79000f7a9858",
-   "titulo": "ANP fiscaliza mercado de abastecimento em 14 estados brasileiros",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "seguranca"
-   ],
-   "palavras": [
-    "Auto de infração"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fiscaliza-mercado-de-abastecimento-em-14-estados-brasileiros",
-   "desc": "Foram verificados o fornecimento correto e a qualidade dos combustíveis, dentre outras normas da Agência.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
   },
   {
    "id": "5ba8f5d1d38b",
@@ -1125,7 +1223,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "b694e9ab4478",
@@ -1146,7 +1245,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "402670c8fe8d",
@@ -1172,7 +1272,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "e64ce69283d1",
@@ -1197,7 +1298,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "5f09616a4351",
@@ -1222,7 +1324,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "7c349c201356",
@@ -1246,7 +1349,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "3131be11b625",
@@ -1266,7 +1370,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "6327b99e5d26",
@@ -1288,10 +1393,11 @@
    ],
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-aprova-sistematica-de-rateio-do-custo-e-de-geracao-das-usinas-angra-1-e-angra-2",
    "desc": "Proposta recebeu 201 contribuições na Consulta Pública nº37/2025",
-   "prazo": "01/12/2026",
-   "prazo_trecho": "recebeu 201 contribuições na Consulta Pública nº37/2025. Em reunião pública de diretoria nesta terça-feira (1º/12), a Agência Nacional de Energia Elétric",
+   "prazo": null,
+   "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "85fe78bdd0b5",
@@ -1318,127 +1424,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "62a1082271fa",
-   "titulo": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "seguranca"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Segurança operacional"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-investimento-de-r-234-milhoes-nova-linha-de-transmissao-fortalece-infraestrutura-eletrica-no-norte-do-pais",
-   "desc": "Empreendimento em Manaus foi concluído com 11 meses de antecedência e mobilizou cerca de 250 postos de trabalho diretos e indiretos",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
-  },
-  {
-   "id": "8bce9d5653f9",
-   "titulo": "DOE-AM nº 35835 — PORTARIA Nº 101/2026 - CORR/CSC.",
-   "orgao": "DOE-AM",
-   "tema": "Atos Oficiais Estaduais",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "seguranca"
-   ],
-   "palavras": [
-    "Auto de infração"
-   ],
-   "url": "https://diario.imprensaoficial.am.gov.br/portal/visualizacoes/pdf/18289/#e:18289&ato=PORTARIA%20N%C2%BA%20101/2026%20-%20CORR/CSC.",
-   "desc": "O CORREGEDOR DO CENTRO DE SERVIÇOS COMPARTILHADOS no uso de suas atribuições e competências consubstanciadas na Portaria nº 193/2023- GP/CSC e no Art. 4º do Anexo I do Decreto n. 43.973, de 01 de junho de 2021, e, CONSIDERANDO a Nota Técnica exarada no processo 01.01.013102.010965/2024-42 SIGED/CSC, que apurou a conduta da empresa X BRASIL LTDA, CNPJ nº 22.646.044/0001-26; RESOLVE REVER A PENALIDADE aplicada por meio da PORTARIA Nº 99/2026 - CORR/CSC, com a consequente retirada da sanção de impe",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "c996bc72e8bb",
-   "titulo": "DOE-AM nº 35835 — EDITAL DE NOTIFICAÇÃO DE IMPOSIÇÃO DE",
-   "orgao": "DOE-AM",
-   "tema": "Atos Oficiais Estaduais",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "seguranca"
-   ],
-   "palavras": [
-    "Auto de infração"
-   ],
-   "url": "https://diario.imprensaoficial.am.gov.br/portal/visualizacoes/pdf/18289/#e:18289&ato=EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20DE%20IMPOSI%C3%87%C3%83O%20DE",
-   "desc": "PENALIDADE DE MULTA Nº 049/2026 - DETRAN/AM O DIRETOR-PRESIDENTE DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DO AMAZONAS - DETRAN/AM, no uso de suas atribuições legais, com fundamento no art. 282 da Lei Federal nº 9.503/1997 - Código de Trânsito Brasileiro - CTB e no art. 14 da Resolução CONTRAN nº 918/2022, tendo sido esgotadas as tentativas de notificação por meio postal ou pessoal, NOTIFICA os proprietários e/ou infratores dos veículos relacionados na íntegra do Edital nº 049/2026 acerca da imposiçã",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "b91051b1e9b7",
-   "titulo": "ANP — Consulta e Audiência Públicas nº 26/2026: Info Consulta e Audiência Públicas nº 26/2026 Dia 30/11 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por Linked",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "gas",
-    "consulta"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Proposta de resolução",
-    "Minuta de resolução",
-    "Prazo para contribuições"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-26-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 26/2026 Dia 30/11 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 30/11/2026 11h37 Atualizado em 30/11/2026 11h43 Proposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção, nos termos previstos na Lei nº 15.075, de 26 de dezembro de 2024, e pa",
-   "prazo": "30/11/2026",
-   "prazo_trecho": "— Consulta e Audiência Públicas nº 26/2026: Info Consulta e Audiência Públicas nº 26/2026 Dia 30/11 Compartilhe: Compartilhe por Facebook C",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "2e67d833246b",
-   "titulo": "Novas instalações do setor elétrico ampliam oferta de energia e reforçam segurança do abastecimento",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia"
-   ],
-   "palavras": [
-    "Geração termelétrica",
-    "Usina termelétrica",
-    "Leilão de energia",
-    "Reserva de capacidade"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/novas-instalacoes-do-setor-eletrico-ampliam-oferta-de-energia-e-reforcam-seguranca-do-abastecimento",
-   "desc": "Entre julho e outubro de 2026, Brasil acrescentou 2.476 MW à capacidade de geração e 1.763 quilômetros à rede de transmissão",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "0a179f65c052",
@@ -1461,30 +1448,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
-  },
-  {
-   "id": "291bb89865be",
-   "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "ambiental",
-    "seguranca"
-   ],
-   "palavras": [
-    "Auto de infração"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-apreende-5-milhoes-de-litros-de-combustiveis-em-goias",
-   "desc": "Ação aconteceu no município de Senador Canedo, em uma distribuidora de combustíveis que não tinha autorização para funcionamento.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "068320e1db20",
@@ -1509,7 +1474,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "317a7ec37285",
@@ -1533,7 +1499,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "10ff452d1aa1",
@@ -1558,7 +1525,32 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
+  },
+  {
+   "id": "3d335669d825",
+   "titulo": "ANEEL debate melhorias no fornecimento de energia elétrica no Amazonas",
+   "orgao": "ANEEL",
+   "tema": "Energia Elétrica",
+   "data": "25/11/2026",
+   "data_estimada": false,
+   "impacto": "medio",
+   "tags": [
+    "medio",
+    "energia",
+    "consulta"
+   ],
+   "palavras": [
+    "Audiência pública"
+   ],
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-debate-melhorias-no-fornecimento-de-energia-eletrica-no-amazonas",
+   "desc": "Audiência pública em Manaus reuniu 52 participantes para qualidade do serviço",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "3c2195f978c6",
@@ -1583,7 +1575,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "27cbc4357493",
@@ -1610,7 +1603,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "06215ab6e180",
@@ -1633,7 +1627,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "b0a520b2db69",
@@ -1660,7 +1655,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "f3755f95a77b",
@@ -1684,7 +1680,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "482e71e00b56",
@@ -1709,7 +1706,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   },
   {
    "id": "6905b5082101",
@@ -1729,7 +1727,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "cb832e45aa26",
@@ -1755,7 +1754,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "057acd54e7dd",
@@ -1775,28 +1775,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
-   "via": "Google Notícias"
-  },
-  {
-   "id": "bc9227bed2bc",
-   "titulo": "Operador Nacional do Sistema Elétrico - ONS",
-   "orgao": "ONS",
-   "tema": "Operação do Sistema",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16cDFsMlVyY3FTTGRVQ3hwQndUU0s0a3ROY3RBa2Z5THZlN2lhT0FHZEdsOGVUY1M3X0Fod1NxbS1Nb2ZRQ3paV0RUMnVheXF6VG13Y01pSmJyVzlhNl9UWkVxeXFmbVJFWmpUdg?oc=5",
-   "desc": "Operador Nacional do Sistema Elétrico ONS - Operador Nacional do Sistema Elétrico",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
@@ -1819,7 +1799,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "8fefa3079c96",
@@ -1841,7 +1822,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
@@ -1862,7 +1844,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
@@ -1884,10 +1867,11 @@
    ],
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reajuste-das-tarifas-da-equatorial-piaui",
    "desc": "Novos índices entram em vigor a partir desta quarta-feira (2/12)",
-   "prazo": "01/12/2026",
-   "prazo_trecho": "em vigor na quarta-feira (2/12): Agência Nacional de Energia Elétrica (ANEEL) aprovou, nesta terça-feira (1º/12), o reajuste tarifário anual da Equator",
+   "prazo": "02/12/2026",
+   "prazo_trecho": "aprova reajuste das tarifas da Equatorial Piauí. Novos índices entram em vigor a partir desta quarta-feira (2/12). Confira os índices que entram em vigo",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "e2ffb70a0cc9",
@@ -1907,7 +1891,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "65bab7d89d8e",
@@ -1927,28 +1912,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
-   "via": "Google Notícias"
-  },
-  {
-   "id": "b7d146fe0c88",
-   "titulo": "Carga Própria de Energia - ONS - ONS",
-   "orgao": "ONS",
-   "tema": "Operação do Sistema",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVhCZkM3XzcyOElRUHhOZTh2UzAySFZIR2xNeEhiRXlIaHNsQlZ0N2VvVFVUNm5JUFpMX3d4ekZSWFJpODdBUWZHRnBpYURrU01FR0pUX0l3ZG9rSERYZlZrc193Q0RoUjNPZ0hYSS02WGNLc1JhSUwtX1JoeHM5azZrSXNHZ3p6a3RUVnVFUVhUZWZreUE?oc=5",
-   "desc": "Carga Própria de Energia - ONS ONS - Operador Nacional do Sistema Elétrico",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
@@ -1970,7 +1935,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "3ea694a3942b",
@@ -1990,7 +1956,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "75b85a04c33b",
@@ -2010,30 +1977,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
-  },
-  {
-   "id": "3d335669d825",
-   "titulo": "ANEEL debate melhorias no fornecimento de energia elétrica no Amazonas",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "25/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia",
-    "consulta"
-   ],
-   "palavras": [
-    "Audiência pública"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-debate-melhorias-no-fornecimento-de-energia-eletrica-no-amazonas",
-   "desc": "Audiência pública em Manaus reuniu 52 participantes para qualidade do serviço",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:02"
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3
   },
   {
    "id": "b56b34323405",
@@ -2055,12 +2000,13 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
    "id": "35081377e2f4",
-   "titulo": "CRONOGRAMA DE INTERVENÇÕES - 2027",
+   "titulo": "CRONOGRAMA DE INTERVENÇÕES - 2027 - TAG – Transportadora Associada de Gás",
    "orgao": "TAG",
    "tema": "Transporte de Gás",
    "data": "25/11/2026",
@@ -2076,33 +2022,13 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
-   "via": "Google Notícias"
-  },
-  {
-   "id": "de135c675c17",
-   "titulo": "Manual de Procedimentos da Operação - Módulo n - Submódulo n.a. Mensagem Operativa Código Item Vigência Atualização da r - ONS",
-   "orgao": "ONS",
-   "tema": "Operação do Sistema",
-   "data": "24/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbWdRYlBnak84clprU0VzVWNtYlRxUWliTXo2UFJwMWFvRnhMRVFvTF82VmtaNTVCaUc3RUtQTkJkdUhUOGN3UWxtRTFxTEVJOENMcDgxMU85Mnp3d3gyNE9NUDF1U3hPX1RSNHIybXNVN2gzaDRZYkdfajdZalBoQlZ4VHJDUXp0cDFEV3JLRTNvSG9ISElQOUxfZEliVjMxS0E?oc=5",
-   "desc": "Manual de Procedimentos da Operação - Módulo n - Submódulo n.a. Mensagem Operativa Código Item Vigência Atualização da r ONS - Operador Nacional do Sistema Elétrico",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
    "id": "6ff4e9771d50",
-   "titulo": "Integração De Novos Equipamentos e Linhas De Transmissão No SIN - ONS - ONS",
+   "titulo": "Integração De Novos Equipamentos e Linhas De Transmissão No SIN",
    "orgao": "ONS",
    "tema": "Operação do Sistema",
    "data": "21/11/2026",
@@ -2118,7 +2044,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03",
+   "coletado_em": "05/12/2026 01:07",
+   "regras": 3,
    "via": "Google Notícias"
   },
   {
@@ -2140,7 +2067,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:03"
+   "coletado_em": "05/12/2026 01:08",
+   "regras": 3
   }
  ]
 }

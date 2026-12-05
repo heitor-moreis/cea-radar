@@ -1,13 +1,13 @@
 
 ============================================================
-  CEA Radar — coleta iniciada 05/12/2026 01:01 (Manaus)
+  CEA Radar — coleta iniciada 05/12/2026 01:06 (Manaus)
 ============================================================
 
 [DOU]
-  FALHA — HTTP 404 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)
+  FALHA — HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)
 
 [DOE-AM]
-  ok — 527 itens lidos, 4 relevantes
+  ok — 527 itens lidos, 2 relevantes
 
 [ANEEL]
   ok — 25 itens lidos, 16 relevantes
@@ -31,7 +31,7 @@
   ok — 48 itens lidos, 8 relevantes
 
 [ONS]
-  ok — 14 itens lidos, 9 relevantes
+  ok — 14 itens lidos, 1 relevantes
 
 [Petrobras]
   ok — 62 itens lidos, 0 relevantes
@@ -46,10 +46,10 @@
   ok — 20 itens lidos, 10 relevantes
 
 [ARSEPAM]
-  ok — 5 itens lidos, 2 relevantes
+  ok — 5 itens lidos, 1 relevantes
 
 [ARSEPAM — Legislação]
-  ok — 139 itens lidos, 3 relevantes
+  ok — 139 itens lidos, 2 relevantes
 
 [SEMIG]
   ok — 10 itens lidos, 3 relevantes
@@ -64,9 +64,9 @@
   ok — 15 itens lidos, 0 relevantes
 
 ============================================================
-  85 publicações relevantes nesta coleta; 79 no histórico
-  Prazos ativos: 12 | Consultas abertas: 10
+  73 publicações relevantes nesta coleta; 72 no histórico
+  Prazos ativos: 13 | Consultas abertas: 11
   Fontes ok: 19/20 | Falhas: DOU
-  Duração: 243s
+  Duração: 205s
 ============================================================
 
