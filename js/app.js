@@ -441,8 +441,8 @@ document.addEventListener("DOMContentLoaded", carregarPublicacoes);
 // oficiais vêm de config/palavras_chave.json (seção 16).
 // ════════════════════════════════════════════════════════════════════════
 const ALERTAS=[
-  {nome:'Publicações Críticas',desc:'E-mail na coleta em que uma publicação de impacto Crítico aparece pela primeira vez (consulta, regra nova ou tarifa do setor da CEA com prazo ativo). Cada publicação é avisada uma vez.',tag:'Crítico',tagCls:'red',canal:'E-mail',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
-  {nome:'Prazos próximos (15 dias)',desc:'E-mail com todos os prazos reais encontrados nos textos oficiais que vencem em até 15 dias. Também aparecem no topo do Dashboard.',tag:'≤ 15 dias',tagCls:'green',canal:'E-mail + Plataforma',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
+  {nome:'Publicações Críticas',desc:'E-mail na coleta em que uma publicação de impacto Crítico aparece pela primeira vez (consulta, regra nova ou tarifa do setor da CEA com prazo ativo). Cada publicação é avisada uma vez.',tag:'Crítico',tagCls:'red',canal:'E-mail',ultima:'a cada coleta (dias úteis, antes das 8h)',ativo:true},
+  {nome:'Prazos próximos (15 dias)',desc:'E-mail com todos os prazos reais encontrados nos textos oficiais que vencem em até 15 dias. Também aparecem no topo do Dashboard.',tag:'≤ 15 dias',tagCls:'green',canal:'E-mail + Plataforma',ultima:'a cada coleta (dias úteis, antes das 8h)',ativo:true},
   {nome:'Fonte essencial fora do ar',desc:'Se DOU, DOE-AM, ANEEL, ANP, MME, CCEE, Cigás ou ARSEPAM ficarem 3 coletas seguidas sem leitura, o GitHub avisa o administrador por e-mail e o Dashboard mostra uma faixa vermelha.',tag:'Saúde',tagCls:'purple',canal:'E-mail ao administrador + Plataforma',ultima:'a cada coleta',ativo:true},
 ];
 

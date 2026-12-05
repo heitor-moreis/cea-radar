@@ -29,7 +29,7 @@ O sistema tem três etapas. Elas só se comunicam por um arquivo: `data/publicac
 
 | Arquivo | Etapa | O que faz |
 |---|---|---|
-| `.github/workflows/scraping.yml` | Coleta | Agenda e executa a coleta (06h, 11h e 17h de Manaus), envia alertas, salva o JSON e roda o teste de saúde. |
+| `.github/workflows/scraping.yml` | Coleta | Agenda e executa a coleta (dias úteis, 07h17 de Manaus, para os dados estarem prontos às 8h), envia alertas, salva o JSON e roda o teste de saúde. |
 | `scraper.py` | Coleta + classificação | Lê cada fonte, filtra o que importa para a CEA, extrai prazos e define o impacto. |
 | `config/palavras_chave.json` | Classificação | Lista única de palavras-chave, usada pelo scraper e pela tela "Temas". |
 | `data/publicacoes.json` | Saída | Publicações, estado de cada fonte e data da última coleta. Gerado automaticamente: não edite à mão. |
