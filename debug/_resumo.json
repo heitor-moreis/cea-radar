@@ -1,142 +1,51 @@
 {
- "aneel_pautas_www2": {
-  "url": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/?idAreaNoticia=425",
-  "status": 403,
-  "final": "https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/?idAreaNoticia=425",
-  "ct": "text/html; charset=UTF-8",
-  "len": 6024
- },
- "aneel_ata_www2": {
-  "url": "https://www2.aneel.gov.br/aplicacoes_liferay/ata_diretoria/ata.cfm",
-  "status": 403,
-  "final": "https://www2.aneel.gov.br/aplicacoes_liferay/ata_diretoria/ata.cfm",
-  "ct": "text/html; charset=UTF-8",
-  "len": 6024
- },
- "aneel_audiencia_www2": {
-  "url": "https://www2.aneel.gov.br/aplicacoes_liferay/audiencia/",
-  "status": 403,
-  "final": "https://www2.aneel.gov.br/aplicacoes_liferay/audiencia/",
-  "ct": "text/html; charset=UTF-8",
-  "len": 6024
- },
- "aneel_antigo_home": {
-  "url": "https://antigo.aneel.gov.br/",
-  "status": 403,
-  "final": "https://antigo.aneel.gov.br/",
-  "ct": "text/html; charset=UTF-8",
-  "len": 6024
- },
- "mme_cp_home": {
-  "url": "https://consultas-publicas.mme.gov.br/home",
+ "mme_cp_mainjs": {
+  "url": "https://consultas-publicas.mme.gov.br/main.819ebb11601a0bdb.js",
   "status": 200,
-  "final": "https://consultas-publicas.mme.gov.br/home",
-  "ct": "text/html",
-  "len": 74680
+  "final": "https://consultas-publicas.mme.gov.br/main.819ebb11601a0bdb.js",
+  "ct": "application/javascript",
+  "len": 2650552
  },
- "mme_portarias_p900": {
-  "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026?b_start:int=900",
+ "mme_portarias_last": {
+  "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026?b_start:int=380",
   "status": 200,
-  "final": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026?b_start:int=900",
+  "final": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026?b_start:int=380",
   "ct": "text/html;charset=utf-8",
-  "len": 173544
+  "len": 184822
  },
- "mme_portarias_p600": {
-  "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026?b_start:int=600",
+ "mme_boletim_gas_root_html": {
+  "url": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1/boletim-mensal-de-acompanhamento-da-industria-de-gas-natural",
   "status": 200,
-  "final": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026?b_start:int=600",
+  "final": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1/boletim-mensal-de-acompanhamento-da-industria-de-gas-natural",
   "ct": "text/html;charset=utf-8",
-  "len": 173544
+  "len": 200218
  },
- "mme_portarias_sorted": {
-  "url": "https://www.gov.br/mme/pt-br/@@search?path=/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026&sort_on=created&sort_order=reverse&b_size=30",
+ "mme_pgn_publicacoes": {
+  "url": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1",
   "status": 200,
-  "final": "https://www.gov.br/mme/pt-br/@@search?path=/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026&sort_on=created&sort_order=reverse&b_size=30",
+  "final": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1",
   "ct": "text/html;charset=utf-8",
-  "len": 170223
+  "len": 190961
  },
- "mme_boletim_gas_2026": {
-  "url": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1/boletim-mensal-de-acompanhamento-da-industria-de-gas-natural/2026",
-  "status": 404,
-  "final": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1/boletim-mensal-de-acompanhamento-da-industria-de-gas-natural/2026",
-  "ct": "text/html;charset=utf-8",
-  "len": 171428
- },
- "mme_boletim_eletrico_search": {
-  "url": "https://www.gov.br/mme/pt-br/@@search?SearchableText=boletim+monitoramento+sistema+eletrico&sort_on=created&sort_order=reverse",
+ "ons_ckan_cmo": {
+  "url": "https://dados.ons.org.br/api/3/action/package_show?id=cmo-semanal",
   "status": 200,
-  "final": "https://www.gov.br/mme/pt-br/@@search?SearchableText=boletim+monitoramento+sistema+eletrico&sort_on=created&sort_order=reverse",
-  "ct": "text/html;charset=utf-8",
-  "len": 170223
+  "final": "https://dados.ons.org.br/api/3/action/package_show?id=cmo-semanal",
+  "ct": "application/json;charset=utf-8",
+  "len": 48408
  },
- "arsepam_cp_vig": {
-  "url": "https://www.arsepam.am.gov.br/consultas-publicas-vigentes/",
+ "ons_ckan_cvu": {
+  "url": "https://dados.ons.org.br/api/3/action/package_show?id=cvu-usitermica",
   "status": 200,
-  "final": "https://www.arsepam.am.gov.br/consultas-publicas-vigentes/",
-  "ct": "text/html; charset=UTF-8",
-  "len": 104273
+  "final": "https://dados.ons.org.br/api/3/action/package_show?id=cvu-usitermica",
+  "ct": "application/json;charset=utf-8",
+  "len": 50064
  },
- "arsepam_cp_enc": {
-  "url": "https://www.arsepam.am.gov.br/consultas-publicas-encerradas/",
+ "gnews_aneel_cp": {
+  "url": "https://news.google.com/rss/search?q=ANEEL+%22consulta+p%C3%BAblica%22+when:14d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
   "status": 200,
-  "final": "https://www.arsepam.am.gov.br/consultas-publicas-encerradas/",
-  "ct": "text/html; charset=UTF-8",
-  "len": 107378
- },
- "epe_leiloes_lista": {
-  "url": "https://www.epe.gov.br/pt/leiloes-de-energia/leiloes",
-  "status": 200,
-  "final": "https://www.epe.gov.br/pt/leiloes-de-energia/leiloes",
-  "ct": "text/html; charset=utf-8",
-  "len": 120265
- },
- "epe_cadastramento": {
-  "url": "https://www.epe.gov.br/pt/leiloes-de-energia/leiloes/instrucoes-para-cadastramento",
-  "status": 200,
-  "final": "https://www.epe.gov.br/pt/leiloes-de-energia/leiloes/instrucoes-para-cadastramento",
-  "ct": "text/html; charset=utf-8",
-  "len": 85931
- },
- "epe_pde": {
-  "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-pde",
-  "status": 200,
-  "final": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-pde",
-  "ct": "text/html; charset=utf-8",
-  "len": 96267
- },
- "ons_pr": {
-  "url": "https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede",
-  "status": 404,
-  "final": "https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede",
-  "ct": "text/html",
-  "len": 689
- },
- "ons_pr_vig": {
-  "url": "https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes",
-  "status": 200,
-  "final": "https://www.ons.org.br/paginas/sobre-o-ons/procedimentos-de-rede/vigentes",
-  "ct": "text/html; charset=utf-8",
-  "len": 149075
- },
- "ons_noticias": {
-  "url": "https://www.ons.org.br/paginas/imprensa/noticias",
-  "status": 200,
-  "final": "https://www.ons.org.br/paginas/imprensa/noticias",
-  "ct": "text/html; charset=utf-8",
-  "len": 150488
- },
- "anp_gas_mercado_html": {
-  "url": "https://www.gov.br/anp/pt-br/assuntos/movimentacao-estocagem-e-comercializacao-de-gas-natural/acompanhamento-do-mercado-de-gas-natural",
-  "status": 200,
-  "final": "https://www.gov.br/anp/pt-br/assuntos/movimentacao-estocagem-e-comercializacao-de-gas-natural/acompanhamento-do-mercado-de-gas-natural",
-  "ct": "text/html;charset=utf-8",
-  "len": 293634
- },
- "aneel_agenda_html": {
-  "url": "https://www.gov.br/aneel/pt-br/assuntos/governanca-regulatoria/agenda-regulatoria",
-  "status": 200,
-  "final": "https://www.gov.br/aneel/pt-br/assuntos/governanca-regulatoria/agenda-regulatoria",
-  "ct": "text/html; charset=utf-8",
-  "len": 489804
+  "final": "https://news.google.com/rss/search?q=ANEEL+%22consulta+p%C3%BAblica%22+when:14d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+  "ct": "application/xml; charset=utf-8",
+  "len": 50391
  }
 }
