@@ -124,8 +124,10 @@ Repositório privado e GitHub Pages juntos exigem plano pago do GitHub. Em vez d
      - `GH_OWNER = heitor-moreis`
      - `GH_REPO = cea-radar`
      - `GH_WORKFLOW = scraping.yml`
+     - `ACCESS_TEAM` = domínio da equipe no Zero Trust (ex.: `cea-radar.cloudflareaccess.com`)
+     - `ACCESS_AUD` = "Application Audience (AUD) Tag" da aplicação no Access
    - No `js/app.js` (seção 1), troque `const SCRAPE_ENDPOINT = '';` por `const SCRAPE_ENDPOINT = '/api/disparar';`.
-   - A função recusa quem não passou pelo Access, recusa outras origens e limita a um disparo a cada 10 minutos.
+   - A função confere a assinatura do JWT do Access (`Cf-Access-Jwt-Assertion`), exige o cabeçalho `Origin` do próprio site, limita a um disparo a cada 10 minutos e registra cada tentativa nos logs da função (Cloudflare Pages → Functions → Real-time logs). Sem `ACCESS_TEAM` e `ACCESS_AUD`, recusa tudo.
 4. Pode apagar o `.github/workflows/disparo.yml`: o botão usa o `scraping.yml`, e ninguém chama o `disparo.yml`.
 5. Desative o GitHub Pages do repositório antigo (**Settings → Pages**) para o site antigo sair do ar.
 

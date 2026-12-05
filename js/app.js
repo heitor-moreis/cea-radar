@@ -211,7 +211,9 @@ function nomeDoEmail(email){
 function doLogin(){
   const email=document.getElementById('loginEmail').value.trim().toLowerCase();
   const pass=document.getElementById('loginPass').value;
-  const dominioOk=DOMINIOS_PERMITIDOS.some(d=>email.endsWith('@'+d));
+  // Formato simples de e-mail + domínio exato (evita 'x@outro.com@cea-...' e textos enormes).
+  const formatoOk=email.length<=254 && /^[a-z0-9._%+-]{1,64}@[a-z0-9.-]+$/.test(email);
+  const dominioOk=formatoOk && DOMINIOS_PERMITIDOS.some(d=>email.split('@')[1]===d);
   const user=(dominioOk && pass.length>0) ? {email, name:nomeDoEmail(email)} : null;
   document.getElementById('loginPass').value='';
   const err=document.getElementById('loginErr');
@@ -222,6 +224,8 @@ function doLogin(){
     document.querySelectorAll('.tb-uname').forEach(el=>el.textContent=user.name);
     const initials=user.name.split(' ').map(n=>n[0]).slice(0,2).join('');
     document.querySelectorAll('.u-ava,.tb-ava').forEach(el=>el.textContent=initials);
+    document.querySelectorAll('.u-email').forEach(el=>el.textContent=user.email);
+    document.querySelectorAll('.u-email-input').forEach(el=>el.value=user.email);
   } else {
     err.style.display='block';
   }
@@ -735,7 +739,8 @@ function closeKwDetail(){document.getElementById('kwDetail').classList.remove('s
 function addKeyword(){
   const input=document.getElementById('kwInput');
   const sel=document.getElementById('kwCatSelect');
-  const term=input.value.trim();
+  // Até 60 caracteres, sem caracteres de controle.
+  const term=input.value.replace(/[\u0000-\u001f\u007f]/g,'').trim().slice(0,60);
   if(!term)return;
   if(KEYWORDS.find(k=>k.t.toLowerCase()===term.toLowerCase())){
     input.style.borderColor='var(--crit)';
@@ -1164,6 +1169,12 @@ filterPub = function(btn, filter) {
 // ════════════════════════════════════════════════════════════════════════
 // 20. EXPORTAR CSV
 // ════════════════════════════════════════════════════════════════════════
+// Evita injeção de fórmula no Excel/Sheets: célula que começa com = + - @ (ou tab/CR)
+// recebe um apóstrofo na frente e é tratada como texto.
+function celulaCSV(v){
+  const s = String(v ?? '');
+  return /^[=+\-@\t\r]/.test(s) ? "'" + s : s;
+}
 function exportarCSV() {
   const dados = orgaosSelecionados.size > 0
     ? PUBLICACOES.filter(p => orgaosSelecionados.has(p.orgao))
@@ -1171,7 +1182,7 @@ function exportarCSV() {
   const header = ['Título','Órgão','Tema','Data','Impacto','URL'];
   const linhas = dados.map(p =>
     [p.titulo, p.orgao, p.tema, p.data, p.impacto, p.url]
-      .map(v => `"${(v||'').replace(/"/g,'""')}"`)
+      .map(v => `"${celulaCSV(v).replace(/"/g,'""')}"`)
       .join(',')
   );
   const csv = [header.join(','), ...linhas].join('\n');
