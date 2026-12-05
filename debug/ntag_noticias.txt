@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="no-js">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap" rel="stylesheet">
+    
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-155638106-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-155638106-1');
+	</script>
+
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Notícias Archive - TAG – Transportadora Associada de Gás</title>
+	<link rel="canonical" href="https://ntag.com.br/noticias/" />
+	<link rel="next" href="https://ntag.com.br/noticias/page/2/" />
+	<meta property="og:locale" content="pt_BR" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Notícias Archive - TAG – Transportadora Associada de Gás" />
+	<meta property="og:url" content="https://ntag.com.br/noticias/" />
+	<meta property="og:site_name" content="TAG – Transportadora Associada de Gás" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"CollectionPage","@id":"https:\/\/ntag.com.br\/noticias\/","url":"https:\/\/ntag.com.br\/noticias\/","name":"Notícias Archive - TAG – Transportadora Associada de Gás","isPartOf":{"@id":"https:\/\/ntag.com.br\/#website"},"primaryImageOfPage":{"@id":"https:\/\/ntag.com.br\/noticias\/#primaryimage"},"image":{"@id":"https:\/\/ntag.com.br\/noticias\/#primaryimage"},"thumbnailUrl":"https:\/\/www.ntag.com.br\/wp-content\/uploads\/2026\/06\/imagemsite_estagio_2026-scaled.jpg","breadcrumb":{"@id":"https:\/\/ntag.com.br\/noticias\/#breadcrumb"},"inLanguage":"pt-BR"},{"@type":"ImageObject","inLanguage":"pt-BR","@id":"https:\/\/ntag.com.br\/noticias\/#primaryimage","url":"https:\/\/www.ntag.com.br\/wp-content\/uploads\/2026\/06\/imagemsite_estagio_2026-scaled.jpg","contentUrl":"https:\/\/www.ntag.com.br\/wp-content\/uploads\/2026\/06\/imagemsite_estagio_2026-scaled.jpg","width":2560,"height":1395},{"@type":"BreadcrumbList","@id":"https:\/\/ntag.com.br\/noticias\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/ntag.com.br\/"},{"@type":"ListItem","position":2,"name":"Notícias"}]},{"@type":"WebSite","@id":"https:\/\/ntag.com.br\/#website","url":"https:\/\/ntag.com.br\/","name":"TAG – Transportadora Associada de Gás","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/ntag.com.br\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"pt-BR"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//www.ntag.com.br' />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='contact-form-7-css' href='https://ntag.com.br/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.6' media='all' />
+<link rel='stylesheet' id='bodhi-svgs-attachment-css' href='https://ntag.com.br/wp-content/plugins/svg-support/css/svgs-attachment.css?ver=2.6.1' media='all' />
+<link rel='stylesheet' id='reset-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/reset.min.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/bootstrap.min.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='animate-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/animate.min.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='swiper-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/swiper.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='aos-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/aos.min.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='daterangepicker-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/daterangepicker.min.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='fontawesome-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/font-awesome.min.css?ver=4.7.0' media='all' />
+<link rel='stylesheet' id='main_css-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/index.min.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='fancybox-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/jquery.fancybox.min.css?ver=1794412958843' media='all' />
+<link rel='stylesheet' id='cf7cf-style-css' href='https://ntag.com.br/wp-content/plugins/cf7-conditional-fields/style.css?ver=2.8.3' media='all' />
+<link rel='stylesheet' id='moove_gdpr_frontend-css' href='https://ntag.com.br/wp-content/plugins/gdpr-cookie-compliance/dist/styles/gdpr-main-nf.css?ver=5.2.2' media='all' />
+<style id="moove_gdpr_frontend-inline-css">
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton.moove-gdpr-infobar-settings-btn,
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton.moove-gdpr-infobar-settings-btn {
+					background-color: transparent;
+					box-shadow: inset 0 0 0 1px currentColor;
+					opacity: .7;
+					color: #202020;
+				}
+
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton.moove-gdpr-infobar-settings-btn:hover,
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton.moove-gdpr-infobar-settings-btn:hover {
+					background-color: #202020;
+					box-shadow: none;
+					color: #fff;
+					opacity: 1;
+				}
+
+				#moove_gdpr_cookie_info_bar:not(.gdpr-full-screen-infobar).moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton.moove-gdpr-infobar-settings-btn, #moove_gdpr_cookie_info_bar:not(.gdpr-full-screen-infobar).moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton.moove-gdpr-infobar-settings-btn {
+					background-color: transparent;
+					box-shadow: inset 0 0 0 1px currentColor;
+					opacity: .7;
+					color: #fff;
+				}
+
+				#moove_gdpr_cookie_info_bar:not(.gdpr-full-screen-infobar).moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton.moove-gdpr-infobar-settings-btn:hover, #moove_gdpr_cookie_info_bar:not(.gdpr-full-screen-infobar).moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton.moove-gdpr-infobar-settings-btn:hover {
+					box-shadow: none;
+					opacity: 1;
+					color: #202020;
+					background-color: #fff;
+				}
+							#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main div.tab-title,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main h2.tab-title,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main h3.tab-title, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main span.tab-title,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li a, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li button,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content .moove-gdpr-branding-cnt a,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-footer-content .moove-gdpr-button-holder a.mgbutton, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-footer-content .moove-gdpr-button-holder button.mgbutton,
+				#moove_gdpr_cookie_modal .cookie-switch .cookie-slider:after, 
+				#moove_gdpr_cookie_modal .cookie-switch .slider:after, 
+				#moove_gdpr_cookie_modal .switch .cookie-slider:after, 
+				#moove_gdpr_cookie_modal .switch .slider:after,
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content p, 
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content p a,
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton, 
+				#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .moove-gdpr-tab-main-content h1, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .moove-gdpr-tab-main-content h2, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .moove-gdpr-tab-main-content h3, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .moove-gdpr-tab-main-content h4, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .moove-gdpr-tab-main-content h5, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .moove-gdpr-tab-main-content h6,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content.moove_gdpr_modal_theme_v2 .moove-gdpr-modal-title .tab-title,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content.moove_gdpr_modal_theme_v2 .moove-gdpr-tab-main div.tab-title,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content.moove_gdpr_modal_theme_v2 .moove-gdpr-tab-main h2.tab-title,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content.moove_gdpr_modal_theme_v2 .moove-gdpr-tab-main h3.tab-title, 
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content.moove_gdpr_modal_theme_v2 .moove-gdpr-tab-main span.tab-title,
+				#moove_gdpr_cookie_modal .moove-gdpr-modal-content.moove_gdpr_modal_theme_v2 .moove-gdpr-branding-cnt a {
+					font-weight: inherit				}
+			#moove_gdpr_cookie_modal,#moove_gdpr_cookie_info_bar,.gdpr_cookie_settings_shortcode_content{font-family:inherit}#moove_gdpr_save_popup_settings_button{background-color:#373737;color:#fff}#moove_gdpr_save_popup_settings_button:hover{background-color:#000}#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton,#moove_gdpr_cookie_info_bar .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton{background-color:#0078be}#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-footer-content .moove-gdpr-button-holder a.mgbutton,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-footer-content .moove-gdpr-button-holder button.mgbutton,.gdpr_cookie_settings_shortcode_content .gdpr-shr-button.button-green,.gdpr-blocked-recaptcha .gdpr-shr-button.button-green{background-color:#0078be;border-color:#0078be}#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-footer-content .moove-gdpr-button-holder a.mgbutton:hover,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-footer-content .moove-gdpr-button-holder button.mgbutton:hover,.gdpr_cookie_settings_shortcode_content .gdpr-shr-button.button-green:hover,.gdpr-blocked-recaptcha .gdpr-shr-button.button-green:hover{background-color:#fff;color:#0078be}#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-close i,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-close span.gdpr-icon{background-color:#0078be;border:1px solid #0078be}#moove_gdpr_cookie_info_bar span.moove-gdpr-infobar-allow-all.focus-g,#moove_gdpr_cookie_info_bar span.moove-gdpr-infobar-allow-all:focus,#moove_gdpr_cookie_info_bar button.moove-gdpr-infobar-allow-all.focus-g,#moove_gdpr_cookie_info_bar button.moove-gdpr-infobar-allow-all:focus,#moove_gdpr_cookie_info_bar span.moove-gdpr-infobar-reject-btn.focus-g,#moove_gdpr_cookie_info_bar span.moove-gdpr-infobar-reject-btn:focus,#moove_gdpr_cookie_info_bar button.moove-gdpr-infobar-reject-btn.focus-g,#moove_gdpr_cookie_info_bar button.moove-gdpr-infobar-reject-btn:focus,#moove_gdpr_cookie_info_bar span.change-settings-button.focus-g,#moove_gdpr_cookie_info_bar span.change-settings-button:focus,#moove_gdpr_cookie_info_bar button.change-settings-button.focus-g,#moove_gdpr_cookie_info_bar button.change-settings-button:focus{-webkit-box-shadow:0 0 1px 3px #0078be;-moz-box-shadow:0 0 1px 3px #0078be;box-shadow:0 0 1px 3px #0078be}#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-close i:hover,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-close span.gdpr-icon:hover,#moove_gdpr_cookie_info_bar span[data-href]>u.change-settings-button{color:#0078be}#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li.menu-item-selected a span.gdpr-icon,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li.menu-item-selected button span.gdpr-icon{color:inherit}#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li a span.gdpr-icon,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li button span.gdpr-icon{color:inherit}#moove_gdpr_cookie_modal .gdpr-acc-link{line-height:0;font-size:0;color:transparent;position:absolute}#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-close:hover i,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li a,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li button,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li button i,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-modal-left-content #moove-gdpr-menu li a i,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .moove-gdpr-tab-main-content a:hover,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton:hover,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton:hover,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a:hover,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button:hover,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content span.change-settings-button:hover,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.change-settings-button:hover,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content u.change-settings-button:hover,#moove_gdpr_cookie_info_bar span[data-href]>u.change-settings-button,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton.focus-g,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton.focus-g,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.focus-g,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.focus-g,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a.mgbutton:focus,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button.mgbutton:focus,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content a:focus,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content button:focus,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content span.change-settings-button.focus-g,span.change-settings-button:focus,button.change-settings-button.focus-g,button.change-settings-button:focus,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content u.change-settings-button.focus-g,#moove_gdpr_cookie_info_bar.moove-gdpr-dark-scheme .moove-gdpr-info-bar-container .moove-gdpr-info-bar-content u.change-settings-button:focus{color:#0078be}#moove_gdpr_cookie_modal .moove-gdpr-branding.focus-g span,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main a.focus-g,#moove_gdpr_cookie_modal .moove-gdpr-modal-content .moove-gdpr-tab-main .gdpr-cd-details-toggle.focus-g{color:#0078be}#moove_gdpr_cookie_modal.gdpr_lightbox-hide{display:none}
+/*# sourceURL=moove_gdpr_frontend-inline-css */
+</style>
+<script id="wpml-cookie-js-extra">
+var wpml_cookies = {"wp-wpml_current_language":{"value":"pt-br","expires":1,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"pt-br","expires":1,"path":"/"}};
+//# sourceURL=wpml-cookie-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wpml-cookie-js" src="https://ntag.com.br/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=476000"></script>
+<script id="jquery-core-js" src="https://ntag.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://ntag.com.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="https://api.w.org/" href="https://ntag.com.br/wp-json/" /><meta name="generator" content="WPML ver:4.7.6 stt:1,42;" />
+<link rel="icon" href="https://www.ntag.com.br/wp-content/uploads/2023/11/cropped-cropped-favicontag-180x180-1-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://www.ntag.com.br/wp-content/uploads/2023/11/cropped-cropped-favicontag-180x180-1-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.ntag.com.br/wp-content/uploads/2023/11/cropped-cropped-favicontag-180x180-1-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.ntag.com.br/wp-content/uploads/2023/11/cropped-cropped-favicontag-180x180-1-270x270.png" />
+<style id="wp-custom-css">
+body.page-id-1234 .investiment-section,
+body.page-id-1234 .section-cards-projetos {
+	display: none !important;
+}
+
+body.page-id-7964 .investiment-section,
+body.page-id-7964 .section-cards-projetos {
+	display: none !important;
+}
+
+@media screen and (min-width: 1024px) {
+	.page-template-page-home #home-banner .home-banner-container .row {
+		max-width: 950px;
+	}
+}
+
+.page-template-page-ofertas-de-capacidade:not(.page-id-865):not(.page-id-8045) .page-ofertas-de-capacidade .wrap .wrap-content .container .accordion_wrapper .accordion-row .showLastYears {
+	display: block !important;
+}
+
+/* Page Sobre a Tag */
+
+.page-template-page-sobre-a-tag .tag-numeros-container {
+	 grid-template-columns: 	repeat(2,336px);
+}
+
+.page-template-page-caracteristicas-da-rede-de-transporte .file-table-component {
+	display:none;
+}
+
+/* Page Caracterísitcas da rede de transporte */
+
+.page-template-page-caracteristicas-da-rede-de-transporte .file-table-component {
+	display:none;
+}
+
+/* Page Administração */
+.page-template-page-administracao .image-profile {
+    width: 120px !important;
+    height: 121px !important;
+}
+
+/* Page Gestão Operacional */
+.page-template-page-gestao-operacional .tab-content .link-tab .titulo-link{
+	margin-top:10px;
+	font-size: 24px;
+}
+
+.page-template-page-gestao-operacional .accordion-title-container h2{
+	color:#fff !important;
+}
+
+
+/* Page Trabalhe Conosco */
+.page-template-page-trabalhe-conosco-v2 .cultura {
+	        margin: 65px 0 120px 0;
+}
+
+/* HOME */
+/* Cards Notcias */
+.page-template-page-home .card-info {
+	    width: 100%;
+
+}
+.home-banner-container .row h1 {
+font-size: 4rem !important;
+}
+.page-template-page-home .card-image {
+	    background-position: top;
+} 
+
+/** Ajustando tamanho logo pagina Sobre a TAG */
+.page-template-page-sobre-a-tag .banner-link-block .banner-logo-container img {
+	object-fit:contain;
+}
+@media (min-width: 1024px) {
+.page-template-page-sobre-a-tag .banner-link-block .banner-logo-container .banner-logo:nth-child(2) img {
+			width:250px;
+	    height: 110px;
+
+	}
+}
+
+@media (max-width: 1023px) {
+.page-template-page-sobre-a-tag .banner-link-block .banner-logo-container .banner-logo:nth-child(2) img {
+			width:150px;
+	}
+}
+
+/** Informações Financeiras Ocultar Portugues Ingles  */
+.page-template-page-informacoes-financeiras .file-table-component .list-tabs-component {
+	display:none;
+}
+
+
+.page-template-page-gestao-operacional .tabs-background .wrap-content .tab-content img{
+height: 615px;
+    width: 100%;
+    object-fit: contain;
+}
+
+/** 
+Fale Conosco
+*/
+/* Selecione */
+.form-container:has(select[name="Fale-Options"] option[value="Selecione"]:checked)
+#submit-form-fale-conosco {
+  display: none !important;
+}
+
+/* Seja um fornecedor */
+.form-container:has(select[name="Fale-Options"] option[value="Seja um fornecedor"]:checked)
+#submit-form-fale-conosco {
+  display: none !important;
+}
+
+/* DPO - Encarregado de Dados Pessoais */
+.form-container:has(select[name="Fale-Options"] option[value="DPO - Encarregado de Dados Pessoais"]:checked)
+#submit-form-fale-conosco {
+  display: none !important;
+}
+
+/* Canal de Denúncia */
+.form-container:has(select[name="Fale-Options"] option[value="Canal de Denúncia"]:checked)
+#submit-form-fale-conosco {
+  display: none !important;
+}
+
+
+
+body.page-template-page-home .page-home #home-banner .home-banner-swipper-cards .swipper-card {
+max-width:307px;
+ }
+
+.page-estrutura-acionaria .custom-image-icon .card-image-icon .link .box-card .card-icon img{
+	height: 25px;
+}
+
+body.page-template-page-transparencia .page-transparencia .wrap .container{
+	        max-width: 1280px;
+	margin: 0 auto;
+}
+body.page-template-page-transparencia .page-transparencia .wrap .container .wrap-content{
+	padding: 0 2.4rem;
+	       
+}
+body.page-template-page-transparencia .table-smart .view-reports .-file-category {
+width: 205px;
+}
+body.page-template-page-transparencia .table-smart .view-reports .-file-year { 
+	width: 205px;}
+
+.page-id-887 .page-processos-concorrenciais .mt-48 section.wrap-content{ 
+display:none}
+
+.page-id-8500 .page-processos-concorrenciais .mt-48 section.wrap-content{ 
+display:none}
+
+
+/* Cartilha Transporte - Hero: título na frente do mapa */
+.cartilha-hero__map {
+  z-index: 1;
+}
+.cartilha-hero__title {
+  z-index: 2;
+}
+.page-cartilha-transporte .cartilha-hero .cartilha-hero__brand {
+top: calc(90 * var(--s));
+}
+
+
+/* Page Free Gas Market */
+.page-template-page-cartilha-transporte .cartilha-benefits__title{text-wrap:balance;}
+.page-template-page-cartilha-transporte .cartilha-intro__text p{text-wrap:pretty;}
+.page-template-page-cartilha-transporte .cartilha-ebook__title em{font-style:normal;}
+
+.page-template-page-cartilha-transporte .cartilha-intro__title{text-wrap:balance;}
+
+/* Somente versão em inglês */
+@media screen and (min-width:1024px){
+	html[lang^="en"] .page-template-page-cartilha-transporte .cartilha-hero__title-small--2{left:0;}
+	html[lang^="en"] .page-template-page-cartilha-transporte .cartilha-hero__title-medium{left:calc(84 * var(--s));top:calc(30.5 * var(--s));}
+}
+</style>
+  <link rel='stylesheet' id='wpml-legacy-horizontal-list-0-css' href='https://ntag.com.br/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css?ver=1' media='all' />
+<link rel='stylesheet' id='multi-select-css' href='https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/css/multiple-select.min.css?ver=1794412958843' media='all' />
+
+</head>
+
+
+  <body data-rsssl=1 ontouchstart="" class="archive post-type-archive post-type-archive-noticias wp-theme-engie-tag-2023">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WC9DT2W"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+
+    
+    
+          <script>
+  var $ = jQuery;
+</script>
+
+<script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "WebSite",
+    "url": "https://www.ntag.com.br/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.ntag.com.br/?s={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+</script>
+
+
+
+<nav class="ie-menu-container ">
+  <header class="header">
+    
+
+    <div class="header-content">
+      <div class="logo">
+        <a href="https://ntag.com.br">
+          <img src="https://ntag.com.br/wp-content/themes/engie-tag-2023/assets/img/tag-logo-branco.svg" class="logo logo-white" alt="TAG">
+          <img src="https://ntag.com.br/wp-content/themes/engie-tag-2023/assets/img/tag-logo-azul.svg" class="logo logo-blue" alt="TAG">
+        </a>
+      </div>
+
+      <div class="nav-options-container">
+        <nav class="menu-principal-container"><ul id="menu-menu-principal" class="menu-list"><li id="menu-item-717" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-ancestor current_page_ancestor menu-item-has-children menu-item-717"><a href="https://ntag.com.br/">TAG</a>
+<ul class="sub-menu">
+	<li id="menu-item-728" class="menu-item menu-item-type-taxonomy menu-item-object-category current-menu-ancestor current-menu-parent menu-item-has-children menu-item-728"><a href="https://ntag.com.br/category/institucional/">Institucional</a>
+	<ul class="sub-menu">
+		<li id="menu-item-1221" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1221"><a href="https://ntag.com.br/institucional/sobre-a-tag/">Sobre a TAG</a></li>
+		<li id="menu-item-1222" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1222"><a href="https://ntag.com.br/institucional/fornecedores/">Fornecedores</a></li>
+		<li id="menu-item-6607" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-6607"><a href="/noticias/" aria-current="page">Notícias</a></li>
+		<li id="menu-item-2263" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2263"><a href="/press-releases">Press Releases</a></li>
+	</ul>
+</li>
+	<li id="menu-item-727" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-727"><a href="https://ntag.com.br/category/governanca-corporativa/">Governança Corporativa</a>
+	<ul class="sub-menu">
+		<li id="menu-item-1228" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1228"><a href="https://ntag.com.br/governanca-corporativa/estrutura-acionaria/">Estrutura Acionária</a></li>
+		<li id="menu-item-938" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-938"><a href="https://ntag.com.br/governanca-corporativa/estatuto-social/">Estatuto Social</a></li>
+		<li id="menu-item-905" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905"><a href="https://ntag.com.br/governanca-corporativa/administracao/">Administração</a></li>
+		<li id="menu-item-917" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-917"><a href="https://ntag.com.br/governanca-corporativa/codigos-e-politicas/">Códigos e Políticas</a></li>
+	</ul>
+</li>
+	<li id="menu-item-726" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-726"><a href="https://ntag.com.br/category/atividades/">Atividades</a>
+	<ul class="sub-menu">
+		<li id="menu-item-2260" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2260"><a href="https://ntag.com.br/atividades/gestao-operacional/">Gestão Operacional</a></li>
+		<li id="menu-item-1229" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1229"><a href="https://ntag.com.br/atividades/saude-e-seguranca/">Saúde e Segurança</a></li>
+		<li id="menu-item-6678" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6678"><a href="https://mago.ntag.com.br/">MAGO</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-863" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-863"><a href="https://ntag.com.br/negocios/">Negócios</a>
+<ul class="sub-menu">
+	<li id="menu-item-8509" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8509"><a href="https://ntag.com.br/biotaghub/">BioTAG Hub</a></li>
+	<li id="menu-item-886" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-886"><a href="https://ntag.com.br/negocios/caracteristicas-da-rede/">Características da Rede de Transporte</a></li>
+	<li id="menu-item-864" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-864"><a href="https://ntag.com.br/negocios/contratos-e-tarifas/">Contratos e Tarifas</a></li>
+	<li id="menu-item-868" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-868"><a href="https://ntag.com.br/negocios/ofertas-de-capacidade/">Ofertas de Capacidade</a></li>
+	<li id="menu-item-6847" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6847"><a href="https://ntag.com.br/negocios/pedagogia-do-servico-de-transporte/">Pedagogia do Serviço de Transporte</a></li>
+	<li id="menu-item-3124" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3124"><a href="https://ntag.com.br/negocios/plataforma-de-balanceamento/">Plataforma de Balanceamento</a></li>
+	<li id="menu-item-894" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-894"><a href="https://ntag.com.br/negocios/processos-concorrenciais-para-compra-e-venda-de-gas-de-terceiros/">Processos Concorrenciais</a></li>
+	<li id="menu-item-1230" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1230"><a href="https://ntag.com.br/negocios/produtos-e-servicos-de-transporte/">Produtos e Serviços de Transporte</a></li>
+	<li id="menu-item-1926" class="show-all-about-link menu-item menu-item-type-post_type menu-item-object-page menu-item-1926"><a href="https://ntag.com.br/negocios/">Ver tudo sobre Negócios</a></li>
+</ul>
+</li>
+<li id="menu-item-2261" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2261"><a href="https://ntag.com.br/sustentabilidade/">Sustentabilidade</a>
+<ul class="sub-menu">
+	<li id="menu-item-2264" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2264"><a href="/sustentabilidade/#scroll-anchor-environment">Socioambiental</a></li>
+	<li id="menu-item-2265" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2265"><a href="/sustentabilidade/#social">Responsabilidade Social</a></li>
+	<li id="menu-item-2262" class="show-all-about-link menu-item menu-item-type-post_type menu-item-object-page menu-item-2262"><a href="https://ntag.com.br/sustentabilidade/">Ver tudo sobre Sustentabilidade</a></li>
+</ul>
+</li>
+<li id="menu-item-927" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-927"><a href="https://ntag.com.br/investidores/">Investidores</a></li>
+<li id="menu-item-963" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-963"><a href="https://ntag.com.br/transparencia/">Transparência</a></li>
+<li id="menu-item-2275" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2275"><a href="https://ntag.com.br/carreira/">Carreira</a></li>
+<li id="menu-item-1163" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1163"><a href="https://ntag.com.br/fale-conosco/">Contato</a></li>
+</ul></nav>      </div>
+      <div class="search-language">
+        <div class="header-actions">
+          <div class="search-container">
+            <form action="https://ntag.com.br" id="searchform">
+              <div class="search-input">
+                <input type="search" id="s" name="s" required id="input-search" class="search-all" placeholder="Busca">
+                
+                <svg class="close-icon" width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12.0745 12.7267L4.24199 4.89413C4.06179 4.71393 4.06179 4.42161 4.24199 4.2414C4.4222 4.0612 4.71452 4.0612 4.89472 4.2414L12.7273 12.074C12.9075 12.2542 12.9075 12.5465 12.7273 12.7267C12.5471 12.9069 12.2548 12.9069 12.0745 12.7267Z" fill="#303030" />
+                  <path d="M4.24147 12.7267C4.06127 12.5465 4.06127 12.2542 4.24147 12.074L12.074 4.2414C12.2542 4.0612 12.5465 4.0612 12.7268 4.2414C12.907 4.42161 12.907 4.71393 12.7268 4.89413L4.8942 12.7267C4.714 12.9069 4.42168 12.9069 4.24147 12.7267Z" fill="#303030" />
+                </svg>
+              </div>
+            </form>
+            <div class="search-icon">
+              <svg id="search" width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M11.6673 12.141C13.8151 9.99316 13.8151 6.51075 11.6673 4.36287C9.51938 2.21498 6.03697 2.21498 3.88909 4.36287C1.7412 6.51075 1.7412 9.99316 3.88909 12.141C6.03697 14.2889 9.51938 14.2889 11.6673 12.141Z" stroke="#0037E5" stroke-width="2" />
+                <path d="M11.5636 12.5783L15.299 16.3136" stroke="#0037E5" stroke-width="2" stroke-linecap="square" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="close-icon close-search-mobile hide">
+            <svg width="35" height="34" viewBox="0 0 35 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25.0202 25.4534L9.35508 9.78827C8.99467 9.42786 8.99467 8.84322 9.35508 8.48281C9.71549 8.1224 10.3001 8.1224 10.6605 8.48281L26.3256 24.1479C26.6861 24.5083 26.6861 25.093 26.3256 25.4534C25.9652 25.8138 25.3806 25.8138 25.0202 25.4534Z" fill="#303030" />
+              <path d="M9.35014 25.4534C8.98972 25.093 8.98972 24.5083 9.35014 24.1479L25.0152 8.48281C25.3757 8.1224 25.9603 8.1224 26.3207 8.48281C26.6811 8.84322 26.6811 9.42786 26.3207 9.78827L10.6556 25.4534C10.2952 25.8138 9.71055 25.8138 9.35014 25.4534Z" fill="#303030" />
+            </svg>
+          </div>
+
+          <div class="menu-buttom loading">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" class="burger" height="17" viewBox="0 0 24 17" fill="none">
+              <rect width="24" height="3" rx="1.5" fill="white" />
+              <rect y="7" width="24" height="3" rx="1.5" fill="white" />
+              <rect y="14" width="24" height="3" rx="1.5" fill="white" />
+            </svg>
+          </div>
+        </div>
+        <div class="language-selector"></div>
+      </div>
+    </div>
+
+    <div class="query-results">
+      <div class="query-pages">
+      </div>
+      <div class="button-container -outline">
+        <div class="button-content">
+          <div class="button-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="12" viewBox="0 0 16 12" fill="none">
+              <path d="M0.445312 6H14.8671M14.8671 6L9.86361 1M14.8671 6L9.86361 11" stroke="white" stroke-width="1.5" />
+            </svg>
+          </div>
+          <div class="button-text">
+            <a id="search-all-results" href="#" class="button-link">Ver todos os resultados</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+</nav>
+
+
+<div id="nav" class="menu-overlay">
+  <div class="menu-overlay-container">
+    <div class="back-button hide">
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <g clip-path="url(#clip0_3018_4466)">
+          <path d="M12.0007 25.333L13.8807 23.453L7.77398 17.333L29.334 17.333L29.334 14.6663L7.77398 14.6663L13.894 8.54634L12.0007 6.66634L2.66732 15.9997L12.0007 25.333Z" fill="#0037E5" />
+        </g>
+        <defs>
+          <clipPath id="clip0_3018_4466">
+            <rect width="32" height="32" fill="white" transform="translate(32 32) rotate(-180)" />
+          </clipPath>
+        </defs>
+      </svg>
+    </div>
+    <div class="menu-principal-container"><ul id="menu-menu-principal-1" class="menu-list"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-ancestor current_page_ancestor menu-item-has-children menu-item-717"><a href="https://ntag.com.br/">TAG</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-menu-ancestor current-menu-parent menu-item-has-children menu-item-728"><a href="https://ntag.com.br/category/institucional/">Institucional</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1221"><a href="https://ntag.com.br/institucional/sobre-a-tag/">Sobre a TAG</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1222"><a href="https://ntag.com.br/institucional/fornecedores/">Fornecedores</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-6607"><a href="/noticias/" aria-current="page">Notícias</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2263"><a href="/press-releases">Press Releases</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-727"><a href="https://ntag.com.br/category/governanca-corporativa/">Governança Corporativa</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1228"><a href="https://ntag.com.br/governanca-corporativa/estrutura-acionaria/">Estrutura Acionária</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-938"><a href="https://ntag.com.br/governanca-corporativa/estatuto-social/">Estatuto Social</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905"><a href="https://ntag.com.br/governanca-corporativa/administracao/">Administração</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-917"><a href="https://ntag.com.br/governanca-corporativa/codigos-e-politicas/">Códigos e Políticas</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-726"><a href="https://ntag.com.br/category/atividades/">Atividades</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2260"><a href="https://ntag.com.br/atividades/gestao-operacional/">Gestão Operacional</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1229"><a href="https://ntag.com.br/atividades/saude-e-seguranca/">Saúde e Segurança</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6678"><a href="https://mago.ntag.com.br/">MAGO</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-863"><a href="https://ntag.com.br/negocios/">Negócios</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8509"><a href="https://ntag.com.br/biotaghub/">BioTAG Hub</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-886"><a href="https://ntag.com.br/negocios/caracteristicas-da-rede/">Características da Rede de Transporte</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-864"><a href="https://ntag.com.br/negocios/contratos-e-tarifas/">Contratos e Tarifas</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-868"><a href="https://ntag.com.br/negocios/ofertas-de-capacidade/">Ofertas de Capacidade</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6847"><a href="https://ntag.com.br/negocios/pedagogia-do-servico-de-transporte/">Pedagogia do Serviço de Transporte</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3124"><a href="https://ntag.com.br/negocios/plataforma-de-balanceamento/">Plataforma de Balanceamento</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-894"><a href="https://ntag.com.br/negocios/processos-concorrenciais-para-compra-e-venda-de-gas-de-terceiros/">Processos Concorrenciais</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1230"><a href="https://ntag.com.br/negocios/produtos-e-servicos-de-transporte/">Produtos e Serviços de Transporte</a></li>
+	<li class="show-all-about-link menu-item menu-item-type-post_type menu-item-object-page menu-item-1926"><a href="https://ntag.com.br/negocios/">Ver tudo sobre Negócios</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2261"><a href="https://ntag.com.br/sustentabilidade/">Sustentabilidade</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2264"><a href="/sustentabilidade/#scroll-anchor-environment">Socioambiental</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2265"><a href="/sustentabilidade/#social">Responsabilidade Social</a></li>
+	<li class="show-all-about-link menu-item menu-item-type-post_type menu-item-object-page menu-item-2262"><a href="https://ntag.com.br/sustentabilidade/">Ver tudo sobre Sustentabilidade</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-927"><a href="https://ntag.com.br/investidores/">Investidores</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-963"><a href="https://ntag.com.br/transparencia/">Transparência</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2275"><a href="https://ntag.com.br/carreira/">Carreira</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1163"><a href="https://ntag.com.br/fale-conosco/">Contato</a></li>
+</ul></div>  </div>
+</div>    
+    <!-- <section class="content"> -->
+      <section class="banner-archive"
+  style="background-image: url('https://ntag.com.br/wp-content/themes/engie-tag-2023/assets/img/archive.png  ');">
+
+  <div class="container-box wrapper">
+
+    <div class="custom-breadcrumb">
+      <ul class="custom-breadcrumb-list">
+        <li class="custom-breadcrumb-item">
+          <a class="custom-breadcrumb-link link-home" href="https://ntag.com.br">
+            <svg width="18" height="15" viewBox="0 0 18 15" fill="none" xmlns="http://www.w3.org/2000/svg"
+              class="home-icon-svg">
+              <path
+                d="M7.33268 14.6667V9.66667H10.666V14.6667H14.8327V8H17.3327L8.99935 0.5L0.666016 8H3.16602V14.6667H7.33268Z"
+                fill="#fff" />
+            </svg>
+          </a>
+        </li>
+        <li class="custom-breadcrumb-item">
+          <a class="custom-breadcrumb-link" href="#">Institucional</a>
+        </li>
+
+      </ul>
+    </div>
+
+
+    <h1 class="title">Notícias</h1>
+  </div>
+  <svg class="svg-wave-bottom" width="774" height="89" viewBox="0 0 774 89" fill="none"
+    xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M726.071 40C726.071 17.9086 708.163 0 686.071 0H0V185H1440V132.5C1440 110.409 1422.09 92.5 1400 92.5H766.072C743.98 92.5 726.071 74.5914 726.071 52.5V40Z"
+      fill="#ffffff" />
+  </svg>
+</section>
+<main class="page-noticias" data-home-url="https://ntag.com.br">
+
+  <section class="wrap-content">
+
+    
+    <!-- Custom breadcrumb -->
+
+
+    <div class="search-filter">
+
+      <div class="search">
+        <h4 class="input-label">Pesquisar</h4>
+        <div class="custom-input">
+          <span class="icon-telescope">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M10.9167 9.66667H10.2583L10.025 9.44167C10.8417 8.49167 11.3333 7.25833 11.3333 5.91667C11.3333 2.925 8.90833 0.5 5.91667 0.5C2.925 0.5 0.5 2.925 0.5 5.91667C0.5 8.90833 2.925 11.3333 5.91667 11.3333C7.25833 11.3333 8.49167 10.8417 9.44167 10.025L9.66667 10.2583V10.9167L13.8333 15.075L15.075 13.8333L10.9167 9.66667ZM5.91667 9.66667C3.84167 9.66667 2.16667 7.99167 2.16667 5.91667C2.16667 3.84167 3.84167 2.16667 5.91667 2.16667C7.99167 2.16667 9.66667 3.84167 9.66667 5.91667C9.66667 7.99167 7.99167 9.66667 5.91667 9.66667Z"
+                fill="#778C9B" />
+            </svg>
+          </span>
+          <input placeholder="Buscar Notícias" type="text"
+            class="custom-input__field">
+          <div class="custom-input__icon">
+            <svg class="loader" focusable="false" width="2rem" height="2rem" viewBox="0 0 100 100"
+              preserveAspectRatio="xMidYMid" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0 50A50 50 0 0 1 50 0L50 50L0 50" fill="#8e8e8" opacity="0.5" transform="rotate(106.575 50 50)">
+                <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="0.8s"
+                  repeatCount="indefinite"></animateTransform>
+              </path>
+              <path d="M50 0A50 50 0 0 1 100 50L50 50L50 0" fill="#8e8e8" opacity="0.5"
+                transform="rotate(233.287 50 50)">
+                <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="1.6s"
+                  repeatCount="indefinite"></animateTransform>
+              </path>
+              <path d="M100 50A50 50 0 0 1 50 100L50 50L100 50" fill="#8e8e8" opacity="0.5"
+                transform="rotate(35.5249 50 50)">
+                <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="2.4s"
+                  repeatCount="indefinite"></animateTransform>
+              </path>
+              <path d="M50 100A50 50 0 0 1 0 50L50 50L50 100" fill="#8e8e8" opacity="0.5"
+                transform="rotate(116.644 50 50)">
+                <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="3.2s"
+                  repeatCount="indefinite"></animateTransform>
+              </path>
+            </svg>
+            <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M14.1642 14.2304C16.7717 11.6107 16.7717 7.36321 14.1642 4.74346C11.5566 2.12372 7.32895 2.12372 4.7214 4.74346C2.11384 7.36321 2.11384 11.6107 4.7214 14.2304C7.32895 16.8502 11.5566 16.8502 14.1642 14.2304Z"
+                stroke="#616161" stroke-width="1.5" />
+              <path d="M14.0402 14.7642L18.5763 19.3215" stroke="#616161" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="filter">
+        <div class="filter-row">
+          <h4 class="input-label">Ordenar por</h4>
+          <div class="select-container -file-year">
+            <input placeholder="Qualquer período"
+              class="datepicker-field js-daterangepicker-field" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="search-category">
+      
+    </div>
+    <div class="smart-cards">
+
+      
+      
+        <ul class="smart-cards__list">
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    ENGIE Brasil e TAG abrem inscrições para mais de 60 vagas no Programa de Estágio 2026                  </span>
+                </div>
+
+                <div class="date">25 de junho de 2026</div>
+
+                <a href="https://ntag.com.br/noticias/engie-brasil-e-tag-abrem-inscricoes-para-mais-de-60-vagas-no-programa-de-estagio-2026/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    Processos de Aquisição de GUS da TAG passam a ser realizados diariamente ampliando a competitividade e a economicidade do serviço ao mercado                  </span>
+                </div>
+
+                <div class="date">10 de fevereiro de 2026</div>
+
+                <a href="https://ntag.com.br/noticias/processos-de-aquisicao-de-gus-da-tag-passam-a-ser-realizados-diariamente-ampliando-a-competitividade-e-a-economicidade-do-servico-ao-mercado/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    TAG assina 73 novos contratos de transporte de gás natural para 2026                  </span>
+                </div>
+
+                <div class="date">30 de janeiro de 2026</div>
+
+                <a href="https://ntag.com.br/noticias/tag-assina-73-novos-contratos-de-transporte-de-gas-natural-para-2026/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    TAG divulga resultado da seleção de Projetos Incentivados para 2026                  </span>
+                </div>
+
+                <div class="date">28 de janeiro de 2026</div>
+
+                <a href="https://ntag.com.br/noticias/tag-divulga-resultado-da-selecao-de-projetos-incentivados-para-2026/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    TAG lança Painel de Medição para ampliar transparência e excelência operacional                  </span>
+                </div>
+
+                <div class="date">4 de dezembro de 2025</div>
+
+                <a href="https://ntag.com.br/noticias/6793/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    TAG lança ferramenta pioneira que irá transformar a gestão operacional do transporte de gás                  </span>
+                </div>
+
+                <div class="date">30 de outubro de 2025</div>
+
+                <a href="https://ntag.com.br/noticias/tag-lanca-ferramenta-pioneira-que-ira-transformar-a-gestao-operacional-do-transporte-de-gas/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    TAG lança janela extraordinária de contratação do produto trimestral                  </span>
+                </div>
+
+                <div class="date">7 de outubro de 2025</div>
+
+                <a href="https://ntag.com.br/noticias/tag-lanca-janela-extraordinaria-de-contratacao-do-produto-trimestral/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    Pela primeira vez, TAG sedia encontro de especialistas das principais empresas do setor de transporte de gás                  </span>
+                </div>
+
+                <div class="date">1 de outubro de 2025</div>
+
+                <a href="https://ntag.com.br/noticias/pela-primeira-vez-tag-sedia-encontro-de-especialistas-das-principais-empresas-do-setor-de-transporte-de-gas/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+            <li class="smart-cards__list-item" style="background-color: #005B7B"
+              data-category="default-category">
+              <div class="list-item-content">
+
+                <div class="title">
+                  <span>
+                    TAG marca presença na Rio Pipeline 2025 com inovações e compromisso com a segurança energética                  </span>
+                </div>
+
+                <div class="date">25 de setembro de 2025</div>
+
+                <a href="https://ntag.com.br/noticias/tag-marca-presenca-na-rio-pipeline-2025-com-inovacoes-e-compromisso-com-a-seguranca-energetica/" class="bt-more-details">
+                  <span class="bt-more-details__title">
+                    Ler                  </span>
+                </a>
+              </div>
+            </li>
+
+          
+        </ul>
+
+      
+      <div class="smart-cards__last-page-message">
+        <span>Exibindo todos as notícias encontradas.</span>
+      </div>
+
+      <button class="bt-load-more">
+        Carregar mais        <div class="bt-load-more__loader">
+          <svg focusable="false" width="2rem" height="2rem" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 50A50 50 0 0 1 50 0L50 50L0 50" fill="#0037E5" opacity="0.5" transform="rotate(106.575 50 50)">
+              <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="0.8s"
+                repeatCount="indefinite"></animateTransform>
+            </path>
+            <path d="M50 0A50 50 0 0 1 100 50L50 50L50 0" fill="#0037E5" opacity="0.5"
+              transform="rotate(233.287 50 50)">
+              <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="1.6s"
+                repeatCount="indefinite"></animateTransform>
+            </path>
+            <path d="M100 50A50 50 0 0 1 50 100L50 50L100 50" fill="#0037E5" opacity="0.5"
+              transform="rotate(35.5249 50 50)">
+              <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="2.4s"
+                repeatCount="indefinite"></animateTransform>
+            </path>
+            <path d="M50 100A50 50 0 0 1 0 50L50 50L50 100" fill="#0037E5" opacity="0.5"
+              transform="rotate(116.644 50 50)">
+              <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="3.2s"
+                repeatCount="indefinite"></animateTransform>
+            </path>
+          </svg>
+        </div>
+      </button>
+
+      <div class="smart-cards__empty-state">
+        <span>Desculpe, não encontramos mais nenhum resultado.</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+</main>    <!-- </section> -->
+
+          <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/engie-tag-2023/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	<!--copyscapeskip-->
+	<aside id="moove_gdpr_cookie_info_bar" class="moove-gdpr-info-bar-hidden moove-gdpr-align-center moove-gdpr-light-scheme gdpr_infobar_postion_bottom_left" aria-labelledby="moove_gdpr_cookie_info_bar_title" tabindex="-1" style="display: none;">
+	<div class="moove-gdpr-info-bar-container">
+				<div id="moove_gdpr_cookie_info_bar_title" class="gdpr-sr-only" role="heading" aria-level="2">GDPR Cookie Banner</div>
+		<div class="moove-gdpr-info-bar-content">
+		
+<div class="moove-gdpr-cookie-notice">
+  <p>We are using cookies to give you the best experience on our website.</p><p>You can find out more about which cookies we are using or switch them off in <button  aria-haspopup="dialog" data-href="#moove_gdpr_cookie_modal" class="change-settings-button gdpr-settings-btn-style-2">settings</button>.</p></div>
+<!--  .moove-gdpr-cookie-notice -->
+		
+<div class="moove-gdpr-button-holder">
+			<button class="mgbutton moove-gdpr-infobar-allow-all gdpr-fbo-0" aria-label="Accept" >Accept</button>
+		</div>
+<!--  .button-container -->
+		</div>
+		<!-- moove-gdpr-info-bar-content -->
+	</div>
+	<!-- moove-gdpr-info-bar-container -->
+	</aside>
+	<!-- #moove_gdpr_cookie_info_bar -->
+	<!--/copyscapeskip-->
+<script id="wp-hooks-js" src="https://ntag.com.br/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://ntag.com.br/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://ntag.com.br/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.6"></script>
+<script id="contact-form-7-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "contact-form-7", {"translation-revision-date":"2025-05-19 13:41:20+0000","generator":"GlotPress\/4.0.1","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n > 1;","lang":"pt_BR"},"Error:":["Erro:"]}},"comment":{"reference":"includes\/js\/index.js"}} );
+//# sourceURL=contact-form-7-js-translations
+</script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/ntag.com.br\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://ntag.com.br/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.6"></script>
+<script id="jquery-mask-form-js" src="https://ntag.com.br/wp-content/plugins/masks-form-fields/includes/js/jquery.mask.min.js?ver=v1.14.16"></script>
+<script id="masks-form-fields-js-before">
+var _mff={"loader":true};
+//# sourceURL=masks-form-fields-js-before
+</script>
+<script id="masks-form-fields-js" src="https://ntag.com.br/wp-content/plugins/masks-form-fields/includes/js/scripts.js?ver=1.12.4"></script>
+<script id="bootstrapjs-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/bootstrap.min.js?ver=1794412958843"></script>
+<script id="imagesloaded-js" src="https://ntag.com.br/wp-includes/js/imagesloaded.min.js?ver=5.0.0"></script>
+<script id="masonry-js" src="https://ntag.com.br/wp-includes/js/masonry.min.js?ver=4.2.2"></script>
+<script id="debounce-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/debounce.min.js?ver=1794412958843"></script>
+<script id="main-js-extra">
+var wp_translations = {"close":"fechar"};
+//# sourceURL=main-js-extra
+</script>
+<script id="main-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/application.js?ver=1794412958843"></script>
+<script id="swiper-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/swiper.min.js?ver=1794412958843"></script>
+<script id="aos-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/aos.js?ver=1794412958843"></script>
+<script id="autosize-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/autosize.min.js?ver=1794412958843"></script>
+<script id="menu_aim-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/jquery.menu-aim.min.js?ver=1794412958843"></script>
+<script id="fancybox-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/jquery.fancybox.min.js?ver=1794412958843"></script>
+<script id="wpcf7cf-scripts-js-extra">
+var wpcf7cf_global_settings = {"ajaxurl":"https://ntag.com.br/wp-admin/admin-ajax.php"};
+//# sourceURL=wpcf7cf-scripts-js-extra
+</script>
+<script id="wpcf7cf-scripts-js" src="https://ntag.com.br/wp-content/plugins/cf7-conditional-fields/js/scripts.js?ver=2.8.3"></script>
+<script id="moove_gdpr_frontend-js-extra">
+var moove_frontend_gdpr_scripts = {"ajaxurl":"https://ntag.com.br/wp-admin/admin-ajax.php","post_id":"8850","plugin_dir":"https://ntag.com.br/wp-content/plugins/gdpr-cookie-compliance","show_icons":"all","is_page":"","ajax_cookie_removal":"false","strict_init":"2","enabled_default":{"strict":1,"third_party":1,"advanced":0,"performance":0,"preference":0},"geo_location":"false","force_reload":"false","is_single":"","hide_save_btn":"false","current_user":"0","cookie_expiration":"365","script_delay":"2000","close_btn_action":"1","close_btn_rdr":"","scripts_defined":"{\"cache\":true,\"header\":\"\",\"body\":\"\",\"footer\":\"\",\"thirdparty\":{\"header\":\"\u003C!-- Google Tag Manager --\u003E\\r\\n\u003Cscript data-gdpr\u003E(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\\r\\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\\r\\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\\r\\n'https:\\/\\/www.googletagmanager.com\\/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\\r\\n})(window,document,'script','dataLayer','GTM-WC9DT2W');\u003C\\/script\u003E\\r\\n\u003C!-- End Google Tag Manager --\u003E\",\"body\":\"\u003C!-- Google Tag Manager (noscript) --\u003E\\r\\n\u003Cnoscript\u003E\u003Ciframe src=\\\"https:\\/\\/www.googletagmanager.com\\/ns.html?id=GTM-WC9DT2W\\\"\\r\\nheight=\\\"0\\\" width=\\\"0\\\" style=\\\"display:none;visibility:hidden\\\"\u003E\u003C\\/iframe\u003E\u003C\\/noscript\u003E\\r\\n\u003C!-- End Google Tag Manager (noscript) --\u003E\",\"footer\":\"\"},\"strict\":{\"header\":\"\",\"body\":\"\",\"footer\":\"\"},\"advanced\":{\"header\":\"\",\"body\":\"\",\"footer\":\"\"}}","gdpr_scor":"true","wp_lang":"_pt-br","parent_domain_cookies":["_ga","_fbp","_gid","_gat","__utma","__utmb","__utmc","__utmt","__utmz","_gcl_","_gac_","_fbc"],"wp_consent_api":"false","gdpr_nonce":"5ca5391670","gdpr_focus_cb":"false","gdpr_a11y_strict_first":"Turn on %s first to change this setting."};
+//# sourceURL=moove_gdpr_frontend-js-extra
+</script>
+<script id="moove_gdpr_frontend-js" src="https://ntag.com.br/wp-content/plugins/gdpr-cookie-compliance/dist/scripts/main.js?ver=5.2.2"></script>
+<script id="moove_gdpr_frontend-js-after">
+var gdpr_c=document.cookie.match(/(?:^|;\s*)moove_gdpr_popup=([^;]*)/);var gdpr_d=gdpr_c?JSON.parse(decodeURIComponent(gdpr_c[1])):{};var gdpr_consent__strict=gdpr_d.strict==="1"?"true":"false";var gdpr_consent__thirdparty=gdpr_d.thirdparty==="1"?"true":"false";var gdpr_consent__advanced=gdpr_d.advanced==="1"?"true":"false";var gdpr_consent__performance=gdpr_d.performance==="1"?"true":"false";var gdpr_consent__preference=gdpr_d.preference==="1"?"true":"false";var _cc=[];if(gdpr_d.strict==="1")_cc.push("strict");if(gdpr_d.thirdparty==="1")_cc.push("thirdparty");if(gdpr_d.advanced==="1")_cc.push("advanced");if(gdpr_d.performance==="1")_cc.push("performance");if(gdpr_d.preference==="1")_cc.push("preference");var gdpr_consent__cookies=_cc.join("|");
+//# sourceURL=moove_gdpr_frontend-js-after
+</script>
+<script id="moment-js" src="https://ntag.com.br/wp-includes/js/dist/vendor/moment.min.js?ver=2.30.1"></script>
+<script id="moment-js-after">
+moment.updateLocale( 'pt_BR', {"months":["janeiro","fevereiro","mar\u00e7o","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"],"monthsShort":["jan","fev","mar","abr","maio","jun","jul","ago","set","out","nov","dez"],"weekdays":["domingo","segunda-feira","ter\u00e7a-feira","quarta-feira","quinta-feira","sexta-feira","s\u00e1bado"],"weekdaysShort":["dom","seg","ter","qua","qui","sex","s\u00e1b"],"week":{"dow":1},"longDateFormat":{"LT":"H:i","LTS":null,"L":null,"LL":"j \\d\\e F \\d\\e Y","LLL":"j \\d\\e F \\d\\e Y, H:i","LLLL":null}} );
+//# sourceURL=moment-js-after
+</script>
+<script id="knockout-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/knockout-3.4.2.js?ver=1794412958843"></script>
+<script id="multi-select-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/multiple-select.js?ver=1794412958843"></script>
+<script id="daterangepicker-js" src="https://ntag.com.br/wp-content/themes/engie-tag-2023/dist/js/vendor/daterangepicker.min.js?ver=1794412958843"></script>
+
+    
+	<!--copyscapeskip-->
+	<!-- V2 -->
+			<dialog id="moove_gdpr_cookie_modal" class="gdpr_lightbox-hide" open tabindex="-1" aria-modal="true" aria-label="GDPR Settings Screen">
+	<div class="moove-gdpr-modal-content moove-clearfix logo-position-left moove_gdpr_modal_theme_v2">
+				<button class="moove-gdpr-modal-close" aria-label="Close GDPR Cookie Settings">
+			<span class="gdpr-sr-only">Close GDPR Cookie Settings</span>
+			<span class="gdpr-icon moovegdpr-arrow-close"> </span>
+		</button>
+				<div class="moove-gdpr-modal-left-content">
+		<ul id="moove-gdpr-menu" role="tablist" aria-label="Cookie categories">
+			
+<li class="menu-item-on menu-item-privacy_overview menu-item-selected" role="presentation">
+	<button data-href="#privacy_overview" id="gdpr-tab-privacy_overview" class="moove-gdpr-tab-nav" role="tab" aria-selected="true" aria-controls="privacy_overview" aria-label="Privacy Overview">
+	<span class="gdpr-nav-tab-title">Privacy Overview</span>
+	</button>
+</li>
+
+	<li class="menu-item-strict-necessary-cookies menu-item-off" role="presentation">
+	<button data-href="#strict-necessary-cookies" id="gdpr-tab-strict-necessary-cookies" class="moove-gdpr-tab-nav" role="tab" aria-selected="false" aria-controls="strict-necessary-cookies" tabindex="-1" aria-label="Strictly Necessary Cookies">
+		<span class="gdpr-nav-tab-title">Strictly Necessary Cookies</span>
+	</button>
+	</li>
+
+
+	<li class="menu-item-off menu-item-third_party_cookies" role="presentation">
+	<button data-href="#third_party_cookies" id="gdpr-tab-third_party_cookies" class="moove-gdpr-tab-nav" role="tab" aria-selected="false" aria-controls="third_party_cookies" tabindex="-1" aria-label="3rd Party Cookies">
+		<span class="gdpr-nav-tab-title">3rd Party Cookies</span>
+	</button>
+	</li>
+
+
+
+		</ul>
+		</div>
+		<!--  .moove-gdpr-modal-left-content -->
+		<div class="moove-gdpr-modal-right-content">
+			<div class="moove-gdpr-modal-title"> 
+			<div>
+								<div class="tab-title" role="heading" aria-level="2">Privacy Overview</div>
+			</div>
+			
+<div class="moove-gdpr-company-logo-holder">
+	<img src="https://www.ntag.com.br/wp-content/uploads/2024/05/tag-300x300.png" alt=""   width="300"  height="300"  class="img-responsive" />
+</div>
+<!--  .moove-gdpr-company-logo-holder -->
+			</div>
+			<!-- .moove-gdpr-modal-ritle -->
+			<div class="main-modal-content">
+
+			<div class="moove-gdpr-tab-content">
+				
+<div id="privacy_overview" class="moove-gdpr-tab-main">
+		<div class="moove-gdpr-tab-main-content">
+	<p>This website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful.</p>
+		</div>
+	<!--  .moove-gdpr-tab-main-content -->
+
+</div>
+<!-- #privacy_overview -->
+				
+  <div id="strict-necessary-cookies" class="moove-gdpr-tab-main" >
+        <div class="tab-title" role="heading" aria-level="2"><span class="gdpr-tab-title-text">Strictly Necessary Cookies</span></div>
+    <div class="moove-gdpr-tab-main-content">
+      <p>Strictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings.</p>
+      <div class="moove-gdpr-status-bar ">
+        <div class="gdpr-cc-form-wrap">
+          <div class="gdpr-cc-form-fieldset">
+            <label class="cookie-switch" for="moove_gdpr_strict_cookies">    
+              <input type="checkbox" aria-label="Strictly Necessary Cookies"  value="check" name="moove_gdpr_strict_cookies" id="moove_gdpr_strict_cookies">
+              <span class="cookie-slider cookie-round gdpr-sr" aria-hidden="true" data-text-enable="Enabled" data-text-disabled="Disabled">
+                <span class="gdpr-sr-label">
+                  <span class="gdpr-sr-enable">Enabled</span>
+                  <span class="gdpr-sr-disable">Disabled</span>
+                </span>
+              </span>
+            </label>
+          </div>
+          <!-- .gdpr-cc-form-fieldset -->
+        </div>
+        <!-- .gdpr-cc-form-wrap -->
+      </div>
+      <!-- .moove-gdpr-status-bar -->
+                                              
+    </div>
+    <!--  .moove-gdpr-tab-main-content -->
+  </div>
+  <!-- #strict-necesarry-cookies -->
+				
+  <div id="third_party_cookies" class="moove-gdpr-tab-main" >
+        <div class="tab-title" role="heading" aria-level="2"><span class="gdpr-tab-title-text">3rd Party Cookies</span></div>
+    <div class="moove-gdpr-tab-main-content">
+      <p>This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages.</p>
+<p>Keeping this cookie enabled helps us to improve our website.</p>
+      <div class="moove-gdpr-status-bar">
+        <div class="gdpr-cc-form-wrap">
+          <div class="gdpr-cc-form-fieldset">
+            <label class="cookie-switch" for="moove_gdpr_performance_cookies">    
+              <input type="checkbox" aria-label="3rd Party Cookies" value="check" name="moove_gdpr_performance_cookies" id="moove_gdpr_performance_cookies" disabled>
+              <span class="cookie-slider cookie-round gdpr-sr" aria-hidden="true" data-text-enable="Enabled" data-text-disabled="Disabled">
+                <span class="gdpr-sr-label">
+                  <span class="gdpr-sr-enable">Enabled</span>
+                  <span class="gdpr-sr-disable">Disabled</span>
+                </span>
+              </span>
+            </label>
+          </div>
+          <!-- .gdpr-cc-form-fieldset -->
+        </div>
+        <!-- .gdpr-cc-form-wrap -->
+      </div>
+      <!-- .moove-gdpr-status-bar -->
+             
+    </div>
+    <!--  .moove-gdpr-tab-main-content -->
+  </div>
+  <!-- #third_party_cookies -->
+				
+												
+			</div>
+			<!--  .moove-gdpr-tab-content -->
+			</div>
+			<!--  .main-modal-content -->
+			<div class="moove-gdpr-modal-footer-content">
+			<div class="moove-gdpr-button-holder">
+					<button class="mgbutton moove-gdpr-modal-save-settings button-visible" aria-label="Save Settings">Save Settings</button>
+				</div>
+<!--  .moove-gdpr-button-holder -->
+			
+<div class="moove-gdpr-branding-cnt">
+			<a href="https://wordpress.org/plugins/gdpr-cookie-compliance/" rel="noopener noreferrer" target="_blank" class='moove-gdpr-branding'>Powered by&nbsp; <span>GDPR Cookie Compliance</span><span class="gdpr-sr-only"> (opens in a new tab)</span></a>
+		</div>
+<!--  .moove-gdpr-branding -->
+			</div>
+			<!--  .moove-gdpr-modal-footer-content -->
+		</div>
+		<!--  .moove-gdpr-modal-right-content -->
+
+		<div class="moove-clearfix"></div>
+
+	</div>
+	<!--  .moove-gdpr-modal-content -->
+	</dialog>
+	<!-- #moove_gdpr_cookie_modal -->
+	<!--/copyscapeskip-->
+
+<footer>
+  <div class="footer">
+    <div class="logo">
+      <img src="https://ntag.com.br/wp-content/themes/engie-tag-2023/assets/img/tag-logo-azul-escuro.svg" alt="tag_logo-greyscale" width="104">
+    </div>
+    <div class="footer-row">
+      <div class="link-wrap">
+                  <div class="footer-column">
+            <h4 class="footer-title">TAG</h4>
+            <div class="coluna-div"> 
+
+                              <a target="" class="footer-item" href="https://ntag.com.br/institucional/sobre-a-tag/">
+                  <p>Sobre a TAG</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="/sustentabilidade/">
+                  <p>Sustentabilidade</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="/transparencia/">
+                  <p>Transparência</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="/noticias/">
+                  <p>Notícias</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="/press-releases/">
+                  <p>Press Releases</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="https://ntag.com.br/governanca-corporativa/estrutura-acionaria/">
+                  <p>Estrutura Acionária</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="https://ntag.com.br/governanca-corporativa/estatuto-social/">
+                  <p>Estatuto Social</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href=" https://ntag.com.br/governanca-corporativa/administracao/">
+                  <p>Administração</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="https://ntag.com.br/governanca-corporativa/codigos-e-politicas/">
+                  <p>Códigos e Políticas</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="/gestao-operacional/">
+                  <p>Gestão Operacional</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="/saude-e-seguranca/">
+                  <p>Saúde e Segurança</p>
+                                  </a>
+  
+                              <a target="" class="footer-item" href="https://mago.ntag.com.br/">
+                  <p>Mago</p>
+                                  </a>
+  
+              
+            </div>
+          </div>
+        
+                  <div class="footer-column">
+            <h4 class="footer-title">Negócios</h4>
+                          <a target="" class="footer-item" href=" /biotaghub/">
+                <p>BioTAG Hub</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/negocios/caracteristicas-da-rede/">
+                <p>Características da Rede de Transporte</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/negocios/contratos-e-tarifas/">
+                <p>Contratos e Tarifas</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/negocios/ofertas-de-capacidade/">
+                <p>Ofertas de Capacidade</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="https://ntag.com.br/negocios/pedagogia-do-servico-de-transporte/">
+                <p>Pedagogia do Serviço de Transporte</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/negocios/plataforma-de-balanceamento/">
+                <p>Plataforma de Balanceamento</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/negocios/processos-concorrenciais-para-compra-e-venda-de-gas-de-terceiros/">
+                <p>Processos Concorrenciais</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/negocios/produtos-e-servicos-de-transporte/">
+                <p>Produtos e Serviços de Transporte</p>
+                              </a>
+
+                      </div>
+        
+                  <div class="footer-column">
+            <h4 class="footer-title">Dúvidas e Contatos</h4>
+                          <a target="" class="footer-item" href="/fale-conosco/">
+                <p>Fale Conosco</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/fale-com-a-assessoria/">
+                <p>Assessoria de Imprensa</p>
+                              </a>
+
+                          <a target="" class="footer-item" href="/institucional/fornecedores/">
+                <p>Fornecedores</p>
+                              </a>
+
+                      </div>
+        
+                  <div class="footer-column">
+            <div class="footer-content">
+              <h4 class="footer-title">Links</h4>
+                              <a target="_blank" class="footer-item" href="https://www.engie.com.br/">
+                  <p>ENGIE Brasil</p>
+                                      <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M1.33307 9.99933L9.99801 1.33263M9.99801 1.33263L1.33338 1.33264M9.99801 1.33263L9.99801 9.99726" stroke="#C8C8C8" stroke-width="1.5" />
+                    </svg>
+                                  </a>
+                              <a target="_blank" class="footer-item" href="https://www.lacaisse.com/en">
+                  <p>LA CAISSE</p>
+                                      <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M1.33307 9.99933L9.99801 1.33263M9.99801 1.33263L1.33338 1.33264M9.99801 1.33263L9.99801 9.99726" stroke="#C8C8C8" stroke-width="1.5" />
+                    </svg>
+                                  </a>
+                              <a target="_blank" class="footer-item" href="https://www.gov.br/anp/pt-br/">
+                  <p>ANP</p>
+                                      <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M1.33307 9.99933L9.99801 1.33263M9.99801 1.33263L1.33338 1.33264M9.99801 1.33263L9.99801 9.99726" stroke="#C8C8C8" stroke-width="1.5" />
+                    </svg>
+                                  </a>
+                              <a target="_blank" class="footer-item" href="https://atgas.org.br">
+                  <p>ATGás</p>
+                                      <svg width="11" height="11" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M1.33307 9.99933L9.99801 1.33263M9.99801 1.33263L1.33338 1.33264M9.99801 1.33263L9.99801 9.99726" stroke="#C8C8C8" stroke-width="1.5" />
+                    </svg>
+                                  </a>
+                          </div>
+          </div>
+              </div>
+      <div class="contact-wrap">
+        <div class="logo">
+          <img src="https://ntag.com.br/wp-content/themes/engie-tag-2023/assets/img/tag-logo-azul.svg" alt="tag_logo-greyscale" width="104">
+        </div>
+                  <div class="reporting-channel">
+            <span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="25" height="23" viewBox="0 0 25 23" fill="none">
+                <path d="M21.9817 10.6217H21.5922V9.39569C21.5922 4.21516 17.3775 0 12.1965 0C7.01558 0 2.80086 4.21471 2.80086 9.39569V10.6217H2.6779C1.20101 10.6217 0 11.8232 0 13.2996V15.4539C0 16.896 1.17284 18.0688 2.61486 18.0688H2.80131V19.2188C2.80131 20.3461 3.71839 21.2627 4.84562 21.2627H8.45178C8.64315 21.8847 9.21146 22.3403 9.88977 22.3403H12.5391C13.3797 22.3403 14.0633 21.6562 14.0633 20.8156C14.0633 19.9821 13.3797 19.3038 12.5391 19.3038H9.88977C9.21281 19.3038 8.64539 19.7541 8.45312 20.3684H4.84562C4.21158 20.3684 3.69559 19.8529 3.69559 19.2188V18.0692H5.36877V10.6217H3.74745C4.19235 6.58275 7.62279 3.42954 11.7785 3.42954H12.6151C16.7708 3.42954 20.2012 6.58275 20.6461 10.6217H19.2278V18.0688H21.9186C23.3951 18.0688 24.5961 16.8673 24.5961 15.3909V13.2361C24.5961 11.7946 23.4233 10.6217 21.9817 10.6217ZM9.88977 20.1981H12.5391C12.8865 20.1981 13.1691 20.4753 13.1691 20.8156C13.1691 21.163 12.8865 21.446 12.5391 21.446H9.88977C9.54905 21.446 9.27227 21.163 9.27227 20.8156C9.27227 20.4811 9.55531 20.1981 9.88977 20.1981ZM0.894274 15.4544V13.3001C0.894274 12.3164 1.69465 11.5165 2.6779 11.5165H2.80086V17.175H2.61441C1.66603 17.175 0.894274 16.4032 0.894274 15.4544ZM4.4745 17.175H3.69559V11.516H4.4745V17.175ZM12.6151 2.53527H11.7785C8.49962 2.53527 5.62543 4.30235 4.05866 6.9342C5.11659 3.44251 8.36459 0.894273 12.1965 0.894273C16.0285 0.894273 19.2765 3.44251 20.3344 6.9342C18.7681 4.30235 15.8939 2.53527 12.6151 2.53527ZM20.122 11.516H20.9005V17.1745H20.122V11.516ZM23.7018 15.3909C23.7018 16.3746 22.9019 17.1745 21.9186 17.1745H21.7952V11.516H21.9821C22.9305 11.516 23.7023 12.2878 23.7023 13.2361L23.7018 15.3909Z" fill="white" />
+              </svg>
+
+            </span>
+            <div class="phone">
+              <h4 class="title">Canal de Ética</h4>
+              <span class="tel">0800 580 2712</span>
+              <p class="text"><strong>24h por dia, todos os dias da semana</strong></p>
+            </div>
+          </div>
+
+
+          <div class="emergency-info">
+            <div>
+              <p class="first-info"><strong>Emergência na faixa de dutos da TAG: ligue 168</strong></p>
+              <p class="second-info">
+              <p> Ligação grátis, 24h por dia, todos os dias da semana</p>
+            </div>
+          </div>
+
+
+                        </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  <hr class="divider">
+  <div class="footer-copyright">
+    <div class="signature">
+      <div class="copyright">
+        <p class="all-rights">© 2026 TAG • Todos os direitos reservados</p>
+      </div>
+      <div class="extra">
+
+                    <a href="/privacidade-on-line-e-uso-de-cookies/">Políticas de Privacidade</a>
+                    <a href="/termos-de-uso/">Termos de Uso</a>
+                    <a href="/mapa-do-site/">Mapa do Site</a>
+              </div>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+  if (window.scrollY > 80) {
+    jQuery("header").addClass("fixed");
+  }
+</script>    
+  </body>
+</html>

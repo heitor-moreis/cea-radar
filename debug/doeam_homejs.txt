@@ -1,0 +1,295 @@
+var EDICAO_ID = 0;
+var edicoes = [];
+$(document).ready(function() {
+    //buscando ultima data de um diario válido
+    ultima_data();
+    ultimos_diarios();
+    $('.dropdown #abre-los-subs').on('click', function() {
+        $(this).parent().addClass('ativo');
+    });
+    $(document).on('click', function(e) {
+        if ($(e.target).attr('id') !== 'abre-los-subs') {
+            $('.dropdown #abre-los-subs').parent().removeClass('ativo');
+        }
+    });
+    $(".data").datepicker({
+        format: 'dd/mm/yyyy',
+        language: 'pt-BR',
+        autoclose: true,
+        todayBtn: true
+    });
+    $("#outros-diarios").unbind('change').bind('change', function() {
+        document.location = BASE_URL + $(this).val();
+    });
+    $("#edicao").unbind('change').bind('change', function() {
+        $('#boxabas li.active').removeClass('active');
+        EDICAO_ID = $(this).val();
+        carregarImagem(EDICAO_ID);
+        mudarLabelEdicao(EDICAO_ID);
+    });
+    $('#abas_suplemento li').on('click', function() {
+        $('#edicao').val('selecionar');
+        EDICAO_ID = $(this).data('edicaoid');
+        carregarImagem(EDICAO_ID);
+        mudarLabelEdicao(EDICAO_ID);
+    });
+    $('#smbt1, #smbt3').on('click', function() {
+        EDICAO_ID = $('#selectEdicaoPortal').val();
+        carregarImagem(EDICAO_ID, 1);
+        mudarLabelEdicao(EDICAO_ID);
+    });
+    $("#buscarportipodata").unbind('click').bind('click', function() {
+        EDICAO_ID = $('#selectEdicaoPortal').val();
+        carregarImagem(EDICAO_ID, 1);
+        return false;
+    });
+    $('.smbt2').on('click', function() {
+        var i = $('.busca_palavra');
+        var datai = '';
+        var dataf = '';
+        var datat = '';
+        if (i.find('.q').val().length < 3) {
+            i.find('p').remove();
+            i.find('input:eq(0)').after('<p style="color: #900;font-size: 12px;padding: 0 6px;margin: 12px;margin-top: -4px;background: #ffc;">É necessário no mínimo 3 caracteres para a busca.</p>');
+            return false;
+        }
+        if ($('#dataBuscaInicial').val().length > 0) {
+            datat = $('#dataBuscaInicial').val().split('/');
+            datai = '&data_init=' + datat[0] + '-' + datat[1] + '-' + datat[2];
+        }
+        if ($('#dataBuscaFinal').val().length > 0) {
+            datat = $('#dataBuscaFinal').val().split('/');
+            dataf = '&data_end=' + datat[0] + '-' + datat[1] + '-' + datat[2];
+        }
+        var uri = i.attr('action').split('#')[0];
+        var data = i.find('.q').val();
+        data = data.replace(/\"/g, '');
+        tema = '';
+        if (i[0].hasAttribute("tema")) {
+            tema = '/' + i.attr('tema');
+        }
+        i.attr('action', uri + '#' + tema + '/?page=1&q=' + data + '&exata=1' + datai + dataf);
+        i.submit();
+    });
+    $('.busca-topo button').on('click', function() {
+        var i = $('.busca-topo');
+        var uri = i.attr('action').split('#')[0];
+        var data = i.find('[name=q]').val();
+        i.attr('action', uri + '#/p=1&q=' + data);
+        i.submit();
+    });
+    $('#dataEdicaoPortal').unbind('change').bind('change', function() {
+        $('.busca_data').submit();
+    });
+});
+
+function validaHash(form) {
+    if ($(form).attr('action').indexOf('#') == -1) {
+        $(form).find('.btn').click();
+        return false;
+    }
+}
+
+function ultima_data() {
+    $.ajax({
+        url: BASE_URL + '/apifront/portal/edicoes/edicoes_from_data.json',
+        data: {
+            subtheme: SUBTEMA
+        }
+    }).done(function(data) {
+        var obj = data;
+        if (obj.erro) {
+            alert(obj.msg);
+            return;
+        }
+        if (obj.itens && obj.itens[0]) {
+            obj.itens.sort(function(a, b) {
+                return a.id - b.id;
+            });
+            $("#dataEdicaoPortal").val(obj.itens[0].data);
+            EDICAO_ID = obj.itens[0].id;
+            carregarImagem(EDICAO_ID, 1);
+            definirUrlDiarios(EDICAO_ID);
+            populaAbas(obj.itens);
+            $('#numero-edicao').html(formatar(obj.itens[0].numero))
+        }
+    });
+}
+
+function ultimos_diarios() {
+    $.ajax({
+        url: BASE_URL + '/apifront/portal/edicoes/ultimas_edicoes.json',
+        data: {
+            subtheme: SUBTEMA
+        }
+    }).done(function(data) {
+        var obj = data;
+        if (obj.erro) {
+            return;
+        }
+        var levls = {};
+        if (obj.itens.length > 0) {
+            for (var t in obj.itens) {
+                if (!levls[obj.itens[t].data]) {
+                    levls[obj.itens[t].data] = [];
+                }
+                var curr = {
+                    'nome': obj.itens[t].numero + ' - ' + obj.itens[t].tipo_edicao_nome,
+                    'id': obj.itens[t].id
+                };
+                if (obj.itens[t].suplemento == 1) {
+                    curr.nome = curr.nome + ' SUPLEMENTO';
+                }
+                levls[obj.itens[t].data].push(curr);
+            }
+        }
+        var op = '';
+        for (var t in levls) {
+            if (op != '') op += '</optgroup>';
+            op += '<optgroup label="' + t + '">';
+            for (var g in levls[t]) {
+                op += '<option value="' + levls[t][g].id + '" >' + levls[t][g].nome + '</option>';
+            }
+        }
+        $("#selectEdicaoPortal").html(op);
+    });
+}
+
+function carregarImagem(edicao_id, capa) {
+    definirUrlDiarios(edicao_id);
+
+    if (capa == undefined) {
+        capa = '';
+    }
+
+    if (edicao_id > 0) {
+        var url = (CDN_URL != '' ? CDN_URL : BASE_URL) + ((SUBTEMA) ? '/' + SUBTEMA : '') + '/apifront/portal/edicoes/imagem_diario/' + edicao_id + '/1/imagem/' + capa;
+        var imagem = $('<div class="processing"></div>');
+        $("#imagemCapa").parent().append(imagem);
+        $("#imagemCapa").fadeOut('fast');
+        var im = new Image();
+        im.onload = function() {
+            $("#imagemCapa").attr('src', url).fadeIn('fast');
+            $("#imagemCapa").parent().find(".processing").fadeOut('slow', function() {
+                $(this).remove();
+            });
+        }
+        im.src = url;
+    }
+}
+
+function definirUrlDiarios(edicao_id) {
+    if (edicao_id > 0) {
+        var urlPdf = BASE_URL + ((SUBTEMA) ? '/' + SUBTEMA : '') + '/portal/visualizacoes/pdf/' + edicao_id + '/#e:' + edicao_id;
+        var urlHTML = BASE_URL + ((SUBTEMA) ? '/' + SUBTEMA : '') + '/portal/visualizacoes/html/' + edicao_id + '/#e:' + edicao_id;
+        var urlJornal = BASE_URL + ((SUBTEMA) ? '/' + SUBTEMA : '') + '/portal/visualizacoes/jornal/' + edicao_id + '/#e:' + edicao_id;
+        var urlFull = (CDN_URL != '' ? CDN_URL : BASE_URL) + '/portal/edicoes/download/' + edicao_id;
+        $("#downloadPdf").attr('href', urlPdf);
+        $("#downloadHTML").attr('href', urlHTML);
+        $("#downloadJornal").attr('href', urlJornal);
+        $("#baixar-diario-completo").attr('href', urlFull);
+
+        $('#edicaoDwnld').attr('href', urlFull);
+    }
+}
+
+function limpaAbas() {
+    $('#boxabas').slideUp('fast');
+}
+
+function populaAbas(obj) {
+    $('#edicao option:gt(1)').remove();
+
+    for (var j = 0; j < obj.length; j++) {
+        if (obj[j].suplemento.length > 0) {
+            $('#edicao').append('<option value="' + obj[j].id + '" >' + obj[j].suplemento + '</option>');
+        }
+    }
+
+    if (obj.length > 1) {
+        $('#boxabas').removeClass('d-none');
+        $('#boxabas li:eq(0)').addClass('active').data('idDio', obj[0].id).removeClass('d-none');
+        $('#boxabas a').unbind('click').bind('click', function(e) {
+            e.preventDefault();
+            $('#boxabas li.active').removeClass('active');
+            $(this).parent().addClass('active');
+            EDICAO_ID = $(this).parent().data('idDio');
+            carregarImagem(EDICAO_ID);
+        });
+        $('#boxabas').slideDown('fast');
+    }
+}
+
+function formatar(n) {
+    var x1 = n + '';
+    var rgx = /(\d+)(\d{3})/;
+    while (rgx.test(x1)) {
+        x1 = x1.replace(rgx, '$1' + '.' + '$2');
+    }
+    return x1;
+}
+
+function from_data(data) {
+    $.ajax({
+        url: BASE_URL + ((SUBTEMA) ? '/' + SUBTEMA : '') + '/apifront/portal/edicoes/edicoes_from_data/' + data + '.json',
+    }).done(function(obj) {
+        if (obj.erro) {
+            alert(obj.msg);
+            return;
+        }
+        limpaAbas();
+        var op = '';
+        if (data.length > 0) {
+            if (obj.itens && obj.itens[0]) {
+                var principal = obj.itens[0].id;
+                for (var t in obj.itens) {
+                    if (obj.itens[t].suplemento.length == 0) {
+                        principal = obj.itens[t].id;
+                    }
+                }
+
+                obj.itens.sort(function(a, b) {
+                    return a.id - b.id;
+                });
+                for (var t in obj.itens) {
+                    op += '<option value="' + obj.itens[t].id + '" ' + ((EDICAO_ID == obj.itens[t].id) ? 'selected="selected"' : '') + '>' + obj.itens[t].numero + ' - ' +  obj.itens[t].tipo_edicao_nome + '</option>'
+                }
+                EDICAO_ID = principal;
+                $('#abas_suplemento li').data('edicaoid', EDICAO_ID);
+                $('#abas_suplemento li').attr('data-edicaoid', EDICAO_ID);
+                carregarImagem(EDICAO_ID, 1);
+                populaAbas(obj.itens);
+                $('#numero-edicao').html(formatar(obj.itens[0].numero))
+            } else {
+                var i = $('.busca_data');
+                i.find('.btn').after('<span style="color: #ffc; font-size: 14px; background: #900; padding: 6px; float: left;" class="erro">Não há diário para esta data.</span>');
+            }
+        }
+        $("#selectEdicaoPortal").html(op);
+    });
+}
+
+function changeFace() {
+    var datat = $('#dataEdicaoPortal').val().split('/');
+    dataf = datat[2] + '-' + datat[1] + '-' + datat[0];
+    from_data(dataf);
+    var i = $('.busca_data');
+    i.find('.erro').remove();
+    return false;
+}
+
+function mudarLabelEdicao(edicao_id) {
+    $.ajax({
+        url: BASE_URL + '/apifront/portal/edicoes/busca_edicao/' + edicao_id,
+        data: {
+            subtheme: SUBTEMA
+        }
+    }).done(function(data) {
+        var obj = jQuery.parseJSON(data);
+        if (obj.erro) {
+            alert(obj.msg);
+            return;
+        }
+        $('#numero-edicao').html(formatar(obj.Edicao.numero))
+    });
+}
