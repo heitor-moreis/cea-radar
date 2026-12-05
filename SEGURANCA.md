@@ -124,7 +124,7 @@ Repositório privado e GitHub Pages juntos exigem plano pago do GitHub. Em vez d
      - `GH_OWNER = heitor-moreis`
      - `GH_REPO = cea-radar`
      - `GH_WORKFLOW = scraping.yml`
-   - No `index.html`, troque `const SCRAPE_ENDPOINT = '';` por `const SCRAPE_ENDPOINT = '/api/disparar';`.
+   - No `js/app.js` (seção 1), troque `const SCRAPE_ENDPOINT = '';` por `const SCRAPE_ENDPOINT = '/api/disparar';`.
    - A função recusa quem não passou pelo Access, recusa outras origens e limita a um disparo a cada 10 minutos.
 4. Pode apagar o `.github/workflows/disparo.yml`: o botão usa o `scraping.yml`, e ninguém chama o `disparo.yml`.
 5. Desative o GitHub Pages do repositório antigo (**Settings → Pages**) para o site antigo sair do ar.
@@ -132,7 +132,7 @@ Repositório privado e GitHub Pages juntos exigem plano pago do GitHub. Em vez d
 ## 5. O que ainda fica para depois (fora desta correção)
 
 - A tela **Usuários** e **Configurações** ainda mostram o nome e o e-mail do Fernando fixos no HTML. Isso não é segredo, mas é dado pessoal (LGPD). Troque por dados vindos do login quando houver Supabase.
-- A CSP ainda precisa de `'unsafe-inline'` porque o site usa muitos `onclick` e um `<script>` embutido. Separar o JS num `app.js` permite endurecê-la.
+- A CSP ainda precisa de `'unsafe-inline'` porque o HTML usa muitos `onclick`. O JavaScript já está separado em `js/app.js`; trocar os `onclick` por `addEventListener` permite tirar o `'unsafe-inline'`.
 - Headers como `X-Frame-Options` e `Strict-Transport-Security` não funcionam via `<meta>`. No Cloudflare Pages, crie um arquivo `_headers` na raiz:
   ```
   /*
