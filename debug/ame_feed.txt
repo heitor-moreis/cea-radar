@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Âmbar Energia</title>
+	<atom:link href="https://website.ambarenergia-am.com.br/feed/" rel="self" type="application/rss+xml" />
+	<link>https://website.ambarenergia-am.com.br</link>
+	<description></description>
+	<lastBuildDate>Wed, 20 May 2026 15:39:03 +0000</lastBuildDate>
+	<language>pt-BR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.12</generator>
+
+<image>
+	<url>https://website.ambarenergia-am.com.br/wp-content/uploads/2026/04/favicon.png</url>
+	<title>Âmbar Energia</title>
+	<link>https://website.ambarenergia-am.com.br</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Reajuste da conta de luz no Amazonas será de 3,79% para 99,65%% dos consumidores</title>
+		<link>https://website.ambarenergia-am.com.br/2026/05/20/reajuste-da-conta-de-luz-no-amazonas-sera-de-379-para-9965-dos-consumidores/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/05/20/reajuste-da-conta-de-luz-no-amazonas-sera-de-379-para-9965-dos-consumidores/#respond</comments>
+		
+		<dc:creator><![CDATA[Lenilton Junior Matos de Oliveira Nascimento]]></dc:creator>
+		<pubDate>Wed, 20 May 2026 15:39:03 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=68833</guid>
+
+					<description><![CDATA[Nova tarifa foi definida pela Aneel nesta terça-feira e passa a valer em 26 de maio Os consumidores residenciais e clientes da tarifa social, que representam cerca de 99,65%% das unidades atendidas pela Âmbar Energia Amazonas, terão um reajuste de 3,79% em suas tarifas de energia. O reajuste tarifário anual foi determinado pela Agência Nacional <a href="https://website.ambarenergia-am.com.br/2026/05/20/reajuste-da-conta-de-luz-no-amazonas-sera-de-379-para-9965-dos-consumidores/" class="more-link">...</a>]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/05/20/reajuste-da-conta-de-luz-no-amazonas-sera-de-379-para-9965-dos-consumidores/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Por que a Âmbar Energia passou a gestão para outra empresa?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/por-que-a-amazonas-energia-passou-a-gestao-para-outra-empresa/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/por-que-a-amazonas-energia-passou-a-gestao-para-outra-empresa/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 15:06:23 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=68010</guid>
+
+					<description><![CDATA[Porque a distribuidora enfrentava dificuldades financeiras e operacionais há mais de 20 anos. A transferência de controle foi uma solução para garantir que o fornecimento de energia continue funcionando e seja melhorado com novos investimentos, sob uma nova gestão.]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/por-que-a-amazonas-energia-passou-a-gestao-para-outra-empresa/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Quais são as melhorias previstas para o fornecimento de energia?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/quais-sao-as-melhorias-previstas-para-o-fornecimento-de-energia/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/quais-sao-as-melhorias-previstas-para-o-fornecimento-de-energia/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 15:05:51 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=68008</guid>
+
+					<description><![CDATA[A primeira melhoria será de ordem financeira, com a equalização de grande parte das dívidas da Âmbar Energia para restabelecer o equilíbrio econômico da empresa. O aporte de R$ 9.8 bilhões pela Âmbar vai permitir que a distribuidora tenha uma dívida compatível com o seu negócio, dando fôlego e foco para investir na melhoria da <a href="https://website.ambarenergia-am.com.br/2026/04/14/quais-sao-as-melhorias-previstas-para-o-fornecimento-de-energia/" class="more-link">...</a>]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/quais-sao-as-melhorias-previstas-para-o-fornecimento-de-energia/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>A conta de luz vai ficar mais cara?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/a-conta-de-luz-vai-ficar-mais-cara/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/a-conta-de-luz-vai-ficar-mais-cara/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 15:05:16 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=68006</guid>
+
+					<description><![CDATA[Não. A transferência de controle da Âmbar Energia para a Âmbar não vai gerar aumento na conta de luz no Amazonas ou em qualquer lugar do país. As tarifas de energia são definidas exclusivamente pela Aneel (Agência Nacional de Energia Elétrica), e não pela Âmbar. O plano de transferência de controle aprovado pelas autoridades não <a href="https://website.ambarenergia-am.com.br/2026/04/14/a-conta-de-luz-vai-ficar-mais-cara/" class="more-link">...</a>]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/a-conta-de-luz-vai-ficar-mais-cara/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>A Âmbar tem experiência nesse tipo de operação?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/a-ambar-tem-experiencia-nesse-tipo-de-operacao/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/a-ambar-tem-experiencia-nesse-tipo-de-operacao/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 15:01:25 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=68004</guid>
+
+					<description><![CDATA[A Âmbar Energia atua há mais de 10 anos na geração e comercialização de energia e transporte de gás natural, além de oferecer soluções integradas em energia. Ao longo desse período, construiu um portfólio robusto de ativos e consolidou grande experiência no setor elétrico brasileiro. A Âmbar Energia é unidade de negócio da J&#38;F S.A., <a href="https://website.ambarenergia-am.com.br/2026/04/14/a-ambar-tem-experiencia-nesse-tipo-de-operacao/" class="more-link">...</a>]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/a-ambar-tem-experiencia-nesse-tipo-de-operacao/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Como a Âmbar passou a operar a Âmbar Energia?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/como-a-ambar-passou-a-operar-a-amazonas-energia/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/como-a-ambar-passou-a-operar-a-amazonas-energia/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 15:00:44 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=68002</guid>
+
+					<description><![CDATA[A Âmbar Energia assumiu o controle acionário da distribuidora com a autorização da Agência Nacional de Energia Elétrica (Aneel), da Advocacia-Geral da União (AGU), do Ministério de Minas e Energia (MME) e da Justiça Federal, e detém a concessão de distribuição de energia elétrica para o estado do Amazonas]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/como-a-ambar-passou-a-operar-a-amazonas-energia/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>O que muda com a chegada da Âmbar?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/o-que-muda-com-a-chegada-da-ambar/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/o-que-muda-com-a-chegada-da-ambar/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 15:00:10 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=68000</guid>
+
+					<description><![CDATA[A Âmbar chega com duas prioridades urgentes: melhorar a qualidade do serviço prestado à população, por meio da modernização da rede de distribuição, e reequilibrar financeiramente a empresa, por meio de aportes de capital e medidas de gestão.]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/o-que-muda-com-a-chegada-da-ambar/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Quem é dono da Âmbar?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/quem-e-dono-da-ambar/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/quem-e-dono-da-ambar/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 14:59:22 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=67997</guid>
+
+					<description><![CDATA[A Âmbar é a unidade de negócios em energia do grupo J&#38;F, o maior grupo empresarial brasileiro. Além da Âmbar, pertencem ao grupo grandes empresas, como a JBS, a maior produtora global de alimentos à base proteínas; a Eldorado Brasil, uma das fábricas de celulose mais modernas do mundo; a Flora Higiene e Cosméticos, líder <a href="https://website.ambarenergia-am.com.br/2026/04/14/quem-e-dono-da-ambar/" class="more-link">...</a>]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/quem-e-dono-da-ambar/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Quem é a Âmbar Energia?</title>
+		<link>https://website.ambarenergia-am.com.br/2026/04/14/quem-e-a-ambar-energia/</link>
+					<comments>https://website.ambarenergia-am.com.br/2026/04/14/quem-e-a-ambar-energia/#respond</comments>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 14:56:10 +0000</pubDate>
+				<category><![CDATA[Sem categoria]]></category>
+		<guid isPermaLink="false">https://website.ambarenergia-am.com.br/?p=67994</guid>
+
+					<description><![CDATA[A Âmbar Energia está entre as maiores geradoras de energia do Brasil. Possui um parque gerador composto por 59 unidades localizadas em 14 estados que, juntas, têm capacidade de geração de 6,3 gigawatts. Comprometida com a diversificação da matriz energética nacional, tem usinas hidrelétricas, solares, a biomassa, a biogás, a gás natural, a óleo combustível <a href="https://website.ambarenergia-am.com.br/2026/04/14/quem-e-a-ambar-energia/" class="more-link">...</a>]]></description>
+		
+					<wfw:commentRss>https://website.ambarenergia-am.com.br/2026/04/14/quem-e-a-ambar-energia/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

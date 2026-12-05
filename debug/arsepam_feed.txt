@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Arsepam</title>
+	<atom:link href="https://www.arsepam.am.gov.br/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.arsepam.am.gov.br</link>
+	<description>Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas</description>
+	<lastBuildDate>Thu, 05 Nov 2026 16:00:12 +0000</lastBuildDate>
+	<language>pt-BR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.arsepam.am.gov.br/wp-content/uploads/2021/06/cropped-brasao-gov-32x32.png</url>
+	<title>Arsepam</title>
+	<link>https://www.arsepam.am.gov.br</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Arsepam define regras para destinação de créditos judiciais do gás natural</title>
+		<link>https://www.arsepam.am.gov.br/arsepam-define-regras-para-destinacao-de-creditos-judiciais-do-gas-natural/</link>
+		
+		<dc:creator><![CDATA[Beatriz Aquino da Silva Menezes]]></dc:creator>
+		<pubDate>Thu, 05 Nov 2026 15:55:33 +0000</pubDate>
+				<category><![CDATA[Notícias]]></category>
+		<guid isPermaLink="false">https://www.arsepam.am.gov.br/?p=243669</guid>
+
+					<description><![CDATA[Resolução estabelece que os valores recebidos pela concessionária sejam registrados em conta específica e destinados aos usuários do serviço A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) estabeleceu regras para a destinação de créditos judiciais recebidos pela concessionária de gás natural canalizado. Conforme a Resolução nº 006/2026, publicada no [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Resolução estabelece que os valores recebidos pela concessionária sejam registrados em conta específica e destinados aos usuários do serviço</p>
+
+
+
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="682" src="https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_define_regras_para_destinacao_de_creditos_judiciais_do_gas_natural_FOTO_DIVULGACAO_ARSEPAM-2-1024x682.jpeg" alt="Arsepam define regras para destinacao de creditos judiciais do gas natural FOTO DIVULGACAO ARSEPAM " class="wp-image-243670" srcset="https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_define_regras_para_destinacao_de_creditos_judiciais_do_gas_natural_FOTO_DIVULGACAO_ARSEPAM-2-1024x682.jpeg 1024w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_define_regras_para_destinacao_de_creditos_judiciais_do_gas_natural_FOTO_DIVULGACAO_ARSEPAM-2-300x200.jpeg 300w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_define_regras_para_destinacao_de_creditos_judiciais_do_gas_natural_FOTO_DIVULGACAO_ARSEPAM-2-768x512.jpeg 768w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_define_regras_para_destinacao_de_creditos_judiciais_do_gas_natural_FOTO_DIVULGACAO_ARSEPAM-2-1536x1023.jpeg 1536w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_define_regras_para_destinacao_de_creditos_judiciais_do_gas_natural_FOTO_DIVULGACAO_ARSEPAM-2.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<p class="wp-block-paragraph">A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) estabeleceu regras para a destinação de créditos judiciais recebidos pela concessionária de gás natural canalizado. Conforme a Resolução nº 006/2026, publicada no Diário Oficial do Estado, em 29 de outubro, os valores deverão ser registrados em uma conta específica e utilizados em benefício dos usuários do serviço, de acordo com a legislação.</p>
+
+
+
+<p class="wp-block-paragraph">A norma regulamenta a destinação de créditos obtidos em decisões judiciais relacionadas à exclusão do ICMS da base de cálculo do PIS/Cofins e à não incidência de PIS/Cofins, conforme a Lei Estadual nº 6.866/2024. Também define como os recursos devem ser registrados, acompanhados e utilizados.</p>
+
+
+
+<p class="wp-block-paragraph">O diretor-presidente da Arsepam, Ricardo Lasmar, destaca que a resolução estabelece critérios para o controle dos valores e a prestação de contas pela concessionária.</p>
+
+
+
+<p class="wp-block-paragraph">“Com regras para registro, acompanhamento e prestação de contas, a resolução estabelece como esses recursos devem ser destinados em benefício dos usuários do serviço de gás natural canalizado”, afirma o diretor-presidente da Arsepam.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Destinação e acompanhamento dos recursos</strong></p>
+
+
+
+<p class="wp-block-paragraph">Após os descontos autorizados pela resolução, os valores deverão ser depositados em uma conta específica, chamada “Conta Gráfica”, e utilizados em benefício dos usuários do serviço, conforme as finalidades previstas na legislação.</p>
+
+
+
+<p class="wp-block-paragraph">A concessionária poderá descontar despesas legais, tributos, encargos e custos relacionados aos processos, desde que apresente documentação comprobatória e obtenha validação da Arsepam. Também deverá demonstrar que esses valores não foram compensados anteriormente em revisões tarifárias.</p>
+
+
+
+<p class="wp-block-paragraph">A Arsepam acompanhará a movimentação e o saldo da conta. A concessionária deverá apresentar, anualmente, relatório com os valores recebidos, as despesas realizadas, a utilização dos recursos e o saldo restante. Os valores remanescentes serão atualizados pelo IGP-DI ou por outro índice oficial que venha a substituí-lo.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Consideração nas revisões tarifárias</strong></p>
+
+
+
+<p class="wp-block-paragraph">A resolução determina que a utilização dos recursos seja considerada nas futuras Revisões Tarifárias Ordinárias (RTOs), com o objetivo de contribuir para a moderação das tarifas e evitar que os mesmos valores sejam considerados mais de uma vez no cálculo tarifário.</p>
+
+
+
+<p class="wp-block-paragraph">A Resolução nº 006/2026 entrou em vigor na data de sua publicação.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência</title>
+		<link>https://www.arsepam.am.gov.br/arsepam-atualiza-regras-do-passe-legal-intermunicipal-para-pessoas-com-deficiencia/</link>
+		
+		<dc:creator><![CDATA[Beatriz Aquino da Silva Menezes]]></dc:creator>
+		<pubDate>Wed, 04 Nov 2026 17:45:50 +0000</pubDate>
+				<category><![CDATA[Notícias]]></category>
+		<guid isPermaLink="false">https://www.arsepam.am.gov.br/?p=243663</guid>
+
+					<description><![CDATA[Resolução autoriza normas do benefício no transporte rodoviário e hidroviário e estabelece prazo para adaptação das empresas Pessoas com Deficiência (PcD) que utilizam o transporte intermunicipal no Amazonas passam a contar com regras atualizadas para o Passe Legal Intermunicipal. A Resolução nº 007/2026, publicada no Diário Oficial do Estado, em 29 de outubro, autoriza as [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Resolução autoriza normas do benefício no transporte rodoviário e hidroviário e estabelece prazo para adaptação das empresas</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="682" src="https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_atualiza_regras_Passe_Legal_Intermunicipal_FOTO_DIVULGACAO_ARSEPAM_4-3-1024x682.jpeg" alt="Arsepam atualiza regras Passe Legal Intermunicipal FOTO DIVULGACAO ARSEPAM 4 3" class="wp-image-243664" srcset="https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_atualiza_regras_Passe_Legal_Intermunicipal_FOTO_DIVULGACAO_ARSEPAM_4-3-1024x682.jpeg 1024w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_atualiza_regras_Passe_Legal_Intermunicipal_FOTO_DIVULGACAO_ARSEPAM_4-3-300x200.jpeg 300w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_atualiza_regras_Passe_Legal_Intermunicipal_FOTO_DIVULGACAO_ARSEPAM_4-3-768x512.jpeg 768w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_atualiza_regras_Passe_Legal_Intermunicipal_FOTO_DIVULGACAO_ARSEPAM_4-3-1536x1023.jpeg 1536w, https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/Arsepam_atualiza_regras_Passe_Legal_Intermunicipal_FOTO_DIVULGACAO_ARSEPAM_4-3.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Pessoas com Deficiência (PcD) que utilizam o transporte intermunicipal no Amazonas passam a contar com regras atualizadas para o Passe Legal Intermunicipal. A Resolução nº 007/2026, publicada no Diário Oficial do Estado, em 29 de outubro, autoriza as normas referentes ao benefício e define responsabilidades dos órgãos públicos e das empresas de transporte.</p>
+
+
+
+<p class="wp-block-paragraph">A medida também contempla pessoas com Transtorno do Espectro Autista (TEA) e mantém a previsão de gratuidade e desconto, conforme os critérios estabelecidos na resolução. A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) ficará responsável pela regulação e fiscalização do uso do benefício, enquanto a Secretaria de Estado dos Direitos da Pessoa com Deficiência (SEPcD) cuidará dos procedimentos de solicitação, análise, emissão, renovação e cancelamento das carteiras.</p>
+
+
+
+<p class="wp-block-paragraph">O diretor-presidente da Arsepam, Ricardo Lasmar, destaca que a atualização reúne as regras do benefício e esclarece os procedimentos para usuários e empresas de transporte.</p>
+
+
+
+<p class="wp-block-paragraph">“Com a consolidação das normas, buscamos dar mais clareza sobre o funcionamento do Passe Legal e contribuir para que o benefício seja aplicado corretamente no transporte intermunicipal”, afirma o diretor-presidente da Arsepam.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Gratuidade, desconto e solicitação da passagem</strong></p>
+
+
+
+<p class="wp-block-paragraph">A resolução prevê duas vagas gratuitas por veículo ou embarcação para Pessoas com Deficiência (PcD), que atendam ao critério de renda individual ou familiar de até dois salários mínimos. Após o preenchimento dessas vagas, os demais beneficiários têm direito a, no mínimo, 50% de desconto no valor da passagem.</p>
+
+
+
+<p class="wp-block-paragraph">Para solicitar a passagem gratuita, o beneficiário deve procurar o ponto de venda da empresa transportadora com pelo menos três horas de antecedência em relação à saída da linha do ponto inicial. A emissão do bilhete é obrigatória, e a passagem de retorno também pode ser solicitada no mesmo momento, conforme as regras da resolução.</p>
+
+
+
+<p class="wp-block-paragraph">A carteira poderá registrar até três acompanhantes, mas apenas um poderá utilizar os direitos previstos para o acompanhante em cada viagem. O cadastro não garante, por si só, gratuidade ou desconto. Quando estiver acompanhando o beneficiário, a pessoa acompanhante terá prioridade e, sempre que possível, deverá ocupar assento próximo.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Adaptação das empresas</strong></p>
+
+
+
+<p class="wp-block-paragraph">As empresas de transporte terão 90 dias, a partir da publicação da resolução, para adequar procedimentos, sistemas e canais de atendimento às novas regras. As carteiras já emitidas continuam válidas até a data de vencimento.</p>
+
+
+
+<p class="wp-block-paragraph">A Resolução nº 007/2026 revoga as Resoluções nº 005/2019 e nº 002/2020 e entrou em vigor na data da publicação.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Arsepam reforça fiscalização da gratuidade para pessoas idosas no transporte intermunicipal</title>
+		<link>https://www.arsepam.am.gov.br/arsepam-reforca-fiscalizacao-da-gratuidade-para-pessoas-idosas-no-transporte-intermunicipal/</link>
+		
+		<dc:creator><![CDATA[Beatriz Aquino da Silva Menezes]]></dc:creator>
+		<pubDate>Mon, 22 Jun 2026 13:58:11 +0000</pubDate>
+				<category><![CDATA[Notícias]]></category>
+		<guid isPermaLink="false">https://www.arsepam.am.gov.br/?p=243512</guid>
+
+					<description><![CDATA[Blitz integrou as ações da campanha Junho Violeta em Manaus Fotos: Arquivo/Arsepam Garantir que o direito à gratuidade da pessoa idosa seja respeitado no transporte intermunicipal exige fiscalização, orientação e a atuação integrada dos órgãos públicos. Com esse objetivo, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam), em parceria [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Blitz integrou as ações da campanha Junho Violeta em Manaus</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/1dd05155-dc0b-4866-b6ea-493684b0fb33-1024x768.jpg" alt="Imagem do site" class="wp-image-250000"/></figure>
+
+
+
+<p class="wp-block-paragraph">Fotos: Arquivo/Arsepam</p>
+
+
+
+<p class="wp-block-paragraph">Garantir que o direito à gratuidade da pessoa idosa seja respeitado no transporte intermunicipal exige fiscalização, orientação e a atuação integrada dos órgãos públicos. Com esse objetivo, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam), em parceria com a Secretaria de Estado de Justiça, Direitos Humanos e Cidadania (Sejusc) e o Conselho Estadual dos Direitos da Pessoa Idosa, realizou, na quarta e nesta quinta-feira (17 e 18/06), uma ação de fiscalização no Terminal Rodoviário de Manaus e no Porto de Manaus, como parte da programação do Junho Violeta.</p>
+
+
+
+<p class="wp-block-paragraph">Durante a ação, as equipes verificaram o cumprimento da legislação por empresas do transporte rodoviário intermunicipal e por embarcações que operam o transporte hidroviário intermunicipal. Além das inspeções, os passageiros receberam orientações sobre o benefício, os critérios para acesso e os canais disponíveis para denúncias e esclarecimento de dúvidas.</p>
+
+
+
+<p class="wp-block-paragraph">O diretor-presidente da Arsepam, Ricardo Lasmar, destacou que nenhuma irregularidade foi constatada durante a fiscalização, demonstrando que os operadores abordados estavam assegurando o direito à gratuidade previsto em lei.</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/ba7bf53a-1da0-4a2e-a3ac-6c58e1aaa0a0-3-1024x768.jpg" alt="Imagem do site" class="wp-image-250004"/></figure>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/5b3885e2-c995-44da-89a1-e9ca0e0b990d-1024x681.jpg" alt="Imagem do site" class="wp-image-250005"/></figure>
+
+
+
+<p class="wp-block-paragraph">Fotos: Arquivo/Arsepam</p>
+
+
+
+<p class="wp-block-paragraph">“Nosso papel é acompanhar de perto a prestação do serviço e garantir que os direitos dos usuários sejam respeitados. Essa atuação integrada permite orientar passageiros, fortalecer a fiscalização e assegurar que a gratuidade prevista em lei seja cumprida tanto no transporte rodoviário quanto no hidroviário”, afirmou.</p>
+
+
+
+<p class="wp-block-paragraph">A presidente do Conselho Estadual dos Direitos da Pessoa Idosa, Lilia Duarte Albuquerque, ressaltou que a ação faz parte de um trabalho conjunto voltado à proteção e ao fortalecimento dos direitos da população idosa.</p>
+
+
+
+<p class="wp-block-paragraph">“Em parceria com a Arsepam, estamos realizando uma blitz de fiscalização para verificar o cumprimento da nossa lei, da Política de Transporte Intermunicipal, tanto no modal aquaviário quanto no rodoviário, buscando compreender como está ocorrendo o processo de concessão da gratuidade, se ele está sendo cumprido e de que forma isso está acontecendo. Neste mês, estamos realizando uma ação integrada com toda a rede de proteção dos direitos da pessoa idosa”, destacou.</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/7e3e0121-ae9b-465e-8fef-19722cbdff72-2-1024x682.jpg" alt="Imagem do site" class="wp-image-250008"/></figure>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/574a1c6d-6d7b-47d6-9388-58f16f9c1cf4-1024x681.jpg" alt="Imagem do site" class="wp-image-250009"/></figure>
+
+
+
+<p class="wp-block-paragraph">Fotos: Arquivo/Arsepam</p>
+
+
+
+<p class="wp-block-paragraph">A aposentada Maria Zoleide Prata, de 71 anos, contou que utiliza regularmente o benefício para viajar até a comunidade de Boca do Mocambo, em Parintins. “Os que são mais novos do que eu pagam R$ 100 pela passagem. Como eu já tenho 71 anos, pago apenas meia passagem, R$ 50”, relatou.</p>
+
+
+
+<p class="wp-block-paragraph">Quem também aprovou a iniciativa foi a aposentada Raimunda Souza, de 72 anos, passageira com destino a Itacoatiara. Segundo ela, o benefício facilita seus deslocamentos frequentes pelo interior do estado. “Consegui a gratuidade, ida e volta. Sempre consigo. Viajo muito para Itacoatiara. Agora vou viajar para Parintins, passar o boi”, contou.</p>
+
+
+
+<p class="wp-block-paragraph">Além do caráter fiscalizatório, a iniciativa também teve papel educativo, levando informações aos usuários e reforçando a importância do cumprimento da legislação por parte das empresas operadoras. O trabalho integrado entre os órgãos permitiu ampliar o diálogo com passageiros e trabalhadores do setor, fortalecendo a cultura de respeito aos direitos da pessoa idosa.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Festival de Parintins 2026: Arsepam prorroga prazo de inscrições com vistas a autorização temporária para embarcações</title>
+		<link>https://www.arsepam.am.gov.br/festival-de-parintins-2026-arsepam-prorroga-prazo-de-inscricoes-com-vistas-a-autorizacao-temporaria-para-embarcacoes/</link>
+		
+		<dc:creator><![CDATA[Beatriz Aquino da Silva Menezes]]></dc:creator>
+		<pubDate>Mon, 22 Jun 2026 13:56:59 +0000</pubDate>
+				<category><![CDATA[Notícias]]></category>
+		<guid isPermaLink="false">https://www.arsepam.am.gov.br/?p=243509</guid>
+
+					<description><![CDATA[Operadores interessados têm até sexta-feira para participar do chamamento público e reforçar a oferta do transporte hidroviário Fotos: Raquel Oliveira/Arsepam A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) prorrogou até sexta-feira (19/06) o prazo de inscrições do Edital de Chamamento Público Emergencial nº 002/2026, destinado à seleção de operadores [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Operadores interessados têm até sexta-feira para participar do chamamento público e reforçar a oferta do transporte hidroviário</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/3eb24050-8790-4fbe-b007-fd08d6e99eab-1024x682.jpg" alt="Imagem do site" class="wp-image-249843"/></figure>
+
+
+
+<p class="wp-block-paragraph">Fotos: Raquel Oliveira/Arsepam</p>
+
+
+
+<p class="wp-block-paragraph">A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) prorrogou até sexta-feira (19/06) o prazo de inscrições do Edital de Chamamento Público Emergencial nº 002/2026, destinado à seleção de operadores interessados em obter autorização temporária para atuar no transporte hidroviário intermunicipal durante o Festival de Parintins 2026.</p>
+
+
+
+<p class="wp-block-paragraph">A decisão estende o período para que mais operadores possam participar do processo de habilitação, contribuindo para reforçar a oferta de embarcações autorizadas no trecho Manaus–Parintins–Manaus durante um dos maiores eventos culturais do estado.</p>
+
+
+
+<p class="wp-block-paragraph">O diretor-presidente da Arsepam, Ricardo Lasmar, destaca que a decisão permite que mais operadores regularizem sua participação e contribuam para uma operação ainda mais organizada. “Nosso objetivo é assegurar que a população conte com um transporte hidroviário seguro, fiscalizado e com oferta suficiente para atender à grande demanda do Festival de Parintins”, afirmou.</p>
+
+
+
+<p class="wp-block-paragraph">O chamamento público é destinado exclusivamente aos operadores do subsistema alternativo, na modalidade fretamento, que desejam obter autorização temporária, em caráter excepcional, para atuar durante o período das festividades na Ilha Tupinambarana.</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/002a937a-7c52-4c8a-af4d-0f458540279b-1024x682.jpg" alt="Imagem do site" class="wp-image-249844"/></figure>
+
+
+
+<p class="wp-block-paragraph">Fotos: Raquel Oliveira/Arsepam</p>
+
+
+
+<p class="wp-block-paragraph">Os interessados devem protocolar a documentação exigida até o dia 19 de junho. Entre os documentos obrigatórios estão o requerimento dirigido ao diretor-presidente da Arsepam, solicitando a autorização para exploração da linha temporária, com a indicação da data de partida e da data de retorno da embarcação, além do comprovante de inscrição no CNPJ, documentos do representante legal, Certificado de Registro da Embarcação, Certificado de Segurança da Navegação, apólice do seguro obrigatório e autorização emitida pela Marinha do Brasil para o exercício de 2026.</p>
+
+
+
+<p class="wp-block-paragraph">Após o encerramento das inscrições, a Arsepam realizará a análise documental e poderá promover diligências e inspeções para verificar as condições operacionais e de segurança das embarcações.</p>
+
+
+
+<p class="wp-block-paragraph">O edital completo, com o cronograma atualizado e os critérios de habilitação, está disponível no site da Arsepam&nbsp;<a href="http://(www.arsepam.am.gov.br/">(www.arsepam.am.gov.br</a>).</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>SEPcD participa da Ouvidoria Cidadã e oferece serviços gratuitos para pessoas com deficiência em Manaus</title>
+		<link>https://www.arsepam.am.gov.br/sepcd-participa-da-ouvidoria-cidada-e-oferece-servicos-gratuitos-para-pessoas-com-deficiencia-em-manaus/</link>
+		
+		<dc:creator><![CDATA[Beatriz Aquino da Silva Menezes]]></dc:creator>
+		<pubDate>Mon, 22 Jun 2026 13:55:48 +0000</pubDate>
+				<category><![CDATA[Notícias]]></category>
+		<guid isPermaLink="false">https://www.arsepam.am.gov.br/?p=243506</guid>
+
+					<description><![CDATA[Ação acontece nos dias 18 e 19 de junho, no Terminal Rodoviário, com orientações e solicitações de documentos como Passe Livre Intermunicipal e Ciptea Fotos: Raquel Oliveira/Arsepam A Secretaria de Estado dos Direitos da Pessoa com Deficiência (SEPcD) participará, na quinta e sexta-feira (18 e 19/06), da ação “Ouvidoria Cidadã – Inclusão em Movimento”, promovida [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Ação acontece nos dias 18 e 19 de junho, no Terminal Rodoviário, com orientações e solicitações de documentos como Passe Livre Intermunicipal e Ciptea</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/c08ffe22-c745-4570-a894-645b9f974b7b.jpg" alt="Imagem do site" class="wp-image-249805"/></figure>
+
+
+
+<p class="wp-block-paragraph">Fotos: Raquel Oliveira/Arsepam</p>
+
+
+
+<p class="wp-block-paragraph">A Secretaria de Estado dos Direitos da Pessoa com Deficiência (SEPcD) participará, na quinta e sexta-feira (18 e 19/06), da ação “Ouvidoria Cidadã – Inclusão em Movimento”, promovida pela Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam). A atividade será realizada no Terminal Rodoviário Engenheiro Huascar Angelim, localizado na zona centro-sul de Manaus, com atendimento ao público das 8h às 14h.</p>
+
+
+
+<p class="wp-block-paragraph">Durante a ação, a equipe da SEPcD prestará orientações sobre os benefícios e realizará solicitações gratuitas da Carteira Intermunicipal de Passe Livre e da Carteira de Identificação da Pessoa com Transtorno do Espectro Autista (Ciptea).</p>
+
+
+
+<p class="wp-block-paragraph">De acordo com a secretária da SEPcD, Soraid Naveca, a iniciativa busca promover à informação sobre os direitos das pessoas com deficiência e facilitar o acesso aos benefícios garantidos por lei.</p>
+
+
+
+<p class="wp-block-paragraph">“A SEPcD participa dessas ações governamentais com o objetivo de informar o público PcD sobre seus direitos e os benefícios proporcionados por esses documentos. Também buscamos aproximar nossos serviços da população, seguindo as diretrizes do governador Roberto Cidade, para ampliar a inclusão social e a acessibilidade”, destacou a secretária.</p>
+
+
+
+<p class="wp-block-paragraph">Segundo a supervisora da SEPcD, Michela Santos, esta será a sétima edição da Ouvidoria Cidadã com a participação da secretaria. A ação, realizada em parceria com a Arsepam, tem como objetivo descentralizar os atendimentos e aproximar os serviços públicos da população.</p>
+
+
+
+<p class="wp-block-paragraph">“Estaremos oferecendo todas as informações necessárias por meio de dois guichês de atendimento. Nossa equipe também estará apta a formalizar os pedidos das carteiras para as pessoas com deficiência”, explicou Michela Santos.</p>
+
+
+
+<p class="wp-block-paragraph">A expectativa é facilitar o acesso da população aos serviços públicos, assegurando mais agilidade no atendimento e promovendo a inclusão social por meio da oferta de documentos que garantem direitos e benefícios às pessoas com deficiência.</p>
+
+
+
+<figure class="wp-block-image"><img decoding="async" src="https://www.agenciaamazonas.am.gov.br/wp-content/uploads/2026/06/53d95787-db83-4a80-b67c-e70eb30dc2eb.jpg" alt="Imagem do site" class="wp-image-249806"/></figure>
+
+
+
+<p class="wp-block-paragraph">Fotos: Raquel Oliveira/Arsepam</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Documentos necessários para solicitação do Passe Livre e Ciptea</strong></p>
+
+
+
+<p class="wp-block-paragraph">Beneficiário:<br>• Foto 3×4 atual (fundo branco)<br>• RG / CIN e CPF<br>• Comprovante de residência (máx. 90 dias)<br>• Laudo Médico com CID<br>• Tipagem Sanguínea<br>•<br>Responsável:<br>• RG / CIN e CPF<br>• Comprovante de residência<br>• E-mail e Telefone de contato<br>• Maiores de 18: Apresentar Curatela<br>• Menores de 18: Guarda (se não for pai/mãe)</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>
