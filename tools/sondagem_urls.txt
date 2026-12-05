@@ -1,6 +1,0 @@
-doeam_dl https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/18294
-doeam_html https://diario.imprensaoficial.am.gov.br/portal/visualizacoes/html/18294
-ons_js https://www.ons.org.br/Style%20Library/custom/js/wp_noticias.js
-anp_cp31 https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-31-2026
-anp_art https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento
-gnews_ccee https://news.google.com/rss/search?q=site:ccee.org.br+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419
