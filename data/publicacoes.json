@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "ultima_coleta": "05/12/2026 02:07",
+ "ultima_coleta": "05/12/2026 02:12",
  "mes_ano": "Dez/2026",
  "total": 72,
  "fontes": 20,
@@ -18,7 +18,7 @@
    "relevantes": 0,
    "erro": "HTTP 404 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)",
    "ultima_ok": null,
-   "falhas_seguidas": 2,
+   "falhas_seguidas": 3,
    "via": null
   },
   "DOE-AM": {
@@ -29,7 +29,7 @@
    "itens_lidos": 527,
    "relevantes": 2,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -41,7 +41,7 @@
    "itens_lidos": 25,
    "relevantes": 16,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -53,7 +53,7 @@
    "itens_lidos": 30,
    "relevantes": 10,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -65,7 +65,7 @@
    "itens_lidos": 31,
    "relevantes": 6,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -77,7 +77,7 @@
    "itens_lidos": 30,
    "relevantes": 12,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -89,7 +89,7 @@
    "itens_lidos": 30,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -101,7 +101,7 @@
    "itens_lidos": 30,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -113,7 +113,7 @@
    "itens_lidos": 46,
    "relevantes": 8,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -125,7 +125,7 @@
    "itens_lidos": 14,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -137,7 +137,7 @@
    "itens_lidos": 62,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -149,7 +149,7 @@
    "itens_lidos": 1,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -161,7 +161,7 @@
    "itens_lidos": 9,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -173,7 +173,7 @@
    "itens_lidos": 20,
    "relevantes": 10,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -185,7 +185,7 @@
    "itens_lidos": 5,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -197,7 +197,7 @@
    "itens_lidos": 139,
    "relevantes": 2,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -209,7 +209,7 @@
    "itens_lidos": 10,
    "relevantes": 3,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -221,7 +221,7 @@
    "itens_lidos": 10,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -233,7 +233,7 @@
    "itens_lidos": 1,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -245,16 +245,16 @@
    "itens_lidos": 15,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:04",
+   "ultima_ok": "05/12/2026 02:08",
    "falhas_seguidas": 0,
    "via": null
   }
  },
  "stats": {
   "critico": 0,
-  "alto": 5,
+  "alto": 4,
   "medio": 32,
-  "baixo": 35,
+  "baixo": 36,
   "consultas_abertas": 11,
   "prazos_ativos": 13,
   "prazos_15_dias": 3,
@@ -284,7 +284,7 @@
    "data": "02/12/2026",
    "data_estimada": false,
    "impacto": "alto",
-   "motivo": "Regra nova ou alterada; cita diretamente a CEA ou o seu entorno (Sistemas Isolados). Avaliar impacto interno.",
+   "motivo": "Regra nova ou alterada; trata de Sistema isolado, Reforma tributária. Avaliar impacto interno.",
    "tags": [
     "alto",
     "energia",
@@ -305,35 +305,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
-  },
-  {
-   "id": "efe60690b943",
-   "titulo": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "motivo": "Publicação com prazo até 30/04/2027; cita diretamente a CEA ou o seu entorno (sistemas isolados).",
-   "tags": [
-    "alto",
-    "energia",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Sistema isolado",
-    "CDE"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
-   "desc": "Cerca de 2,7 milhões de famílias beneficiárias da Tarifa Social precisam ajustar a titularidade da conta de luz ou o endereço para continuar a receber o desconto",
-   "prazo": "30/04/2027",
-   "prazo_trecho": "de 2026 a 29 de janeiro de 2027, sobre o tratamento das famílias que não regularizarem o cadastro até 30 de abril. A proposta da ANEEL prevê o bloqueio temporário do benefício, com possibilidade de",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "560c766de9f7",
@@ -343,7 +316,7 @@
    "data": "30/11/2026",
    "data_estimada": false,
    "impacto": "alto",
-   "motivo": "Mudança de tarifa; cita diretamente a CEA ou o seu entorno (Urucu). Avaliar impacto interno.",
+   "motivo": "Mudança de tarifa; cita diretamente a CEA ou o seu entorno (CIGÁS). Avaliar impacto interno.",
    "tags": [
     "alto",
     "energia",
@@ -361,7 +334,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:04",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "f9974a5201c8",
@@ -386,7 +360,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "3f9bc43dcbab",
@@ -411,7 +386,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "tipo": "Legislação"
+   "tipo": "Legislação",
+   "notificado": false
   },
   {
    "id": "4b76cb280cdb",
@@ -437,7 +413,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "8ae55cee024c",
@@ -463,7 +440,8 @@
    "prazo_trecho": "eletrônicos por eles emitidos ou a eles destinados. A consulta terá prazo de 45 dias, encerrando-se em 17/01/2027, e a audiência pública sobre o tema está marcada para 27/01/2027. Trata-se de uma das",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "79000f7a9858",
@@ -487,7 +465,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "f5e4c8ff9a82",
@@ -514,7 +493,8 @@
    "prazo_trecho": "responsável: Superintendência de Distribuição e Logística Período da Consulta Pública : 07/12/2026 a 21/12/2026 Data da Audiência Pública : 12/01/2027 Horário da Audiência Pública : 9h30 às 12h30",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "441e6463d450",
@@ -540,7 +520,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "cb832e45aa26",
@@ -568,7 +549,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "66f4b6834e34",
@@ -593,7 +575,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "e64ce69283d1",
@@ -620,7 +603,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "2431d6b9d922",
@@ -630,7 +614,7 @@
    "data": "03/12/2026",
    "data_estimada": false,
    "impacto": "medio",
-   "motivo": "Consulta sobre a agenda regulatória com prazo até 01/02/2027, mas assunto fora da atuação da CEA.",
+   "motivo": "Consulta/audiência pública com prazo até 01/02/2027, mas assunto fora da atuação da CEA.",
    "tags": [
     "medio",
     "gas",
@@ -650,7 +634,8 @@
    "prazo_trecho": "responsável: Superintendência de Desenvolvimento e Produção Período da Consulta Pública : 04/12/2026 a 01/02/2027 Data da Audiência Pública : 25/02/2027 Horário da Audiência Pública : 14h às 18h00 Link",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "92378a61f5fd",
@@ -660,7 +645,7 @@
    "data": "03/12/2026",
    "data_estimada": false,
    "impacto": "medio",
-   "motivo": "Consulta sobre a agenda regulatória com prazo até 17/01/2027, mas assunto fora da atuação da CEA.",
+   "motivo": "Consulta/audiência pública com prazo até 17/01/2027, mas assunto fora da atuação da CEA.",
    "tags": [
     "medio",
     "consulta",
@@ -679,7 +664,8 @@
    "prazo_trecho": "responsável: Superintendência de Defesa da Concorrência (SDC) Período da Consulta Pública: 04/12/2026 a 17/01/2027 (45 dias) Data da Audiência Pública: 27/01/2027 (prazo para inscrição: 20/01/2027)",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "ae40f7a44eff",
@@ -708,7 +694,8 @@
    "prazo_trecho": "Superintendência de Infraestrutura e Movimentação (SIM) Período da Consulta Pública: 04/12/2026 a 17/01/2027 Data da Audiência Pública: 17/02/2027 Horário da Audiência Pública: 14 às 18h Clique",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "40948833223e",
@@ -734,7 +721,8 @@
    "prazo_trecho": "Unidade responsável: Superintendência de Promoção de Licitações Período da consulta pública: 4/12/2026 a 18/1/2027 Data da audiência pública: 2/2/2027 Horário da audiência pública: 14h00 às 17h00 Link",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "5f09616a4351",
@@ -761,7 +749,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "7698e88f5001",
@@ -787,7 +776,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "6ed1269ef4b6",
@@ -813,7 +803,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "5d5d939e4a11",
@@ -840,7 +831,8 @@
    "prazo_trecho": "aprimorar o Banco de Preços de Referência da ANEEL. Período de contribuições vai de 3 de dezembro de 2026 a 28 de fevereiro de 2027. As contribuições serão recebidas do dia 3 de dezembro de 2026 até 28 de fevereiro de",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "a1cd8cda2631",
@@ -869,7 +861,8 @@
    "prazo_trecho": "caráter obrigatório; As contribuições para a consulta pública podem ser enviadas de 3 de dezembro de 2026 a 3 de março de 2027, na modalidade intercâmbio documental, pelo e-mail: cp047_2026@aneel.gov.br . Para mais",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "2de3ad255ff4",
@@ -893,7 +886,8 @@
    "prazo_trecho": "novas demandas oriundas do mercado e da sociedade. Próximos passos Encerrado o prazo da consulta prévia em 11/12, a ANP fará a análise técnica de todas as manifestações recebidas. Em seguida, a",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "47c8d5c514f0",
@@ -920,7 +914,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "fa7e289c0408",
@@ -945,7 +940,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "08f0aed2697d",
@@ -971,7 +967,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "85fe78bdd0b5",
@@ -1000,7 +997,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "62a1082271fa",
@@ -1026,7 +1024,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "b91051b1e9b7",
@@ -1055,7 +1054,8 @@
    "prazo_trecho": "Unidade responsável : Superintendência de Conteúdo Local Período da consulta pública: 01/12/2026 a 15/12/2026 Data da audiência pública : 21/12/2026 Horário da audiência pública: 10h00 às 12h00",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "2e67d833246b",
@@ -1082,7 +1082,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "0a179f65c052",
@@ -1107,7 +1108,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "e7c189679c50",
@@ -1134,7 +1136,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "10ff452d1aa1",
@@ -1161,7 +1164,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "12d59f23dfb8",
@@ -1186,7 +1190,8 @@
    "prazo_trecho": "denado pelo MME, em reunião marcada para 4 de dezembro de 2026. O comitê terá o prazo de 60 dias para aprovar o planejamento financeiro. Com a aprovação, a ANEEL autoriza o recolhimento dos recursos e",
    "prazo_estimado": true,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "3d335669d825",
@@ -1211,7 +1216,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "b56b34323405",
@@ -1236,7 +1242,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "482e71e00b56",
@@ -1263,7 +1270,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "5ba8f5d1d38b",
@@ -1287,7 +1295,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "6905b5082101",
@@ -1309,7 +1318,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "b694e9ab4478",
@@ -1332,7 +1342,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "057acd54e7dd",
@@ -1355,7 +1366,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "1552a9aa4a38",
@@ -1381,7 +1393,8 @@
    "prazo_trecho": "da Conceição, cruzamento com a Rua Santa Ana, bairro Cidade de Deus, zona Leste de Manaus Período: 9 a 11 de dezembro Horário: das 21h às 5h Atendimento à população: SAC 117 – 24 horas Mais informações:",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "402670c8fe8d",
@@ -1409,7 +1422,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "7c349c201356",
@@ -1435,7 +1449,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "8be69fa8b465",
@@ -1459,7 +1474,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "8fefa3079c96",
@@ -1484,7 +1500,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "e959eadb4684",
@@ -1507,7 +1524,37 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
+  },
+  {
+   "id": "efe60690b943",
+   "titulo": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro",
+   "orgao": "ANEEL",
+   "tema": "Energia Elétrica",
+   "data": "01/12/2026",
+   "data_estimada": false,
+   "impacto": "baixo",
+   "motivo": "Notícia; o tema principal é de outro segmento (luz do povo).",
+   "tags": [
+    "baixo",
+    "energia",
+    "consulta",
+    "tarifa"
+   ],
+   "palavras": [
+    "Consulta pública",
+    "Sistema isolado",
+    "CDE"
+   ],
+   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
+   "desc": "Cerca de 2,7 milhões de famílias beneficiárias da Tarifa Social precisam ajustar a titularidade da conta de luz ou o endereço para continuar a receber o desconto",
+   "prazo": "30/04/2027",
+   "prazo_trecho": "de 2026 a 29 de janeiro de 2027, sobre o tratamento das famílias que não regularizarem o cadastro até 30 de abril. A proposta da ANEEL prevê o bloqueio temporário do benefício, com possibilidade de",
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 02:05",
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "c299e12f2f58",
@@ -1532,7 +1579,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:04",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "3131be11b625",
@@ -1554,7 +1602,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "6327b99e5d26",
@@ -1581,7 +1630,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "2b2bbb6f4c43",
@@ -1607,7 +1657,8 @@
    "prazo_trecho": "aprova reajuste das tarifas da Equatorial Piauí. Novos índices entram em vigor a partir desta quarta-feira (2/12). Confira os índices que entram em vigor na quarta-feira (2/12): Agência Nacional de",
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "e2ffb70a0cc9",
@@ -1629,7 +1680,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "eca0a80f26d2",
@@ -1656,7 +1708,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "65bab7d89d8e",
@@ -1679,7 +1732,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "a3b0da518974",
@@ -1709,7 +1763,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "291bb89865be",
@@ -1734,7 +1789,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "4e1e317d2373",
@@ -1757,7 +1813,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "068320e1db20",
@@ -1784,7 +1841,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "317a7ec37285",
@@ -1810,7 +1868,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "6b868e9dab32",
@@ -1835,7 +1894,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "3ea694a3942b",
@@ -1857,7 +1917,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "75b85a04c33b",
@@ -1879,7 +1940,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "9703dbf9d726",
@@ -1908,7 +1970,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "35081377e2f4",
@@ -1931,7 +1994,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "3c2195f978c6",
@@ -1958,7 +2022,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "6ff4e9771d50",
@@ -1981,7 +2046,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "via": "Google Notícias"
+   "via": "Google Notícias",
+   "notificado": false
   },
   {
    "id": "27cbc4357493",
@@ -2010,7 +2076,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "d6caf346d7e0",
@@ -2033,7 +2100,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "06215ab6e180",
@@ -2058,7 +2126,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "b0a520b2db69",
@@ -2087,7 +2156,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "f3755f95a77b",
@@ -2113,7 +2183,8 @@
    "prazo_trecho": null,
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
-   "regras": 4
+   "regras": 4,
+   "notificado": false
   },
   {
    "id": "fa65742b86fd",
@@ -2138,7 +2209,8 @@
    "prazo_estimado": false,
    "coletado_em": "05/12/2026 02:05",
    "regras": 4,
-   "tipo": "Legislação"
+   "tipo": "Legislação",
+   "notificado": false
   }
  ]
 }
