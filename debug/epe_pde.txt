@@ -1,0 +1,1311 @@
+
+<!DOCTYPE html >
+<html lang="pt-br" dir="ltr">
+    <head><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="GENERATOR" content="Microsoft SharePoint" /><meta http-equiv="Content-type" content="text/html; charset=utf-8" /><meta http-equiv="Expires" content="0" /><meta property="creator.productor" content="http://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/2852" /><title>
+	Plano Decenal de Expansão de Energia
+</title>
+        <!-- Favicon -->
+        <link rel="shortcut icon" href="/Style Library/epe/img/favicon/favicon.ico" type="image/vnd.microsoft.icon" /><link rel="apple-touch-icon" sizes="180x180" href="/Style Library/epe/img/favicon/apple-touch-icon.png" /><link rel="icon" type="image/png" sizes="32x32" href="/Style Library/epe/img/favicon/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="/Style Library/epe/img/favicon/favicon-16x16.png" /><link rel="manifest" href="/Style Library/epe/img/favicon/manifest.json" /><link rel="mask-icon" href="/Style Library/epe/img/favicon/safari-pinned-tab.svg" color="#5bbad5" /><meta name="apple-mobile-web-app-title" content="EPE" /><meta name="application-name" content="EPE" /><meta name="theme-color" content="#002b5d" />
+        <link rel="stylesheet" type="text/css" href="/_layouts/15/1046/styles/Themable/corev15.css?rev=CWWvRoGHUIHSMwje6gmMKw%3D%3DTAG0"/>
+
+        <script type="text/javascript" src="/_layouts/15/1046/initstrings.js?rev=mwvYlbIyUbEbxtCpAg383w%3D%3DTAG0"></script>
+<script type="text/javascript" src="/_layouts/15/init.js?rev=YPuH2sG56FuG1bnyGzRzFQ%3D%3DTAG0"></script>
+<script type="text/javascript" src="/style%20library/fabricuibreadcrumb/js/breadcrumb.js"></script>
+<script type="text/javascript" src="/ScriptResource.axd?d=FVkMcz3DuReOVgdGlBnzqp3LGUI2ZU0PexScqKjBSHmw_asQYHRWHRJ6HGRqPzSyIX43ZeVRt6KUaQa325SmPEFx7bKOf8SyxN1ljvjHismvEWjxUiq10UX4AwO6ab3QdWjnodCp-HMRT8QM5nVwBzTKaYuCfHwjmEof3-8apxX-vwifZ85cj_ieewITxaA30&amp;t=fffffffff7f39b88"></script>
+<script type="text/javascript" src="/_layouts/15/blank.js?rev=xLMlyjalEDldDyf8i1bPEg%3D%3DTAG0"></script>
+<script type="text/javascript" src="/ScriptResource.axd?d=Wh5NarWIdGfXz5eOcC4g57h1Qcm8NTiOwnQR7KYAXsQjXbqGovdHO_DHmHOEk4x01kygy_ma-jnQwl-Fb5tCGDMTK7T_44BHrhp9dDiMXY5Z2u7YlAXWs9nifNEf5uhl-_nrKb_yhykk2218elkc3drsiT5PxX4w2AtDkAyNfdujVIp4iA0KZ7w6WUxOuAQT0&amp;t=fffffffff7f39b88"></script>
+<script type="text/javascript">RegisterSod("require.js", "\u002f_layouts\u002f15\u002frequire.js?rev=4UhLIF\u00252FezOvmGnh\u00252Fs0LLpA\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("strings.js", "\u002f_layouts\u002f15\u002f1046\u002fstrings.js?rev=Z\u00252B40y2YoLenFccxjN0twUQ\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.res.resx", "\u002f_layouts\u002f15\u002f1046\u002fsp.res.js?rev=lJsihQseVT9VpbanrBGjLQ\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.runtime.js", "\u002f_layouts\u002f15\u002fsp.runtime.js?rev=tWdA2V2hBgic\u00252FT6i\u00252B\u00252FJ2Ew\u00253D\u00253DTAG0");RegisterSodDep("sp.runtime.js", "sp.res.resx");</script>
+<script type="text/javascript">RegisterSod("sp.js", "\u002f_layouts\u002f15\u002fsp.js?rev=CqEPe0htc\u00252FnIVFfms\u00252FIxTw\u00253D\u00253DTAG0");RegisterSodDep("sp.js", "sp.runtime.js");RegisterSodDep("sp.js", "sp.ui.dialog.js");RegisterSodDep("sp.js", "sp.res.resx");</script>
+<script type="text/javascript">RegisterSod("sp.init.js", "\u002f_layouts\u002f15\u002fsp.init.js?rev=clAHmeKFMzku\u00252BqTFs0HHUw\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.ui.dialog.js", "\u002f_layouts\u002f15\u002fsp.ui.dialog.js?rev=HnfeuKjAJSpaMwixLLIEDA\u00253D\u00253DTAG0");RegisterSodDep("sp.ui.dialog.js", "sp.init.js");RegisterSodDep("sp.ui.dialog.js", "sp.res.resx");</script>
+<script type="text/javascript">RegisterSod("core.js", "\u002f_layouts\u002f15\u002fcore.js?rev=oYLuS7oM9VicA6Bp4aBmew\u00253D\u00253DTAG0");RegisterSodDep("core.js", "strings.js");</script>
+<script type="text/javascript">RegisterSod("menu.js", "\u002f_layouts\u002f15\u002fmenu.js?rev=f7Wm9Hx7NnwHn\u00252FjP\u00252FTQp7Q\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("mQuery.js", "\u002f_layouts\u002f15\u002fmquery.js?rev=TfhBhHoCfy1DPEh40\u00252Fp23g\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("callout.js", "\u002f_layouts\u002f15\u002fcallout.js?rev=MljUBny1CFG6spbWcM3lWw\u00253D\u00253DTAG0");RegisterSodDep("callout.js", "strings.js");RegisterSodDep("callout.js", "mQuery.js");RegisterSodDep("callout.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("sp.core.js", "\u002f_layouts\u002f15\u002fsp.core.js?rev=Z44rHB8PffrQPbo6HZC6HQ\u00253D\u00253DTAG0");RegisterSodDep("sp.core.js", "strings.js");RegisterSodDep("sp.core.js", "sp.init.js");RegisterSodDep("sp.core.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("clienttemplates.js", "\u002f_layouts\u002f15\u002fclienttemplates.js?rev=XGrin\u00252BBgSMZ73oisG97QgQ\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sharing.js", "\u002f_layouts\u002f15\u002fsharing.js?rev=1z7Hb\u00252FJLJPX3Nt\u00252FzWYpfSw\u00253D\u00253DTAG0");RegisterSodDep("sharing.js", "strings.js");RegisterSodDep("sharing.js", "mQuery.js");RegisterSodDep("sharing.js", "clienttemplates.js");RegisterSodDep("sharing.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("suitelinks.js", "\u002f_layouts\u002f15\u002fsuitelinks.js?rev=WaKCIoN7lbKxpgwcaXKJsQ\u00253D\u00253DTAG0");RegisterSodDep("suitelinks.js", "strings.js");RegisterSodDep("suitelinks.js", "core.js");</script>
+<script type="text/javascript">RegisterSod("clientrenderer.js", "\u002f_layouts\u002f15\u002fclientrenderer.js?rev=Da1kIG1BnQORi9\u00252FKzt56DQ\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("srch.resources.resx", "\u002f_layouts\u002f15\u002f1046\u002fsrch.resources.js?rev=i5m8h44mHF4jySFaepLFNg\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("search.clientcontrols.js", "\u002f_layouts\u002f15\u002fsearch.clientcontrols.js?rev=llkkoa8WzW2Akde91RvLUw\u00253D\u00253DTAG0");RegisterSodDep("search.clientcontrols.js", "sp.init.js");RegisterSodDep("search.clientcontrols.js", "clientrenderer.js");RegisterSodDep("search.clientcontrols.js", "srch.resources.resx");</script>
+<script type="text/javascript">RegisterSod("userprofile", "\u002f_layouts\u002f15\u002fsp.userprofiles.js?rev=cx6U8sP\u00252ByP0OFLjk6ekyIg\u00253D\u00253DTAG0");RegisterSodDep("userprofile", "sp.runtime.js");</script>
+<script type="text/javascript">RegisterSod("followingcommon.js", "\u002f_layouts\u002f15\u002ffollowingcommon.js?rev=KM4oS914egSz2TslqiIzcQ\u00253D\u00253DTAG0");RegisterSodDep("followingcommon.js", "strings.js");RegisterSodDep("followingcommon.js", "sp.js");RegisterSodDep("followingcommon.js", "userprofile");RegisterSodDep("followingcommon.js", "core.js");RegisterSodDep("followingcommon.js", "mQuery.js");</script>
+<script type="text/javascript">RegisterSod("profilebrowserscriptres.resx", "\u002f_layouts\u002f15\u002f1046\u002fprofilebrowserscriptres.js?rev=OaMroYs9aK0CQKqbwL5adw\u00253D\u00253DTAG0");</script>
+<script type="text/javascript">RegisterSod("sp.ui.mysitecommon.js", "\u002f_layouts\u002f15\u002fsp.ui.mysitecommon.js?rev=FrquuGzUNTjciGnstEuZ6w\u00253D\u00253DTAG0");RegisterSodDep("sp.ui.mysitecommon.js", "sp.init.js");RegisterSodDep("sp.ui.mysitecommon.js", "sp.runtime.js");RegisterSodDep("sp.ui.mysitecommon.js", "userprofile");RegisterSodDep("sp.ui.mysitecommon.js", "profilebrowserscriptres.resx");</script>
+<script type="text/javascript">RegisterSod("browserScript", "\u002f_layouts\u002f15\u002fie55up.js?rev=JiMkuIc8wMelcUq56zCKXQ\u00253D\u00253DTAG0");RegisterSodDep("browserScript", "strings.js");</script>
+<script type="text/javascript">RegisterSod("inplview", "\u002f_layouts\u002f15\u002finplview.js?rev=NftH85thZrEjVQ9PCKWDew\u00253D\u00253DTAG0");RegisterSodDep("inplview", "strings.js");RegisterSodDep("inplview", "core.js");RegisterSodDep("inplview", "clienttemplates.js");RegisterSodDep("inplview", "sp.js");</script>
+<link type="text/xml" rel="alternate" href="/sites-pt/publicacoes-dados-abertos/publicacoes/_vti_bin/spsdisco.aspx" />
+            <!--meta tags-->
+            
+                <meta name="twitter:site" content="@EPE_Brasil" />
+    <meta name="twitter:creator" content="@EPE_Brasil" />
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="article" /> 
+    <meta property="og:site_name" content="EPE">
+    <meta property="article:author" content='https://www.facebook.com/EPE.Brasil' />
+        <meta property="og:url" content="http://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-pde" />
+        <meta property="og:title" content="Plano Decenal de Expans&#227;o de Energia" />
+        <meta name="twitter:title" content="Plano Decenal de Expans&#227;o de Energia" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:image" content="http://www.epe.gov.br/PublishingImages/Logos/epe_logo_facebook.jpg" />
+        <meta property="og:image" content="http://www.epe.gov.br/PublishingImages/Logos/epe_logo_facebook.jpg" />
+        <meta property="og:image:width" content="500" />
+        <meta property="og:image:height" content="500" />
+
+    
+            <!--meta tags-->
+            
+        
+        
+        
+        
+        
+    
+            <link rel="canonical" href="https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-pde" />
+            
+    
+        <span id="DeltaSPWebPartManager">
+            
+        </span>
+        
+        
+        <!-- FONTS -->
+        <link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,400,700|Open+Sans:300,400,700" rel="stylesheet" />
+        <!-- CSS -->
+        <link rel="stylesheet" href="/Style Library/epe/css/bootstrap.css" /><link rel="stylesheet" href="/Style Library/epe/css/acessibility.css" /><link rel="stylesheet" href="/Style Library/epe/css/standard.css" /><link rel="stylesheet" href="/Style Library/epe/css/yamm.css" /><link rel="stylesheet" href="/Style Library/epe/css/style.css" /></head>
+    <body class="" onhashchange="if (typeof(_spBodyOnHashChange) != 'undefined') _spBodyOnHashChange();"><div id="imgPrefetch" style="display:none">
+<img src="/_layouts/15/images/spcommon.png?rev=40" />
+</div>
+<form method="post" action="./plano-decenal-de-expansao-de-energia-pde?TermStoreId=44362b4b-ca66-4d57-966d-16298c098df5&amp;TermSetId=f341fbc1-ec78-479c-816c-e0ef3e8616ec&amp;TermId=c7b4c51f-28b5-4518-80e5-67d6cceedbbe" onsubmit="javascript:return WebForm_OnSubmit();" id="aspnetForm">
+<div class="aspNetHidden">
+<input type="hidden" name="_wpcmWpid" id="_wpcmWpid" value="" />
+<input type="hidden" name="wpcmVal" id="wpcmVal" value="" />
+<input type="hidden" name="MSOWebPartPage_PostbackSource" id="MSOWebPartPage_PostbackSource" value="" />
+<input type="hidden" name="MSOTlPn_SelectedWpId" id="MSOTlPn_SelectedWpId" value="" />
+<input type="hidden" name="MSOTlPn_View" id="MSOTlPn_View" value="0" />
+<input type="hidden" name="MSOTlPn_ShowSettings" id="MSOTlPn_ShowSettings" value="False" />
+<input type="hidden" name="MSOGallery_SelectedLibrary" id="MSOGallery_SelectedLibrary" value="" />
+<input type="hidden" name="MSOGallery_FilterString" id="MSOGallery_FilterString" value="" />
+<input type="hidden" name="MSOTlPn_Button" id="MSOTlPn_Button" value="none" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__REQUESTDIGEST" id="__REQUESTDIGEST" value="noDigest" />
+<input type="hidden" name="MSOSPWebPartManager_DisplayModeName" id="MSOSPWebPartManager_DisplayModeName" value="Browse" />
+<input type="hidden" name="MSOSPWebPartManager_ExitingDesignMode" id="MSOSPWebPartManager_ExitingDesignMode" value="false" />
+<input type="hidden" name="MSOWebPartPage_Shared" id="MSOWebPartPage_Shared" value="" />
+<input type="hidden" name="MSOLayout_LayoutChanges" id="MSOLayout_LayoutChanges" value="" />
+<input type="hidden" name="MSOLayout_InDesignMode" id="MSOLayout_InDesignMode" value="" />
+<input type="hidden" name="_wpSelected" id="_wpSelected" value="" />
+<input type="hidden" name="_wzSelected" id="_wzSelected" value="" />
+<input type="hidden" name="MSOSPWebPartManager_OldDisplayModeName" id="MSOSPWebPartManager_OldDisplayModeName" value="Browse" />
+<input type="hidden" name="MSOSPWebPartManager_StartWebPartEditingName" id="MSOSPWebPartManager_StartWebPartEditingName" value="false" />
+<input type="hidden" name="MSOSPWebPartManager_EndWebPartEditing" id="MSOSPWebPartManager_EndWebPartEditing" value="false" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUBMA9kFgJmD2QWAgIBD2QWBAIBD2QWAgIdD2QWAgIFD2QWAmYPZBYCZg88KwAGAGQCBQ9kFggCAg9kFgICBQ9kFgICAg9kFgICAQ9kFgICAw8WAh4HVmlzaWJsZWgWAmYPZBYEAgMPZBYGAgEPFgIfAGhkAgMPFgIfAGhkAgUPFgIfAGhkAgQPDxYCHglBY2Nlc3NLZXkFAS9kZAIID2QWAgIBDxYCHgtfIUl0ZW1Db3VudAIHFg5mD2QWBAIBDxYCHgRUZXh0BQVBIEVQRWQCAw8WAh8CAgcWDmYPZBYCAgEPDxYEHwMFClF1ZW0gU29tb3MeC05hdmlnYXRlVXJsBRQvcHQvYS1lcGUvcXVlbS1zb21vc2RkAgEPZBYCAgEPDxYEHwMFDU8gcXVlIGZhemVtb3MfBAUXL3B0L2EtZXBlL28tcXVlLWZhemVtb3NkZAICD2QWAgIBDw8WBB8DBQxOb3NzYSBFcXVpcGUfBAUWL3B0L2EtZXBlL25vc3NhLWVxdWlwZWRkAgMPZBYCAgEPDxYEHwMFFkFjZXNzbyDDoCBJbmZvcm1hw6fDo28fBAUdL3B0L2EtZXBlL2FjZXNzby1hLWluZm9ybWFjYW9kZAIED2QWAgIBDw8WBB8DBRRQZXJndW50YXMgRnJlcXVlbnRlcx8EBR4vcHQvYS1lcGUvcGVyZ3VudGFzLWZyZXF1ZW50ZXNkZAIFD2QWAgIBDw8WBB8DBQxGYWxlIENvbm9zY28fBAUWL3B0L2EtZXBlL2ZhbGUtY29ub3Njb2RkAgYPZBYCAgEPDxYEHwMFHkNhcnRhIGRlIFNlcnZpw6dvcyBhbyBVc3XDoXJpbx8EBSYvcHQvYS1lcGUvY2FydGEtZGUtc2Vydmljb3MtYW8tdXN1YXJpb2RkAgEPZBYEAgEPFgIfAwUTw4FyZWFzIGRlIGF0dWHDp8Ojb2QCAw8WAh8CAgcWDmYPZBYCAgEPDxYEHwMFEUVuZXJnaWEgRWzDqXRyaWNhHwQFJS9wdC9hcmVhcy1kZS1hdHVhY2FvL2VuZXJnaWEtZWxldHJpY2FkZAIBD2QWAgIBDw8WBB8DBQ1Fc3RhdMOtc3RpY2FzHwQFIS9wdC9hcmVhcy1kZS1hdHVhY2FvL2VzdGF0aXN0aWNhc2RkAgIPZBYCAgEPDxYEHwMFE0Vjb25vbWlhIGRhIEVuZXJnaWEfBAUoL3B0L2FyZWFzLWRlLWF0dWFjYW8vZWNvbm9taWEtZGEtZW5lcmdpYWRkAgMPZBYCAgEPDxYEHwMFIlBldHLDs2xlbywgR8OhcyBlIEJpb2NvbWJ1c3TDrXZlaXMfBAUzL3B0L2FyZWFzLWRlLWF0dWFjYW8vcGV0cm9sZW8tZ2FzLWUtYmlvY29tYnVzdGl2ZWlzZGQCBA9kFgICAQ8PFgQfAwUNTWVpbyBBbWJpZW50ZR8EBSIvcHQvYXJlYXMtZGUtYXR1YWNhby9tZWlvLWFtYmllbnRlZGQCBQ9kFgICAQ8PFgQfAwUYUGxhbmVqYW1lbnRvIEVuZXJnw6l0aWNvHwQFLC9wdC9hcmVhcy1kZS1hdHVhY2FvL3BsYW5lamFtZW50by1lbmVyZ2V0aWNvZGQCBg9kFgICAQ8PFgQfAwUaQ29vcGVyYcOnw6NvIEludGVybmFjaW9uYWwfBAUtL3B0L2FyZWFzLWRlLWF0dWFjYW8vY29vcGVyYWNhby1pbnRlcm5hY2lvbmFsZGQCAg9kFgQCAQ8WAh8DBQhMZWlsw7Vlc2QCAw8WAh8CAgIWBGYPZBYCAgEPDxYEHwMFE0xlaWzDtWVzIGRlIEVuZXJnaWEfBAUeL3B0L2xlaWxvZXMtZGUtZW5lcmdpYS9sZWlsb2VzZGQCAQ9kFgICAQ8PFgQfAwUYTGVpbMO1ZXMgZGUgVHJhbnNtaXNzw6NvHwQFLS9wdC9sZWlsb2VzLWRlLWVuZXJnaWEvbGVpbG9lcy1kZS10cmFuc21pc3Nhb2RkAgMPZBYEAgEPFgIfAwUNUHVibGljYcOnw7Vlc2QCAw8WAh8CAgUWCmYPZBYCAgEPDxYEHwMFDVB1YmxpY2HDp8O1ZXMfBAUpL3B0L3B1YmxpY2Fjb2VzLWRhZG9zLWFiZXJ0b3MvcHVibGljYWNvZXNkZAIBD2QWAgIBDw8WBB8DBRxDYWxlbmTDoXJpbyBkZSBQdWJsaWNhw6fDtWVzHwQFNy9wdC9wdWJsaWNhY29lcy1kYWRvcy1hYmVydG9zL2NhbGVuZGFyaW8tZGUtcHVibGljYWNvZXNkZAICD2QWAgIBDw8WBB8DBQ1EYWRvcyBBYmVydG9zHwQFKy9wdC9wdWJsaWNhY29lcy1kYWRvcy1hYmVydG9zL2RhZG9zLWFiZXJ0b3NkZAIDD2QWAgIBDw8WBB8DBRdGZXJyYW1lbnRhcyBJbnRlcmF0aXZhcx8EBTUvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9mZXJyYW1lbnRhcy1pbnRlcmF0aXZhc2RkAgQPZBYCAgEPDxYEHwMFB1bDrWRlb3MfBAUkL3B0L3B1YmxpY2Fjb2VzLWRhZG9zLWFiZXJ0b3MvdmlkZW9zZGQCBA9kFgQCAQ8WAh8DBQhJbXByZW5zYWQCAw8WAh8CAgMWBmYPZBYCAgEPDxYEHwMFCU5vdMOtY2lhcx8EBRUvcHQvaW1wcmVuc2Evbm90aWNpYXNkZAIBD2QWAgIBDw8WBB8DBQ1FUEUgbmEgbcOtZGlhHwQFGS9wdC9pbXByZW5zYS9lcGUtbmEtbWlkaWFkZAICD2QWAgIBDw8WBB8DBQdSZWxlYXNlHwQFFC9wdC9pbXByZW5zYS9yZWxlYXNlZGQCBQ9kFgQCAQ8WAh8DBRZBY2Vzc28gw6AgSW5mb3JtYcOnw6NvZAIDDxYCHwICDBYYZg9kFgICAQ8PFgQfAwUTQcOnw7VlcyBlIFByb2dyYW1hcx8EBSkvcHQvYWNlc3NvLWEtaW5mb3JtYWNhby9hY29lcy1lLXByb2dyYW1hc2RkAgEPZBYCAgEPDxYEHwMFB0Fjb3Jkb3MfBAUsL3B0L2FjZXNzby1hLWluZm9ybWFjYW8vYWNvcmRvcy1vcGVyYWNpb25haXNkZAICD2QWAgIBDw8WBB8DBRxDb252w6puaW9zIGUgVHJhbnNmZXLDqm5jaWFzHwQFMi9wdC9hY2Vzc28tYS1pbmZvcm1hY2FvL2NvbnZlbmlvcy1lLXRyYW5zZmVyZW5jaWFzZGQCAw9kFgICAQ8PFgQfAwUKQXVkaXRvcmlhcx8EBSIvcHQvYWNlc3NvLWEtaW5mb3JtYWNhby9hdWRpdG9yaWFzZGQCBA9kFgICAQ8PFgQfAwUbSW5mb3JtYcOnw7VlcyBjbGFzc2lmaWNhZGFzHwQFMS9wdC9hY2Vzc28tYS1pbmZvcm1hY2FvL2luZm9ybWFjb2VzLWNsYXNzaWZpY2FkYXNkZAIFD2QWAgIBDw8WBB8DBQ1JbnN0aXR1Y2lvbmFsHwQFJS9wdC9hY2Vzc28tYS1pbmZvcm1hY2FvL2luc3RpdHVjaW9uYWxkZAIGD2QWAgIBDw8WBB8DBRhMaWNpdGHDp8O1ZXMgZSBDb250cmF0b3MfBAUuL3B0L2FjZXNzby1hLWluZm9ybWFjYW8vbGljaXRhY29lcy1lLWNvbnRyYXRvc2RkAgcPZBYCAgEPDxYEHwMFFVBhcnRpY2lwYcOnw6NvIFNvY2lhbB8EBSsvcHQvYWNlc3NvLWEtaW5mb3JtYWNhby9wYXJ0aWNpcGFjYW8tc29jaWFsZGQCCA9kFgICAQ8PFgQfAwUTUmVjZWl0YXMgZSBkZXNwZXNhcx8EBSsvcHQvYWNlc3NvLWEtaW5mb3JtYWNhby9yZWNlaXRhcy1lLWRlc3Blc2FzZGQCCQ9kFgICAQ8PFgQfAwUqU2VydmnDp28gZGUgaW5mb3JtYcOnw6NvIGFvIENpZGFkw6NvIChTSUMpHwQFOC9wdC9hY2Vzc28tYS1pbmZvcm1hY2FvL3NlcnZpY28tZGUtaW5mb3JtYWNhby1hby1jaWRhZGFvZGQCCg9kFgICAQ8PFgQfAwUKRW1wcmVnYWRvcx8EBSIvcHQvYWNlc3NvLWEtaW5mb3JtYWNhby9lbXByZWdhZG9zZGQCCw9kFgICAQ8PFgQfAwUUUGVyZ3VudGFzIEZyZXF1ZW50ZXMfBAUsL3B0L2FjZXNzby1hLWluZm9ybWFjYW8vcGVyZ3VudGFzLWZyZXF1ZW50ZXNkZAIGD2QWBAIBDxYCHwMFJlRyYW5zcGFyw6puY2lhIGUgUHJlc3Rhw6fDo28gZGUgQ29udGFzZAIDDxYCHwICDhYcZg9kFgICAQ8PFgQfAwUUR2VzdMOjbyBFc3RyYXTDqWdpY2EfBAU6L3B0L3RyYW5zcGFyZW5jaWEtZS1wcmVzdGFjYW8tZGUtY29udGFzL2dlc3Rhby1lc3RyYXRlZ2ljYWRkAgEPZBYCAgEPDxYEHwMFFVZhbG9yIHDDumJsaWNvIGRhIEVQRR8EBTwvcHQvdHJhbnNwYXJlbmNpYS1lLXByZXN0YWNhby1kZS1jb250YXMvdmFsb3ItcHVibGljby1kYS1lcGVkZAICD2QWAgIBDw8WBB8DBSNTdXBlcnZpc8OjbywgY29udHJvbGUgZSBjb3JyZWnDp8Ojbx8EBUcvcHQvdHJhbnNwYXJlbmNpYS1lLXByZXN0YWNhby1kZS1jb250YXMvc3VwZXJ2aXNhby1jb250cm9sZS1lLWNvcnJlaWNhb2RkAgMPZBYCAgEPDxYEHwMFGEVzdHJ1dHVyYSBPcmdhbml6YWNpb25hbB8EBUAvcHQvdHJhbnNwYXJlbmNpYS1lLXByZXN0YWNhby1kZS1jb250YXMvZXN0cnV0dXJhLW9yZ2FuaXphY2lvbmFsZGQCBA9kFgICAQ8PFgQfAwUnQ29tcGV0w6puY2lhcyBlIGxlZ2lzbGHDp8OjbyBhcGxpY8OhdmVsHwQFSy9wdC90cmFuc3BhcmVuY2lhLWUtcHJlc3RhY2FvLWRlLWNvbnRhcy9jb21wZXRlbmNpYXMtZS1sZWdpc2xhY2FvLWFwbGljYXZlbGRkAgUPZBYCAgEPDxYEHwMFHlJlbGF0w7NyaW9zIGRlIEFkbWluaXN0cmHDp8Ojbx8EBUMvcHQvdHJhbnNwYXJlbmNpYS1lLXByZXN0YWNhby1kZS1jb250YXMvcmVsYXRvcmlvcy1kZS1hZG1pbmlzdHJhY2FvZGQCBg9kFgICAQ8PFgQfAwUUUm9sIGRlIHJlc3BvbnPDoXZlaXMfBAU7L3B0L3RyYW5zcGFyZW5jaWEtZS1wcmVzdGFjYW8tZGUtY29udGFzL3JvbC1kZS1yZXNwb25zYXZlaXNkZAIHD2QWAgIBDw8WBB8DBR1Qcm9ncmFtYXMsIHByb2pldG9zIGUgYcOnw7Vlcx8EBUIvcHQvdHJhbnNwYXJlbmNpYS1lLXByZXN0YWNhby1kZS1jb250YXMvcHJvZ3JhbWFzLXByb2pldG9zLWUtYWNvZXNkZAIID2QWAgIBDw8WBB8DBSJMaWNpdGHDp8O1ZXMsIGNvbnRyYXRvcyBlIGVtcGVuaG9zHwQFRy9wdC90cmFuc3BhcmVuY2lhLWUtcHJlc3RhY2FvLWRlLWNvbnRhcy9saWNpdGFjb2VzLWNvbnRyYXRvcy1lLWVtcGVuaG9zZGQCCQ9kFgICAQ8PFgQfAwUOUmVtdW5lcmHDp8O1ZXMfBAU0L3B0L3RyYW5zcGFyZW5jaWEtZS1wcmVzdGFjYW8tZGUtY29udGFzL3JlbXVuZXJhY29lc2RkAgoPZBYCAgEPDxYEHwMFWlNlcnZpw6dvIGRlIEluZm9ybWHDp8OjbyBhbyBDaWRhZMOjbyAoU0lDKSBlIGNvbnRhdG8gZGEgYXV0b3JpZGFkZSBkZSBtb25pdG9yYW1lbnRvIGRhIExBSR8EBXwvcHQvdHJhbnNwYXJlbmNpYS1lLXByZXN0YWNhby1kZS1jb250YXMvc2Vydmljby1kZS1pbmZvcm1hY2FvLWFvLWNpZGFkYW8tc2ljLWUtY29udGF0by1kYS1hdXRvcmlkYWRlLWRlLW1vbml0b3JhbWVudG8tZGEtbGFpZGQCCw9kFgICAQ8PFgQfAwUaRGVtb25zdHJhw6fDtWVzIGNvbnTDoWJlaXMfBAU/L3B0L3RyYW5zcGFyZW5jaWEtZS1wcmVzdGFjYW8tZGUtY29udGFzL2RlbW9uc3RyYWNvZXMtY29udGFiZWlzZGQCDA9kFgICAQ8PFgQfAwUmRXhlY3XDp8OjbyBvcsOnYW1lbnTDoXJpYSBlIGZpbmFuY2VpcmEfBAVKL3B0L3RyYW5zcGFyZW5jaWEtZS1wcmVzdGFjYW8tZGUtY29udGFzL2V4ZWN1Y2FvLW9yY2FtZW50YXJpYS1lLWZpbmFuY2VpcmFkZAIND2QWAgIBDw8WBB8DBTNSZXBhc3NlcyBvdSBUcmFuc2ZlcsOqbmNpYXMgZGUgcmVjdXJzb3MgZmluYW5jZWlyb3MfBAVaL3B0L3RyYW5zcGFyZW5jaWEtZS1wcmVzdGFjYW8tZGUtY29udGFzL3JlcGFzc2VzLW91LXRyYW5zZmVyZW5jaWFzLWRlLXJlY3Vyc29zLWZpbmFuY2Vpcm9zZGQCCg9kFgICAQ9kFgJmDxYCHwMF0QQ8c3Bhbj48c3Bhbj48YSBjbGFzcz0nYnJlYWRjcnVtYk5vZGUnIGhyZWY9Jy9wdCcgdGl0bGU9J1ByaW5jaXBhbCcgPlByaW5jaXBhbDwvYT4gPC9zcGFuPjxzcGFuPiAmZ3Q7IDwvc3Bhbj48c3Bhbj48YSBjbGFzcz0nYnJlYWRjcnVtYk5vZGUnIGhyZWY9Jy9wdC9wdWJsaWNhY29lcy1kYWRvcy1hYmVydG9zJyB0aXRsZT0nUHVibGljYcOnw7VlcycgPlB1YmxpY2HDp8O1ZXM8L2E+IDwvc3Bhbj48c3Bhbj4gJmd0OyA8L3NwYW4+PHNwYW4+PGEgY2xhc3M9J2JyZWFkY3J1bWJOb2RlJyBocmVmPScvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcycgdGl0bGU9J1B1YmxpY2HDp8O1ZXMnID5QdWJsaWNhw6fDtWVzPC9hPiA8L3NwYW4+PHNwYW4+ICZndDsgPC9zcGFuPjxzcGFuPjxhIGNsYXNzPSdicmVhZGNydW1iQ3VycmVudE5vZGUgZm9udC1ib2xkJyBocmVmPScvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy9wbGFuby1kZWNlbmFsLWRlLWV4cGFuc2FvLWRlLWVuZXJnaWEtcGRlJz5QbGFubyBEZWNlbmFsIGRlIEV4cGFuc8OjbyBkZSBFbmVyZ2lhPC9hPjwvc3Bhbj48L3NwYW4+PC9zcGFuPmQCDA9kFgICAg9kFgYCAQ9kFgQCAQ8WBB4EaHJlZgUpL3B0L3B1YmxpY2Fjb2VzLWRhZG9zLWFiZXJ0b3MvcHVibGljYWNvZXMeBWNsYXNzZRYCAgEPFgIfAwUNUHVibGljYcOnw7Vlc2QCAw8WAh8CAhAWIGYPZBYCAgEPDxYEHwQFUS9wdC9wdWJsaWNhY29lcy1kYWRvcy1hYmVydG9zL3B1YmxpY2Fjb2VzL2FudWFyaW8tZXN0YXRpc3RpY28tZGUtZW5lcmdpYS1lbGV0cmljYR8DBSpBbnXDoXJpbyBFc3RhdMOtc3RpY28gZGUgRW5lcmdpYSBFbMOpdHJpY2FkZAIBD2QWAgIBDw8WBB8EBU8vcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy9hdGxhcy1kYS1lZmljaWVuY2lhLWVuZXJnZXRpY2EtYnJhc2lsHwMFJ0F0bGFzIGRhIEVmaWNpw6puY2lhIEVuZXJnw6l0aWNhIEJyYXNpbGRkAgIPZBYCAgEPDxYEHwQFSS9wdC9wdWJsaWNhY29lcy1kYWRvcy1hYmVydG9zL3B1YmxpY2Fjb2VzL2JhbGFuY28tZW5lcmdldGljby1uYWNpb25hbC1iZW4fAwUdQmFsYW7Dp28gRW5lcmfDqXRpY28gTmFjaW9uYWxkZAIDD2QWAgIBDw8WBB8EBTwvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy9jYWRlcm5vLWRlLWVzdHVkb3MfAwUSQ2FkZXJubyBkZSBFc3R1ZG9zZGQCBA9kFgICAQ8PFgQfBAVFL3B0L3B1YmxpY2Fjb2VzLWRhZG9zLWFiZXJ0b3MvcHVibGljYWNvZXMvY29uc3Vtby1kZS1lbmVyZ2lhLWVsZXRyaWNhHwMFHENvbnN1bW8gZGUgRW5lcmdpYSBFbMOpdHJpY2FkZAIFD2QWAgIBDw8WBB8EBUovcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy9yZXZpc29lcy1xdWFkcmltZXN0cmFpcy1kYS1jYXJnYR8DBSFSZXZpc8O1ZXMgUXVhZHJpbWVzdHJhaXMgZGEgQ2FyZ2FkZAIGD2QWAgIBDw8WCB4IQ3NzQ2xhc3MFBmFjdGl2ZR8EBVIvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy9wbGFuby1kZWNlbmFsLWRlLWV4cGFuc2FvLWRlLWVuZXJnaWEtcGRlHwMFJVBsYW5vIERlY2VuYWwgZGUgRXhwYW5zw6NvIGRlIEVuZXJnaWEeBF8hU0ICAmRkAgcPZBYCAgEPDxYEHwQFWi9wdC9wdWJsaWNhY29lcy1kYWRvcy1hYmVydG9zL3B1YmxpY2Fjb2VzL3BsYW5vLWluZGljYXRpdm8tZGUtZ2Fzb2R1dG9zLWRlLXRyYW5zcG9ydGUtLXBpZx8DBTFQbGFubyBJbmRpY2F0aXZvIGRlIEdhc29kdXRvcyBkZSBUcmFuc3BvcnRlIChQSUcpZGQCCA9kFgICAQ8PFgQfBAVtL3B0L3B1YmxpY2Fjb2VzLWRhZG9zLWFiZXJ0b3MvcHVibGljYWNvZXMvcGxhbm8taW5kaWNhdGl2by1kZS1wcm9jZXNzYW1lbnRvLWUtZXNjb2FtZW50by1kZS1nYXMtbmF0dXJhbC0tcGlwZR8DBUVQbGFubyBJbmRpY2F0aXZvIGRlIFByb2Nlc3NhbWVudG8gZSBFc2NvYW1lbnRvIGRlIEfDoXMgTmF0dXJhbCAoUElQRSlkZAIJD2QWAgIBDw8WBB8EBUcvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy9wbGFuby1uYWNpb25hbC1kZS1lbmVyZ2lhLXBuZR8DBRlQbGFubyBOYWNpb25hbCBkZSBFbmVyZ2lhZGQCCg9kFgICAQ8PFgQfBAV3L3B0L3B1YmxpY2Fjb2VzLWRhZG9zLWFiZXJ0b3MvcHVibGljYWNvZXMvcHJvZ3JhbWEtZGUtZXhwYW5zYW8tZGEtdHJhbnNtaXNzYW8tcGxhbm8tZGUtZXhwYW5zYW8tZGUtbG9uZ28tcHJhem8tcGV0LXBlbHAfAwVUUHJvZ3JhbWEgZGUgRXhwYW5zw6NvIGRhIFRyYW5zbWlzc8OjbyAvIFBsYW5vIGRlIEV4cGFuc8OjbyBkZSBMb25nbyBQcmF6byAoUEVUL1BFTFApZGQCCw9kFgICAQ8PFgQfBAU7L3B0L3B1YmxpY2Fjb2VzLWRhZG9zLWFiZXJ0b3MvcHVibGljYWNvZXMvc2lzdGVtYXMtaXNvbGFkb3MfAwURU2lzdGVtYXMgSXNvbGFkb3NkZAIMD2QWAgIBDw8WBB8EBTQvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy93ZWJtYXAtZXBlHwMFCldFQk1BUCBFUEVkZAIND2QWAgIBDw8WBB8EBVcvcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy96b25lYW1lbnRvLW5hY2lvbmFsLWRlLXJlY3Vyc29zLWRlLW9sZW8tZS1nYXMfAwUvWm9uZWFtZW50byBOYWNpb25hbCBkZSBSZWN1cnNvcyBkZSDDk2xlbyBlIEfDoXNkZAIOD2QWAgIBDw8WBB8EBVovcHQvcHVibGljYWNvZXMtZGFkb3MtYWJlcnRvcy9wdWJsaWNhY29lcy9yZXNlbmhhLWUtYm9sZXRpbS1kby1tZXJjYWRvLWRlLWVuZXJnaWEtZWxldHJpY2EfAwUxUmVzZW5oYSBlIEJvbGV0aW0gZG8gTWVyY2FkbyBkZSBFbmVyZ2lhIEVsw6l0cmljYWRkAg8PZBYCAgEPDxYEHwQFUy9wdC9wdWJsaWNhY29lcy1kYWRvcy1hYmVydG9zL3B1YmxpY2Fjb2VzL2FuYWxpc2UtZGUtY29uanVudHVyYS1kb3MtYmlvY29tYnVzdGl2ZWlzHwMFK0Fuw6FsaXNlIGRlIENvbmp1bnR1cmEgZG9zIEJpb2NvbWJ1c3TDrXZlaXNkZAIDDxYCHhNQcmV2aW91c0NvbnRyb2xNb2RlCymIAU1pY3Jvc29mdC5TaGFyZVBvaW50LldlYkNvbnRyb2xzLlNQQ29udHJvbE1vZGUsIE1pY3Jvc29mdC5TaGFyZVBvaW50LCBWZXJzaW9uPTE2LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTcxZTliY2UxMTFlOTQyOWMBZAIFDxYCHwkLKwQBZGRuaa/lSj9mg7RP5ke2IbxDen7imWTYeVK373VEA6xUBw==" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=27cos2xLcP0ZP9UgJdSEg47ICeqb4CrOVx8JX1DTwRs6mePab8lzyoW9Uj9dTR27nqpOrX_PnaDRkVD6pe7JUkZvtahbcY9U3_4ZRgbXB0w1&amp;t=639191865026372022" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+var MSOWebPartPageFormName = 'aspnetForm';
+var g_presenceEnabled = true;
+var g_wsaEnabled = false;
+
+var g_correlationId = 'f59555a2-7a2a-5032-9656-6cf4ecb9fa7d';
+var g_wsaQoSEnabled = false;
+var g_wsaQoSDataPoints = [];
+var g_wsaRUMEnabled = false;
+var g_wsaLCID = 1046;
+var g_wsaListTemplateId = 850;
+var g_wsaSiteTemplateId = 'CMSPUBLISHING#0';
+var _fV4UI=true;var _spPageContextInfo = {webServerRelativeUrl: "\u002fsites-pt\u002fpublicacoes-dados-abertos\u002fpublicacoes", webAbsoluteUrl: "http:\u002f\u002fwww.epe.gov.br\u002fsites-pt\u002fpublicacoes-dados-abertos\u002fpublicacoes", siteAbsoluteUrl: "http:\u002f\u002fwww.epe.gov.br", serverRequestPath: "\u002fsites-pt\u002fpublicacoes-dados-abertos\u002fpublicacoes\u002fPaginas\u002fPDE---Plano-Decenal-de-Expansao-de-Energia.aspx", layoutsUrl: "_layouts\u002f15", webTitle: "Publica\u00E7\u00F5es", webTemplate: "39", tenantAppVersion: "0", isAppWeb: false, Has2019Era: true, webLogoUrl: "\u002fPublishingImages\u002fLogos\u002flogo-epe-azul.png", webLanguage: 1046, currentLanguage: 1046, currentUICultureName: "pt-BR", currentCultureName: "pt-BR", clientServerTimeDelta: new Date("2026-12-05T17:13:40.3532457Z") - new Date(), updateFormDigestPageLoaded: new Date("2026-12-05T17:13:40.3532457Z"), siteClientTag: "5434$$16.0.5565.1001", crossDomainPhotosEnabled:false, webUIVersion:15, webPermMasks:{High:16,Low:196705},pageListId:"{72f10568-9049-4e7f-b6b9-6b3967372d08}",pageItemId:39, pagePersonalizationScope:1, alertsEnabled:false, customMarkupInCalculatedFieldDisabled: true, siteServerRelativeUrl: "\u002f", allowSilverlightPrompt:'True', isSiteAdmin: false};var L_Menu_BaseUrl="/sites-pt/publicacoes-dados-abertos/publicacoes";
+var L_Menu_LCID="1046";
+var L_Menu_SiteTheme="null";
+document.onreadystatechange=fnRemoveAllStatus; function fnRemoveAllStatus(){removeAllStatus(true)};Flighting.ExpFeatures = [480215056,1880287568,1561350208,302071836,3212816,69472768,4194310,-2113396707,268502022,-872284160,1049232,-2147421952,65536,65536,2097472,917504,-2147474174,1372324107,67108882,0,0,-2147483648,2097152,0,0,32768,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32768]; (function()
+{
+    if(typeof(window.SP) == "undefined") window.SP = {};
+    if(typeof(window.SP.YammerSwitch) == "undefined") window.SP.YammerSwitch = {};
+
+    var ysObj = window.SP.YammerSwitch;
+    ysObj.IsEnabled = false;
+    ysObj.TargetYammerHostName = "www.yammer.com";
+} )(); //]]>
+</script>
+
+<script src="/_layouts/15/blank.js?rev=xLMlyjalEDldDyf8i1bPEg%3D%3DTAG0" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+(function(){
+
+        if (typeof(_spBodyOnLoadFunctions) === 'undefined' || _spBodyOnLoadFunctions === null) {
+            return;
+        }
+        _spBodyOnLoadFunctions.push(function() {
+            SP.SOD.executeFunc('core.js', 'FollowingCallout', function() { FollowingCallout(); });
+        });
+    })();(function(){
+
+        if (typeof(_spBodyOnLoadFunctions) === 'undefined' || _spBodyOnLoadFunctions === null) {
+            return;
+        }
+        _spBodyOnLoadFunctions.push(function() {
+            SP.SOD.executeFunc('core.js', 'FollowingDocument', function() { FollowingDocument(); });
+        });
+    })();if (typeof(DeferWebFormInitCallback) == 'function') DeferWebFormInitCallback();function WebForm_OnSubmit() {
+UpdateFormDigest('\u002fsites-pt\u002fpublicacoes-dados-abertos\u002fpublicacoes', 1440000);if (typeof(_spFormOnSubmitWrapper) != 'undefined') {return _spFormOnSubmitWrapper();} else {return true;};
+return true;
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="81F2C6BD" />
+</div><script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager', 'aspnetForm', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+        
+        
+        
+        
+        <span>
+        </span>
+        
+        <div id="s4-workspace">
+            <div id="loader">
+                <div class="sk-fading-circle">
+                    <div class="sk-circle1 sk-circle">
+                    </div>
+                    <div class="sk-circle2 sk-circle">
+                    </div>
+                    <div class="sk-circle3 sk-circle">
+                    </div>
+                    <div class="sk-circle4 sk-circle">
+                    </div>
+                    <div class="sk-circle5 sk-circle">
+                    </div>
+                    <div class="sk-circle6 sk-circle">
+                    </div>
+                    <div class="sk-circle7 sk-circle">
+                    </div>
+                    <div class="sk-circle8 sk-circle">
+                    </div>
+                    <div class="sk-circle9 sk-circle">
+                    </div>
+                    <div class="sk-circle10 sk-circle">
+                    </div>
+                    <div class="sk-circle11 sk-circle">
+                    </div>
+                    <div class="sk-circle12 sk-circle">
+                    </div>
+                </div>
+            </div>
+            <div id="s4-bodyContainer">
+                <!-- header -->
+                <header id="s4-titlerow" class="container-fluid ms-dialogHidden s4-titlerowhidetitle">
+                    <!--barra de identidade visual do govervo-->
+                    <div class="row">
+                        <div id="barra-brasil" style="background:#7F7F7F; height: 20px; padding:0 0 0 10px;display:block;">
+                            <ul id="menu-barra-temp" style="list-style:none;">
+                                <li style="display:inline; float:left;padding-right:10px; margin-right:10px; border-right:1px solid #EDEDED">
+                                    <a href="http://brasil.gov.br" style="font-family:sans,sans-serif; text-decoration:none; color:white;">Portal do Governo Brasileiro
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    </a>
+                                </li>
+                                <li>
+                                    <a style="font-family:sans,sans-serif; text-decoration:none; color:white;" href="http://epwg.governoeletronico.gov.br/barra/atualize.html">Atualize sua Barra de Governo
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!--barra de identidade visual do govervo-->
+                    <div class="row">
+                        <div class="container main-bar">
+                            <div class="row">
+                                <!--Links de acessibilidade-->
+                                <div class="col-md-10 accessibility">
+                                    <ul class="list-inline mt15 mb20">
+                                        <li>
+                                            <span class="badge">1
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </span>
+                                            <a href="#" class="go-to-content" accesskey="1" title="Acesse diretamente o conteúdo do site">Ir para o conteúdo
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <span class="badge">2
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </span>
+                                            <a href="#" class="go-to-menu" accesskey="2" title="Acesse diretamente o menu do site">Ir para o menu
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <span class="badge">3
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </span>
+                                            <a href="#" class="go-to-search" accesskey="3" title="Acesse diretamente o campo de pesquisa do site">Ir para a busca
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <span class="badge">4
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </span>
+                                            <a href="#" class="go-to-footer" accesskey="4" title="Acesse diretamente o rodapé do site">Ir para o rodapé
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="javascript:void(0)" id="high-contrast">ALTO CONTRASTE
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/pt/mapa-do-site">MAPA DO SITE
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </a>
+                                        </li>
+                                        <li>
+                                            Para aumentar ou diminuir o tamanho do texto, pressione a tecla “Ctrl” e use a rodinha do mouse ao mesmo tempo”
+ .
+                                        
+                                        
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!--Links de acessibilidade-->
+                                <div class="col-md-2 countries">
+                                    <ul class="list-inline pull-right mt15 mb20">
+                                        <li>
+                                            <a class="btn btn-default" href="/en">English
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            </a>
+                                        </li>
+                                        <!--<li>
+                                            <a class="btn btn-default" href="#">Español
+                                            
+                                            </a>
+                                        </li>-->
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="row mb15">
+                                <!--Logo do site-->
+                                <div class="col-xs-12 col-md-9">
+                                    <div class="row">
+                                        <div class="col-xs-12 col-md-12 col-lg-9">
+                                            <div>
+                                            	<span class="logo">
+													<a href="/pt">
+														<img class="img-responsive pull-left" src="/PublishingImages/Logos/logo-epe-site-20+.png" title="Empresa de Pesquisa Energética - EPE" />
+													</a>
+													<span>Empresa de Pesquisa Energética
+													</span>
+												</span>
+                                            </div>
+                                            <div style="width:100%">
+                                            	<img class="img-responsive" src="/PublishingImages/Logos/logo-mini-mme.png" title="Ministério de Minas e Energia - MME" style="float:right; margin-right:80px" />
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-8 col-xs-offset-3 col-md-4 col-md-offset-4 col-lg-3 col-lg-offset-0">
+                                            <ul class="list-inline">
+                                                <li>
+                                                    <a href="/pt/selos-da-epe">
+                                                        <img class="img-responsive" src="/PublishingImages/Logos/logo-selos.png" title="Confira nossos selos" />
+                                                    </a>
+                                                    </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>                                <!--Logo do site-->
+                                <div class="col-md-3 col-lg-3" data-name="SearchBox">
+                                    <!--Input de pesquisa-->
+                                    
+                                    
+                                    <div class="ms-webpart-chrome ms-webpart-chrome-fullWidth ">
+	<div WebPartID="00000000-0000-0000-0000-000000000000" HasPers="true" id="WebPartWPQ1" width="100%" class="ms-WPBody " OnlyForMePart="true" allowDelete="false" style="" ><div componentid="ctl00_ctl61_csr" id="ctl00_ctl61_csr"><div id="SearchBox" name="Control"><div class="ms-srch-sb ms-srch-sb-border" id="ctl00_ctl61_csr_sboxdiv"><input type="text" value="Pesquisar..." maxlength="2048" accessKey="S" title="Pesquisar..." id="ctl00_ctl61_csr_sbox" autocomplete="off" autocorrect="off" onkeypress="EnsureScriptFunc('Search.ClientControls.js', 'Srch.U', function() {if (Srch.U.isEnterKey(String.fromCharCode(event.keyCode))) {$find('ctl00_ctl61_csr').search($get('ctl00_ctl61_csr_sbox').value);return Srch.U.cancelEvent(event);}})" onkeydown="EnsureScriptFunc('Search.ClientControls.js', 'Srch.U', function() {var ctl = $find('ctl00_ctl61_csr');ctl.activateDefaultQuerySuggestionBehavior();})" onfocus="EnsureScriptFunc('Search.ClientControls.js', 'Srch.U', function() {var ctl = $find('ctl00_ctl61_csr');ctl.hidePrompt();ctl.setBorder(true);})" onblur="EnsureScriptFunc('Search.ClientControls.js', 'Srch.U', function() {var ctl = $find('ctl00_ctl61_csr'); if (ctl){ ctl.showPrompt(); ctl.setBorder(false);}})" class="ms-textSmall ms-srch-sb-prompt ms-helperText"/><a title="Pesquisar" role="button" class="ms-srch-sb-searchLink" id="ctl00_ctl61_csr_SearchLink" onclick="EnsureScriptFunc('Search.ClientControls.js', 'Srch.U', function() {$find('ctl00_ctl61_csr').search($get('ctl00_ctl61_csr_sbox').value);})" href="javascript: {}" ><img src="/_layouts/15/images/searchresultui.png?rev=40" class="ms-srch-sb-searchImg" id="searchImg" alt="Pesquisar" /></a></div></div></div><noscript><div id="ctl00_ctl61_noscript">Parece que seu navegador não possui JavaScript habilitado. Ative o JavaScript e tente novamente.</div></noscript><div id="ctl00_ctl61">
+		
+                                        
+                                    
+	</div><div class="ms-clear"></div></div>
+</div>
+                                    
+                                    <!--Input de pesquisa-->
+                                    <!--Links redes sociais-->
+                                    <ul class="list-inline aux-links pull-right">
+                                        <li>
+                                            <a href="/pt/acesso-restrito">Acesso Restrito
+		                                    
+                                            
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.facebook.com/EPE.Brasil/" target="_blank">
+                                                <i class="sprite sprite-icon-facebook">
+                                                </i>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.youtube.com/channel/UCwyXnM_1SQZPvjBeBQ-CMtg" target="_blank">
+                                                <i class="sprite sprite-icon-youtube">
+                                                </i>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://www.instagram.com/epe_brasil/" target="_blank">
+                                                <i class="sprite-icon-instagram">
+                                                </i>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="//br.linkedin.com/company/empresa-de-pesquisa-energetica" target="_blank">
+                                                <i class="sprite-icon-likedin">
+                                                </i>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://open.spotify.com/show/2VZ0gXj6J2qb0fl35c4wrC" target="_blank">
+                                                <i class="sprite-icon-spotify">
+                                                </i>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="https://whatsapp.com/channel/0029VbDJDjg7dmeVp8Uari1y" target="_blank">
+                                                <i class="sprite-icon-whatsapp">
+                                                </i>
+                                            </a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+                <!-- /header -->
+                <!-- nav -->
+                <nav class="container-fluid nav-main-epe">
+                    <div class="row">
+                        <div class="container">
+                            <!--Menu principal-->
+                            <div class="row">
+                                <div class="navbar navbar-default yamm">
+                                    <div class="navbar-header">
+                                        <span class="mb">Menu
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        </span>
+                                        <button type="button" data-toggle="collapse" data-target="#navbar-collapse-1" class="navbar-toggle">
+                                            <span class="icon-bar">
+                                            </span>
+                                            <span class="icon-bar">
+                                            </span>
+                                            <span class="icon-bar">
+                                            </span>
+                                        </button>
+                                    </div>
+                                    <div id="navbar-collapse-1" class="navbar-collapse collapse">
+                                        
+                                        
+                                        
+<ul class="nav nav-tabs nav-justified navbar-nav">
+    
+            <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle">
+                A EPE
+                <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <div class="yamm-content">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="list-group">
+                                        
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl00_subMenu_ctl00_lkSubMenu" class="list-group-item" href="/pt/a-epe/quem-somos">Quem Somos</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl00_subMenu_ctl01_lkSubMenu" class="list-group-item" href="/pt/a-epe/o-que-fazemos">O que fazemos</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl00_subMenu_ctl02_lkSubMenu" class="list-group-item" href="/pt/a-epe/nossa-equipe">Nossa Equipe</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl00_subMenu_ctl03_lkSubMenu" class="list-group-item" href="/pt/a-epe/acesso-a-informacao">Acesso à Informação</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl00_subMenu_ctl04_lkSubMenu" class="list-group-item" href="/pt/a-epe/perguntas-frequentes">Perguntas Frequentes</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl00_subMenu_ctl05_lkSubMenu" class="list-group-item" href="/pt/a-epe/fale-conosco">Fale Conosco</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl00_subMenu_ctl06_lkSubMenu" class="list-group-item" href="/pt/a-epe/carta-de-servicos-ao-usuario">Carta de Serviços ao Usuário</a>
+                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        
+            <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle">
+                Áreas de atuação
+                <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <div class="yamm-content">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="list-group">
+                                        
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl01_subMenu_ctl00_lkSubMenu" class="list-group-item" href="/pt/areas-de-atuacao/energia-eletrica">Energia Elétrica</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl01_subMenu_ctl01_lkSubMenu" class="list-group-item" href="/pt/areas-de-atuacao/estatisticas">Estatísticas</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl01_subMenu_ctl02_lkSubMenu" class="list-group-item" href="/pt/areas-de-atuacao/economia-da-energia">Economia da Energia</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl01_subMenu_ctl03_lkSubMenu" class="list-group-item" href="/pt/areas-de-atuacao/petroleo-gas-e-biocombustiveis">Petróleo, Gás e Biocombustíveis</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl01_subMenu_ctl04_lkSubMenu" class="list-group-item" href="/pt/areas-de-atuacao/meio-ambiente">Meio Ambiente</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl01_subMenu_ctl05_lkSubMenu" class="list-group-item" href="/pt/areas-de-atuacao/planejamento-energetico">Planejamento Energético</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl01_subMenu_ctl06_lkSubMenu" class="list-group-item" href="/pt/areas-de-atuacao/cooperacao-internacional">Cooperação Internacional</a>
+                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        
+            <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle">
+                Leilões
+                <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <div class="yamm-content">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="list-group">
+                                        
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl02_subMenu_ctl00_lkSubMenu" class="list-group-item" href="/pt/leiloes-de-energia/leiloes">Leilões de Energia</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl02_subMenu_ctl01_lkSubMenu" class="list-group-item" href="/pt/leiloes-de-energia/leiloes-de-transmissao">Leilões de Transmissão</a>
+                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        
+            <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle">
+                Publicações
+                <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <div class="yamm-content">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="list-group">
+                                        
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl03_subMenu_ctl00_lkSubMenu" class="list-group-item" href="/pt/publicacoes-dados-abertos/publicacoes">Publicações</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl03_subMenu_ctl01_lkSubMenu" class="list-group-item" href="/pt/publicacoes-dados-abertos/calendario-de-publicacoes">Calendário de Publicações</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl03_subMenu_ctl02_lkSubMenu" class="list-group-item" href="/pt/publicacoes-dados-abertos/dados-abertos">Dados Abertos</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl03_subMenu_ctl03_lkSubMenu" class="list-group-item" href="/pt/publicacoes-dados-abertos/ferramentas-interativas">Ferramentas Interativas</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl03_subMenu_ctl04_lkSubMenu" class="list-group-item" href="/pt/publicacoes-dados-abertos/videos">Vídeos</a>
+                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        
+            <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle">
+                Imprensa
+                <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <div class="yamm-content">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="list-group">
+                                        
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl04_subMenu_ctl00_lkSubMenu" class="list-group-item" href="/pt/imprensa/noticias">Notícias</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl04_subMenu_ctl01_lkSubMenu" class="list-group-item" href="/pt/imprensa/epe-na-midia">EPE na mídia</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl04_subMenu_ctl02_lkSubMenu" class="list-group-item" href="/pt/imprensa/release">Release</a>
+                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        
+            <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle">
+                Acesso à Informação
+                <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <div class="yamm-content">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="list-group">
+                                        
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl00_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/acoes-e-programas">Ações e Programas</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl01_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/acordos-operacionais">Acordos</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl02_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/convenios-e-transferencias">Convênios e Transferências</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl03_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/auditorias">Auditorias</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl04_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/informacoes-classificadas">Informações classificadas</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl05_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/institucional">Institucional</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl06_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/licitacoes-e-contratos">Licitações e Contratos</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl07_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/participacao-social">Participação Social</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl08_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/receitas-e-despesas">Receitas e despesas</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl09_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/servico-de-informacao-ao-cidadao">Serviço de informação ao Cidadão (SIC)</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl10_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/empregados">Empregados</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl05_subMenu_ctl11_lkSubMenu" class="list-group-item" href="/pt/acesso-a-informacao/perguntas-frequentes">Perguntas Frequentes</a>
+                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        
+            <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle">
+                Transparência e Prestação de Contas
+                <b class="caret"></b></a>
+                <ul class="dropdown-menu">
+                    <li>
+                        <div class="yamm-content">
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <div class="list-group">
+                                        
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl00_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/gestao-estrategica">Gestão Estratégica</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl01_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/valor-publico-da-epe">Valor público da EPE</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl02_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/supervisao-controle-e-correicao">Supervisão, controle e correição</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl03_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/estrutura-organizacional">Estrutura Organizacional</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl04_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/competencias-e-legislacao-aplicavel">Competências e legislação aplicável</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl05_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/relatorios-de-administracao">Relatórios de Administração</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl06_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/rol-de-responsaveis">Rol de responsáveis</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl07_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/programas-projetos-e-acoes">Programas, projetos e ações</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl08_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/licitacoes-contratos-e-empenhos">Licitações, contratos e empenhos</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl09_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/remuneracoes">Remunerações</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl10_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/servico-de-informacao-ao-cidadao-sic-e-contato-da-autoridade-de-monitoramento-da-lai">Serviço de Informação ao Cidadão (SIC) e contato da autoridade de monitoramento da LAI</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl11_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/demonstracoes-contabeis">Demonstrações contábeis</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl12_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/execucao-orcamentaria-e-financeira">Execução orçamentária e financeira</a>
+                                            
+                                                <a id="ctl00_CustomWelcomeControl_Menu_ctl06_subMenu_ctl13_lkSubMenu" class="list-group-item" href="/pt/transparencia-e-prestacao-de-contas/repasses-ou-transferencias-de-recursos-financeiros">Repasses ou Transferências de recursos financeiros</a>
+                                            
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        
+</ul>
+
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <!--Menu principal-->
+                        </div>
+                    </div>
+                </nav>
+                <!-- /nav -->
+                <!-- main -->
+                <section class="container s4-main">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            
+                                <div class="breadcrumb-epe">
+                                    
+                                    
+                                    <span><span><a class='breadcrumbNode' href='/pt' title='Principal' >Principal</a> </span><span> &gt; </span><span><a class='breadcrumbNode' href='/pt/publicacoes-dados-abertos' title='Publicações' >Publicações</a> </span><span> &gt; </span><span><a class='breadcrumbNode' href='/pt/publicacoes-dados-abertos/publicacoes' title='Publicações' >Publicações</a> </span><span> &gt; </span><span><a class='breadcrumbCurrentNode font-bold' href='/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-pde'>Plano Decenal de Expansão de Energia</a></span></span></span>
+
+                                    
+                                </div>
+                            
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div data-name="ContentPlaceHolderMain">
+                            
+                            
+                            <span id="DeltaPlaceHolderMain">
+                                
+        <div class="col-xs-12 col-sm-12 col-md-3">
+            
+            
+            
+<ul class="menu-lateral list-unstyle">
+    <li>
+        <a href="/pt/publicacoes-dados-abertos/publicacoes" id="ctl00_PlaceHolderMain_MenuLateral_HeaderLink" class="">
+            <i class="color-pantone-1235 pull-left">►</i>
+            <h3>Publicações</h3>
+        </a>
+    </li>
+    
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl00_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/anuario-estatistico-de-energia-eletrica">Anuário Estatístico de Energia Elétrica</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl01_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/atlas-da-eficiencia-energetica-brasil">Atlas da Eficiência Energética Brasil</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl02_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/balanco-energetico-nacional-ben">Balanço Energético Nacional</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl03_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/caderno-de-estudos">Caderno de Estudos</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl04_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/consumo-de-energia-eletrica">Consumo de Energia Elétrica</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl05_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/revisoes-quadrimestrais-da-carga">Revisões Quadrimestrais da Carga</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl06_SubMenu" class="active" href="/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-pde">Plano Decenal de Expansão de Energia</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl07_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/plano-indicativo-de-gasodutos-de-transporte--pig">Plano Indicativo de Gasodutos de Transporte (PIG)</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl08_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/plano-indicativo-de-processamento-e-escoamento-de-gas-natural--pipe">Plano Indicativo de Processamento e Escoamento de Gás Natural (PIPE)</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl09_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/plano-nacional-de-energia-pne">Plano Nacional de Energia</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl10_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/programa-de-expansao-da-transmissao-plano-de-expansao-de-longo-prazo-pet-pelp">Programa de Expansão da Transmissão / Plano de Expansão de Longo Prazo (PET/PELP)</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl11_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/sistemas-isolados">Sistemas Isolados</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl12_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/webmap-epe">WEBMAP EPE</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl13_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/zoneamento-nacional-de-recursos-de-oleo-e-gas">Zoneamento Nacional de Recursos de Óleo e Gás</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl14_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/resenha-e-boletim-do-mercado-de-energia-eletrica">Resenha e Boletim do Mercado de Energia Elétrica</a>
+            </li>
+        
+            <li>
+                <a id="ctl00_PlaceHolderMain_MenuLateral_rptSubMenu_ctl15_SubMenu" href="/pt/publicacoes-dados-abertos/publicacoes/analise-de-conjuntura-dos-biocombustiveis">Análise de Conjuntura dos Biocombustíveis</a>
+            </li>
+        
+</ul>
+
+            
+        </div>
+        <div class="col-xs-12 col-sm-12 col-md-9">
+            <h1 class="color-pantone-1235">
+                
+                
+                Plano Decenal de Expansão de Energia
+                
+            </h1>
+            <div>
+                
+                
+                <div id="ctl00_PlaceHolderMain_ctl01_label" style='display:none'>Conteúdo da Página</div><div id="ctl00_PlaceHolderMain_ctl01__ControlWrapper_RichHtmlField" class="ms-rtestate-field" style="display:inline" aria-labelledby="ctl00_PlaceHolderMain_ctl01_label"><p style="text-align&#58;justify;">O Plano Decenal de Expansão de Energia (PDE) é um instrumento de planejamento integrado que tem por objetivo indicar as perspectivas da expansão do setor de energia para os diversos energéticos disponíveis no horizonte de dez anos, subsidiando a formulação e a avaliação de políticas públicas. Elaborado anualmente pela Empresa de Pesquisa Energética (EPE), o plano é desenvolvido sob diretrizes e coordenação do Ministério de Minas e Energia (MME).​<br></p></div>
+                
+                <div class="row">
+                    <div class="col-md-12">
+                        
+                        
+                        <div class='content-render'><div class="publicacoes">
+
+<div class="row item">
+    
+            <div class="col-md-12 pl0">
+                <a href="/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-2036">
+                    <h2>Plano Decenal de Expans&#227;o de Energia 2036</h2>
+                </a>
+                <p>O PDE 2036 apresenta as perspectivas da expans&#227;o do setor de energia para o per&#237;odo de 2027 a 2036, com base em uma vis&#227;o integrada dos diversos energ&#233;ticos. O Relat&#243;rio S&#237;ntese foi divulgado em outubro de 2026 e a Consulta P&#250;blica foi encerrada em 06/11.</p>
+            </div>
+    
+</div>
+<div class="row item">
+    
+            <div class="col-md-12 pl0">
+                <a href="/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-2035">
+                    <h2>Plano Decenal de Expans&#227;o de Energia 2035</h2>
+                </a>
+                <p>O PDE 2035 apresenta as perspectivas da expans&#227;o do setor de energia para o horizonte de 2026 a 2035, a partir de uma vis&#227;o integrada dos diversos energ&#233;ticos. O plano foi elaborado ao longo de 2025 e aprovado por portaria do MME em junho de 2026.</p>
+            </div>
+    
+</div>
+<div class="row item">
+    
+            <div class="col-md-12 pl0">
+                <a href="/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-2034">
+                    <h2>Plano Decenal de Expans&#227;o de Energia 2034</h2>
+                </a>
+                <p>O PDE 2034 apresenta as perspectivas da expans&#227;o do setor de energia para os pr&#243;ximos 10 anos, considerando uma vis&#227;o integrada para os diversos energ&#233;ticos.</p>
+            </div>
+    
+</div>
+<div class="row item">
+    
+            <div class="col-md-12 pl0">
+                <a href="/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-2032">
+                    <h2>Plano Decenal de Expans&#227;o de Energia 2032</h2>
+                </a>
+                <p>O PDE 2032 indica as perspectivas da expans&#227;o do setor de energia para os pr&#243;ximos 10 anos, com horizonte at&#233; 2032, dentro de uma vis&#227;o integrada para os diversos energ&#233;ticos. 
+</p>
+            </div>
+    
+</div>
+<div class="row item">
+    
+            <div class="col-md-12 pl0">
+                <a href="/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-2031">
+                    <h2>Plano Decenal de Expans&#227;o de Energia 2031</h2>
+                </a>
+                <p>O PDE 2031 indica as perspectivas da expans&#227;o do setor de energia no horizonte de dez anos (2022 &#8211; 2031) dentro de uma vis&#227;o integrada para os diversos energ&#233;ticos.</p>
+            </div>
+    
+</div>
+<div class="row item">
+    
+            <div class="col-md-12 pl0">
+                <a href="/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-2030">
+                    <h2>Plano Decenal de Expans&#227;o de Energia 2030</h2>
+                </a>
+                <p>O PDE 2030 indica as perspectivas da expans&#227;o do setor de energia no horizonte de dez anos (2021 &#8211; 2030) dentro de uma vis&#227;o integrada para os diversos energ&#233;ticos.</p>
+            </div>
+    
+</div>
+</div>
+
+<ul class="pagination">
+            <li class="page-item disabled">
+        <a class="page-link page-interact prev" href="javascript:void(0);" data-page="0">«</a>
+    </li>
+          
+    <li class="page-number active">
+        <a href="javascript:void(0);" class="change-page page-link" data-page="0">1</a>
+    </li>
+       
+    <li class="page-number">
+        <a href="javascript:void(0);" class="change-page page-link" data-page="1">2</a>
+    </li>
+      
+    <li class="page-number">
+        <a href="javascript:void(0);" class="change-page page-link" data-page="2">3</a>
+    </li>
+         
+    <li class="page-item">
+        <a class="page-link page-interact next" data-page="1" href="javascript:void(0);">»</a>
+    </li>
+    
+</ul><input type='hidden' name='hdContentRender21' value='Norway'/></div>
+                    
+                </div>
+            </div>
+        </div>
+        
+        
+        <div>
+            <menu class="ms-hide">
+	<ie:menuitem id="MSOMenu_Help" iconsrc="/_layouts/15/images/HelpIcon.gif" onmenuclick="MSOWebPartPage_SetNewWindowLocation(MenuWebPart.getAttribute(&#39;helpLink&#39;), MenuWebPart.getAttribute(&#39;helpMode&#39;))" text="Ajuda" type="option" style="display:none">
+
+	</ie:menuitem>
+</menu>
+        </div>
+        
+    
+	    <div id="fb-root">
+	    </div>
+	    <div class="row">
+	        <div class="col-xs-12 container-rs">
+	            <div class="item-rs">
+	                <a href="https://twitter.com/share" class="twitter-share-button mt10" data-via="EPE_Brasil" data-size="large">Tweet
+	                </a>
+	            </div>
+	            <div class="item-rs">
+	                <div class="fb-share-button" data-layout="button" data-size="large" data-mobile-iframe="false">
+	                    <a target="_blank" class="fb-xfbml-parse-ignore">Compartilhar
+	                    </a>
+	                </div>
+	            </div>
+	        </div>
+	    </div>
+    </div>
+<div style='display:none' id='hidZone'></div>
+                            </span>
+                            
+                        </div>
+                    </div>
+                </section>
+                <!--Rodapé EPE-->
+                <footer class="container-fluid divisor">
+                    <div class="container">
+                        <div class="row box-footer">
+                            <div class="col-sm-4 col-xs-11">
+                                <div class="row list-links" style="border: 1px">
+                                    <div class="col-xs-6 col-sm-5 col-md-6">
+                                        <ul class="list-unstyled" id="links-footer">
+                                            <li>
+                                                <a href="/pt/a-epe/fale-conosco">
+												Fale conosco
+												
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="/pt/a-epe/acesso-a-informacao">
+												Acesso à informação
+												
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="/pt/mapa-do-site">
+												Mapa do site
+												
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="/pt/sei">
+												SEI!
+												
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-xs-6 col-sm-5 col-md-6">
+                                        <ul class="list-unstyled">
+                                            <li>
+                                                <a href="/pt/glossario">
+												Glossário
+												
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="/pt/links-uteis">
+												Links úteis
+												
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="/pt/acesso-restrito">
+												Acesso Restrito
+												
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div>
+                                    <ul class="list-unstyled">
+                                        <li>
+                                            <a href="/sites-pt/Documents/Anexo_0032762_Aviso_de_Privacidade.pdf" target="_blank">
+											Privacidade e Proteção de Dados Pessoais
+											
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-xs-6">                                
+								<div width="100%">
+									<table width="100%">
+									<td>
+										<a href="/pt/a-epe/acesso-a-informacao/participacao-social/ouvidoria" title="Ouvidoria">
+										<img class="img-responsive informacao-icon" src="/PublishingImages/Logos/logo-e-ouv.png" />
+										</a>
+									</td>
+									<td>
+										<a href="http://www.acessoainformacao.gov.br/" title="Acesso a informação" target="_blank">
+										<img class="img-responsive informacao-icon" src="/PublishingImages/Logos/logo-epe-informa.png" />
+										</a>
+									</td>
+									<td rowspan="2">
+										<a href="https://www.rededecontrole.gov.br/verifique-adesao-pnpc" title="Programa Nacional de Prevenção à Corrupção (PNPC)" target="_blank">
+										<img class="img-responsive informacao-icon" src="/PublishingImages/Logos/logo-pnpc.png" />
+										</a>
+									</td>
+									<tr>
+										<td colspan="2">
+											<a href="https://radardatransparencia.atricon.org.br/" title="Radar Nacional da Transparência Pública" target="_blank">
+											<img class="img-responsive informacao-icon" src="/PublishingImages/Logos/logo-pnpt.png" />
+											</a>
+										</td>									
+									</tr>
+								</table>
+								</div>
+							</div>
+                            <div class="col-sm-4 col-xs-6">
+                                <a href="http://www.brasil.gov.br/" class="brasil-icon" title="Governo Federal" target="_blank">
+                                    <img class="img-responsive pull-right" src="/PublishingImages/Logos/logo-mme-v2.png" style="width:300px" />
+                                </a>
+                            </div>
+                        </div>
+                        <div class="certificado">
+							Todo o conteúdo deste site está publicado sob a licença 
+							
+                            <a href="https://creativecommons.org/licenses/by/4.0/deed.pt_BR" target="_blank" title="Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)
+							
+                            </a>
+                        </div>
+                    </div>
+                </footer>
+                <!--Rodapé EPE-->
+            </div>
+        </div>
+        <script src="/Style Library/epe/plugins/jquery.min.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="/Style Library/epe/plugins/jquery.cookie.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="/Style Library/epe/js/acessibility.js">//<![CDATA[
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="/Style Library/epe/plugins/bootstrap.min.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="/Style Library/epe/js/application.js">//<![CDATA[
+        
+		
+        
+        
+        
+        
+        
+        //]]></script>
+        <script src="/Style Library/epe/js/content-render.js">//<![CDATA[
+        
+        
+        
+        
+        
+        
+        
+        //]]></script>
+        <!-- Global site tag (gtag.js) - Google Analytics EPE.GOV.BR -->
+        <script async="async" src="https://www.googletagmanager.com/gtag/js?id=UA-74919910-4">//<![CDATA[
+        
+        
+        //]]></script>
+        <script>//<![CDATA[
+			  window.dataLayer = window.dataLayer || [];
+			  function gtag(){dataLayer.push(arguments);}
+			  gtag('js', new Date());
+			 
+			  gtag('config', 'UA-74919910-4');
+			
+        
+        
+        //]]></script>
+        <script language="javascript">//<![CDATA[  
+				/* IE11 Fix for SP2010 */ 
+				if (typeof browseris !== 'undefined') {
+					browseris.ie = false;
+				}			
+				
+        
+        //]]></script>
+        
+    <script>//<![CDATA[
+		    (function(d, s, id) {
+		  var js, fjs = d.getElementsByTagName(s)[0];
+		  if (d.getElementById(id)) return;
+		  js = d.createElement(s); js.id = id;
+		  js.src = 'https://connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v3.0&autoLogAppEvents=1?v=1';
+		  fjs.parentNode.insertBefore(js, fjs);
+		}(document, 'script', 'facebook-jssdk'));
+		
+		
+    //]]></script>
+    <script>//<![CDATA[
+			
+			window.twttr = (function(d, s, id) {
+		  var js, fjs = d.getElementsByTagName(s)[0],
+		    t = window.twttr || {};
+		  if (d.getElementById(id)) return t;
+		  js = d.createElement(s);
+		  js.id = id;
+		  js.src = "https://platform.twitter.com/widgets.js";
+		  fjs.parentNode.insertBefore(js, fjs);
+		
+		  t._e = [];
+		  t.ready = function(f) {
+		    t._e.push(f);
+		  };
+		
+		  return t;
+		}(document, "script", "twitter-wjs"));
+		
+		
+		
+    //]]></script>
+
+        <script defer="defer" src="//barra.brasil.gov.br/barra.js" type="text/javascript">//<![CDATA[
+        
+		
+        
+        
+        
+        
+        
+        //]]></script>
+        <!-- forca download de arquivos office - 19 maio 2025 -->
+        <script>//<![CDATA[
+	document.addEventListener('DOMContentLoaded', function () {
+  	const extensoes = ['.xlsx', '.xlsm', '.xls', '.docx', '.doc', '.ppt', '.pptx'];
+
+  	document.querySelectorAll('a[href]').forEach(link => {
+    	const href = link.href;
+		
+	const transformaCaminhoRelativo = "https://www.epe.gov.br";
+	hrefRelativa = link.href.replace(transformaCaminhoRelativo, "");
+		
+    	// Verifica se termina com uma das extens es definidas
+    		
+	if (extensoes.some(ext => href.toLowerCase().endsWith(ext))) {
+      	// Gera a nova URL com a estrutura desejada
+      		const novaURL = `/_layouts/download.aspx?sourceURL=${encodeURIComponent(hrefRelativa)}`;
+      		link.href = novaURL;
+      		
+	// Opcional: adiciona um atributo data-original para rastrear a original
+      	link.setAttribute('data-original-href', href);
+    	}
+  	
+	});
+});
+
+
+        
+        //]]></script>
+    <div id="DeltaFormDigest">
+<script type="text/javascript">//<![CDATA[
+        var formDigestElement = document.getElementsByName('__REQUESTDIGEST')[0];
+        if (!((formDigestElement == null) || (formDigestElement.tagName.toLowerCase() != 'input') || (formDigestElement.type.toLowerCase() != 'hidden') ||
+            (formDigestElement.value == null) || (formDigestElement.value.length <= 0)))
+        {
+            formDigestElement.value = '0x4FE9F0196469843623327D7BB2CF6D6738B2F04CCCD13DDBB28116D9D003F15EC37E08E2D1DE68986249A42BFB70DFF900782C67D87BFC4715824A3BA8BB5408,05 Dec 2026 17:13:41 -0000';_spPageContextInfo.updateFormDigestPageLoaded = new Date();
+        }
+        //]]>
+        </script>
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var _spFormDigestRefreshInterval = 1440000; IsSPSocialSwitchEnabled = function() { return true; };var _fV4UI = true;
+function _RegisterWebPartPageCUI()
+{
+    var initInfo = {editable: false,isEditMode: false,allowWebPartAdder: false,listId: "{72f10568-9049-4e7f-b6b9-6b3967372d08}",itemId: 39,recycleBinEnabled: true,enableMinorVersioning: true,enableModeration: false,forceCheckout: true,rootFolderUrl: "\u002fsites-pt\u002fpublicacoes-dados-abertos\u002fpublicacoes\u002fPaginas",itemPermissions:{High:16,Low:196705}};
+    SP.Ribbon.WebPartComponent.registerWithPageManager(initInfo);
+    var wpcomp = SP.Ribbon.WebPartComponent.get_instance();
+    var hid;
+    hid = document.getElementById("_wpSelected");
+    if (hid != null)
+    {
+        var wpid = hid.value;
+        if (wpid.length > 0)
+        {
+            var zc = document.getElementById(wpid);
+            if (zc != null)
+                wpcomp.selectWebPart(zc, false);
+        }
+    }
+    hid = document.getElementById("_wzSelected");
+    if (hid != null)
+    {
+        var wzid = hid.value;
+        if (wzid.length > 0)
+        {
+            wpcomp.selectWebPartZone(null, wzid);
+        }
+    }
+};
+function __RegisterWebPartPageCUI() {
+ExecuteOrDelayUntilScriptLoaded(_RegisterWebPartPageCUI, "sp.ribbon.js");}
+_spBodyOnLoadFunctionNames.push("__RegisterWebPartPageCUI");var __wpmExportWarning='This Web Part Page has been personalized. As a result, one or more Web Part properties may contain confidential information. Make sure the properties contain information that is safe for others to read. After exporting this Web Part, view properties in the Web Part description file (.WebPart) by using a text editor such as Microsoft Notepad.';var __wpmCloseProviderWarning='You are about to close this Web Part.  It is currently providing data to other Web Parts, and these connections will be deleted if this Web Part is closed.  To close this Web Part, click OK.  To keep this Web Part, click Cancel.';var __wpmDeleteWarning='You are about to permanently delete this Web Part.  Are you sure you want to do this?  To delete this Web Part, click OK.  To keep this Web Part, click Cancel.';g_spPreFetchKeys.push('sp.core.js');
+            ExecuteOrDelayUntilScriptLoaded(
+                function() 
+                {                    
+                    Srch.ScriptApplicationManager.get_current().states = {"webUILanguageName":"pt-BR","webDefaultLanguageName":"pt-BR","contextUrl":"http://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/publicacoes","contextTitle":"Publicações","supportedLanguages":[{"id":1025,"label":"Árabe"},{"id":1093,"label":"Bengali"},{"id":1026,"label":"Búlgaro"},{"id":1027,"label":"Catalão"},{"id":2052,"label":"Chinês (Simplificado)"},{"id":1028,"label":"Chinês (Tradicional)"},{"id":1050,"label":"Croata"},{"id":1029,"label":"Tcheco"},{"id":1030,"label":"Dinamarquês"},{"id":1043,"label":"Holandês"},{"id":1033,"label":"Inglês"},{"id":1035,"label":"Finlandês"},{"id":1036,"label":"Francês"},{"id":1031,"label":"Alemão"},{"id":1032,"label":"Grego"},{"id":1095,"label":"Guzerate"},{"id":1037,"label":"Hebraico"},{"id":1081,"label":"Hindi"},{"id":1038,"label":"Húngaro"},{"id":1039,"label":"Islandês"},{"id":1057,"label":"Indonésio"},{"id":1040,"label":"Italiano"},{"id":1041,"label":"Japonês"},{"id":1099,"label":"Kannada"},{"id":1042,"label":"Coreano"},{"id":1062,"label":"Letão"},{"id":1063,"label":"Lituano"},{"id":1086,"label":"Malaio"},{"id":1100,"label":"Malaiala"},{"id":1102,"label":"Marata"},{"id":1044,"label":"Norueguês"},{"id":1045,"label":"Polonês"},{"id":1046,"label":"Português (Brasil)"},{"id":2070,"label":"Português (Portugal)"},{"id":1094,"label":"Punjabi"},{"id":1048,"label":"Romeno"},{"id":1049,"label":"Russo"},{"id":3098,"label":"Sérvio (cirílico)"},{"id":2074,"label":"Sérvio (latino)"},{"id":1051,"label":"Eslovaco"},{"id":1060,"label":"Esloveno"},{"id":3082,"label":"Espanhol (Espanha)"},{"id":2058,"label":"Espanhol (México)"},{"id":1053,"label":"Sueco"},{"id":1097,"label":"Tâmil"},{"id":1098,"label":"Télugo"},{"id":1054,"label":"Tailandês"},{"id":1055,"label":"Turco"},{"id":1058,"label":"Ucraniano"},{"id":1056,"label":"Urdu"},{"id":1066,"label":"Vietnamita"}],"navigationNodes":[{"id":0,"name":"neste Site","url":"~site/_layouts/15/osssearchresults.aspx?u={contexturl}","promptString":"Pesquisar neste site"}],"webUILanguageDirectory":"pt-BR","showAdminDetails":false,"defaultPagesListName":"Paginas","isSPFSKU":false,"defaultQueryProperties":{"culture":1046,"uiLanguage":1046,"summaryLength":180,"desiredSnippetLength":90,"enableStemming":true,"enablePhonetic":false,"enableNicknames":false,"trimDuplicates":true,"bypassResultTypes":false,"enableInterleaving":true,"enableQueryRules":true,"processBestBets":true,"enableOrderingHitHighlightedProperty":false,"hitHighlightedMultivaluePropertyLimit":-1,"processPersonalFavorites":true}};
+                    Srch.U.trace(null, 'SerializeToClient', 'ScriptApplicationManager state initialized.');
+                }, 'Search.ClientControls.js');var g_clientIdDeltaPlaceHolderMain = "DeltaPlaceHolderMain";
+var g_clientIdDeltaPlaceHolderUtilityContent = "DeltaPlaceHolderUtilityContent";
+
+                    ExecuteOrDelayUntilScriptLoaded(
+                        function() 
+                        {
+                            if ($isNull($find('ctl00_ctl61_csr')))
+                            {
+                                var sb = $create(Srch.SearchBox, {"delayLoadTemplateScripts":true,"messages":[],"queryGroupNames":["Default"],"renderTemplateId":"~sitecollection/_catalogs/masterpage/Display Templates/Search/Control_SearchBox.js","resultsPageAddress":"/pt/resultado-de-busca","serverInitialRender":true,"showDataErrors":true,"showQuerySuggestions":false,"states":{},"tryInplaceQuery":false}, null, null, $get("ctl00_ctl61_csr"));
+                                sb.activate('Pesquisar...', 'ctl00_ctl61_csr_sbox', 'ctl00_ctl61_csr_sboxdiv', 'ctl00_ctl61_csr_NavButton', 'ctl00_ctl61_csr_AutoCompList', 'ctl00_ctl61_csr_NavDropdownList', 'ctl00_ctl61_csr_SearchLink', 'ms-srch-sbprogress', 'ms-srch-sb-prompt ms-helperText');
+                            }
+                        }, 'Search.ClientControls.js');//]]>
+</script>
+</form><span id="DeltaPlaceHolderUtilityContent"></span></body>
+</html>
