@@ -1,10 +1,10 @@
 
 ============================================================
-  CEA Radar — coleta iniciada 05/12/2026 01:06 (Manaus)
+  CEA Radar — coleta iniciada 05/12/2026 01:11 (Manaus)
 ============================================================
 
 [DOU]
-  FALHA — HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)
+  FALHA — HTTP 404 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)
 
 [DOE-AM]
   ok — 527 itens lidos, 2 relevantes
@@ -28,7 +28,7 @@
   ok — 30 itens lidos, 0 relevantes
 
 [CCEE]
-  ok — 48 itens lidos, 8 relevantes
+  ok — 46 itens lidos, 8 relevantes
 
 [ONS]
   ok — 14 itens lidos, 1 relevantes
@@ -67,6 +67,6 @@
   73 publicações relevantes nesta coleta; 72 no histórico
   Prazos ativos: 13 | Consultas abertas: 11
   Fontes ok: 19/20 | Falhas: DOU
-  Duração: 205s
+  Duração: 210s
 ============================================================
 
