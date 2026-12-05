@@ -1,2146 +1,754 @@
 {
- "versao": 2,
- "ultima_coleta": "05/12/2026 01:15",
- "mes_ano": "Dez/2026",
- "total": 72,
- "fontes": 20,
- "fontes_ok": 19,
- "fontes_com_falha": [
-  "DOU"
- ],
- "fontes_status": {
-  "DOU": {
-   "ok": false,
-   "url": "https://www.in.gov.br",
-   "tema": "Publicações Oficiais Federais",
-   "critica": true,
-   "itens_lidos": 0,
-   "relevantes": 0,
-   "erro": "HTTP 404 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)",
-   "ultima_ok": null,
-   "falhas_seguidas": 3,
-   "via": null
-  },
-  "DOE-AM": {
-   "ok": true,
-   "url": "https://diario.imprensaoficial.am.gov.br",
-   "tema": "Atos Oficiais Estaduais",
-   "critica": true,
-   "itens_lidos": 527,
-   "relevantes": 2,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "ANEEL": {
-   "ok": true,
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias",
-   "tema": "Energia Elétrica",
-   "critica": true,
-   "itens_lidos": 25,
-   "relevantes": 16,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "ANP": {
-   "ok": true,
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados",
-   "tema": "Gás Natural / Petróleo",
-   "critica": true,
-   "itens_lidos": 30,
-   "relevantes": 10,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "ANP — Consultas": {
-   "ok": true,
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas",
-   "tema": "Consultas e Audiências Públicas",
-   "critica": false,
-   "itens_lidos": 31,
-   "relevantes": 6,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "MME": {
-   "ok": true,
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias",
-   "tema": "Política Energética",
-   "critica": true,
-   "itens_lidos": 30,
-   "relevantes": 12,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "IBAMA": {
-   "ok": true,
-   "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias",
-   "tema": "Licenciamento Ambiental",
-   "critica": false,
-   "itens_lidos": 30,
-   "relevantes": 0,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "ANA": {
-   "ok": true,
-   "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias",
-   "tema": "Recursos Hídricos",
-   "critica": false,
-   "itens_lidos": 30,
-   "relevantes": 0,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "CCEE": {
-   "ok": true,
-   "url": "https://www.ccee.org.br",
-   "tema": "Comercialização de Energia",
-   "critica": true,
-   "itens_lidos": 46,
-   "relevantes": 8,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": "Google Notícias"
-  },
-  "ONS": {
-   "ok": true,
-   "url": "https://www.ons.org.br/paginas/imprensa/noticias",
-   "tema": "Operação do Sistema",
-   "critica": false,
-   "itens_lidos": 14,
-   "relevantes": 1,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": "Google Notícias"
-  },
-  "Petrobras": {
-   "ok": true,
-   "url": "https://agencia.petrobras.com.br",
-   "tema": "Petróleo e Gás",
-   "critica": false,
-   "itens_lidos": 62,
-   "relevantes": 0,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "TAG": {
-   "ok": true,
-   "url": "https://ntag.com.br",
-   "tema": "Transporte de Gás",
-   "critica": false,
-   "itens_lidos": 1,
-   "relevantes": 1,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": "Google Notícias"
-  },
-  "AmE": {
-   "ok": true,
-   "url": "https://website.ambarenergia-am.com.br",
-   "tema": "Energia Elétrica / AM",
-   "critica": false,
-   "itens_lidos": 9,
-   "relevantes": 0,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "Cigás": {
-   "ok": true,
-   "url": "https://www.cigas.com.br",
-   "tema": "Gás Natural / AM",
-   "critica": true,
-   "itens_lidos": 20,
-   "relevantes": 10,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "ARSEPAM": {
-   "ok": true,
-   "url": "https://www.arsepam.am.gov.br",
-   "tema": "Regulação Estadual / AM",
-   "critica": true,
-   "itens_lidos": 5,
-   "relevantes": 1,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "ARSEPAM — Legislação": {
-   "ok": true,
-   "url": "https://www.arsepam.am.gov.br/legislacao/",
-   "tema": "Regulação Estadual / AM",
-   "critica": true,
-   "itens_lidos": 139,
-   "relevantes": 2,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "SEMIG": {
-   "ok": true,
-   "url": "https://www.semig.am.gov.br",
-   "tema": "Política Energética / AM",
-   "critica": false,
-   "itens_lidos": 10,
-   "relevantes": 3,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "SEFAZ-AM": {
-   "ok": true,
-   "url": "https://www.sefaz.am.gov.br/noticias",
-   "tema": "Tributação / AM",
-   "critica": false,
-   "itens_lidos": 10,
-   "relevantes": 1,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "Seinfra-AM": {
-   "ok": true,
-   "url": "https://www.seinfra.am.gov.br",
-   "tema": "Infraestrutura / AM",
-   "critica": false,
-   "itens_lidos": 1,
-   "relevantes": 0,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  },
-  "Prefeitura Manaus": {
-   "ok": true,
-   "url": "https://www.manaus.am.gov.br",
-   "tema": "Gestão Municipal",
-   "critica": false,
-   "itens_lidos": 15,
-   "relevantes": 0,
-   "erro": null,
-   "ultima_ok": "05/12/2026 01:11",
-   "falhas_seguidas": 0,
-   "via": null
-  }
- },
- "stats": {
-  "critico": 11,
-  "alto": 23,
-  "medio": 22,
-  "baixo": 16,
-  "consultas_abertas": 11,
-  "prazos_ativos": 13,
-  "prazos_15_dias": 3,
-  "novas_hoje": 72
- },
- "por_orgao": {
-  "ANEEL": 16,
-  "MME": 12,
-  "ANP": 10,
-  "Cigás": 10,
-  "CCEE": 7,
-  "ANP — Consultas": 6,
-  "SEMIG": 3,
-  "DOE-AM": 2,
-  "ARSEPAM — Legislação": 2,
-  "ARSEPAM": 1,
-  "SEFAZ-AM": 1,
-  "TAG": 1,
-  "ONS": 1
- },
- "publicacoes": [
-  {
-   "id": "8ae55cee024c",
-   "titulo": "ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "consulta"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Minuta de resolução"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento",
-   "desc": "Ação integra a implantação da Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis (PISTA).",
-   "prazo": "17/01/2027",
-   "prazo_trecho": "eletrônicos por eles emitidos ou a eles destinados. A consulta terá prazo de 45 dias, encerrando-se em 17/01/2027, e a audiência pública sobre o tema está marcada para 27/01/2027. Trata-se de uma das",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "f5e4c8ff9a82",
-   "titulo": "Consulta e Audiência Públicas nº 31/2026 — Obtenção de subsídios sobre a minuta de Resolução que altera a Resolução da ANP nº 948/2023 no que se refere ao tratamento da fidelidade à bandeira por revendedores de combustív",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "consulta"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Minuta de resolução",
-    "Prazo para contribuições"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-31-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 31/2026 Dia 12/01 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 12h52 Objetivo: Obtenção de subsídios sobre a minuta de Resolução que altera a Resolução da ANP nº 948/2023 no que se refere ao tratamento da fidelidade à bandeira por revendedores de combustíveis. Programação Assunto: Consulta e Audiência Pública de minuta de Res",
-   "prazo": "21/12/2026",
-   "prazo_trecho": "responsável: Superintendência de Distribuição e Logística Período da Consulta Pública : 07/12/2026 a 21/12/2026 Data da Audiência Pública : 12/01/2027 Horário da Audiência Pública : 9h30 às 12h30",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "ae40f7a44eff",
-   "titulo": "Consulta e Audiência Públicas nº 28/2026 — obter subsídios sobre a minuta de resolução que estabelece os requisitos de outorga de autorização para instalações de movimentação dos produtos regulados pela ANP",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "energia",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Minuta de resolução",
-    "Prazo para contribuições",
-    "Agenda regulatória",
-    "Outorga de geração"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-28-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 28/2026 Dia 17/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 11h15 Atualizado em 03/12/2026 11h41 Objetivo: obter subsídios sobre a minuta de resolução que estabelece os requisitos de outorga de autorização para instalações de movimentação dos produtos regulados pela ANP. Programação Assunto: Consulta e Audiência Públicas n",
-   "prazo": "17/01/2027",
-   "prazo_trecho": "Superintendência de Infraestrutura e Movimentação (SIM) Período da Consulta Pública: 04/12/2026 a 17/01/2027 Data da Audiência Pública: 17/02/2027 Horário da Audiência Pública: 14 às 18h Clique",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "2431d6b9d922",
-   "titulo": "Consulta e Audiência Públicas nº 30/2026",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "gas",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Minuta de resolução",
-    "Prazo para contribuições",
-    "Agenda regulatória"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-30-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 30/2026 Dia 25/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 18h35 Atualizado em 04/12/2026 15h24 Objetivo: Obtenção de subsídios sobre a minuta de resolução que revisa a Resolução ANP nº 806, de 2020, normativo que regulamenta os procedimentos para controle de queima e perda de petróleo e de gás natural, tendo em vista as",
-   "prazo": "01/02/2027",
-   "prazo_trecho": "responsável: Superintendência de Desenvolvimento e Produção Período da Consulta Pública : 04/12/2026 a 01/02/2027 Data da Audiência Pública : 25/02/2027 Horário da Audiência Pública : 14h às 18h00 Link",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "92378a61f5fd",
-   "titulo": "Consulta e Audiência Públicas nº 29/2026",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Minuta de resolução",
-    "Prazo para contribuições",
-    "Agenda regulatória"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-29-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 29/2026 Dia 27/01 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 13h39 Atualizado em 03/12/2026 18h12 Objetivo: Obter subsídios e contribuições da sociedade sobre a minuta de resolução que dispõe sobre a autorização a ser concedida pelos agentes regulados para que a ANP acesse, junto aos órgãos fazendários, os documentos fiscai",
-   "prazo": "17/01/2027",
-   "prazo_trecho": "responsável: Superintendência de Defesa da Concorrência (SDC) Período da Consulta Pública: 04/12/2026 a 17/01/2027 (45 dias) Data da Audiência Pública: 27/01/2027 (prazo para inscrição: 20/01/2027)",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "40948833223e",
-   "titulo": "Consulta e Audiência Públicas nº 27/2026",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "consulta"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Prazo para contribuições"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-27-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 27/2026 Dia 02/02 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 11h59 Assunto: Atualização dos modelos de seguro garantia adotados nos editais de licitações da Oferta Permanente de Concessão e da Oferta Permanente de Partilha de Produção, em decorrência da entrada em vigor da Lei nº 15.040/2024. Programação O processo de consu",
-   "prazo": "18/01/2027",
-   "prazo_trecho": "Unidade responsável: Superintendência de Promoção de Licitações Período da consulta pública: 4/12/2026 a 18/1/2027 Data da audiência pública: 2/2/2027 Horário da audiência pública: 14h00 às 17h00 Link",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "5d5d939e4a11",
-   "titulo": "Consulta Pública propõe aprimorar o Banco de Preços de Referência da ANEEL",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "energia",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Revisão tarifária"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-propoe-aprimorar-o-banco-de-precos-de-referencia-da-aneel",
-   "desc": "Período de contribuições vai de 3 de dezembro de 2026 a 28 de fevereiro de 2027",
-   "prazo": "28/02/2027",
-   "prazo_trecho": "aprimorar o Banco de Preços de Referência da ANEEL. Período de contribuições vai de 3 de dezembro de 2026 a 28 de fevereiro de 2027. As contribuições serão recebidas do dia 3 de dezembro de 2026 até 28 de fevereiro de",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "a1cd8cda2631",
-   "titulo": "ANEEL abre consulta pública para tratar das regras de experimentação regulatória no setor elétrico",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "energia",
-    "consulta",
-    "tarifa",
-    "ambiental"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Minuta de resolução",
-    "Resolução normativa"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-tratar-das-regras-de-experimentacao-regulatoria-no-setor-eletrico",
-   "desc": "Proposta busca estabelecer referencial comum para os projetos e elaborar guia metodológico",
-   "prazo": "03/03/2027",
-   "prazo_trecho": "caráter obrigatório; As contribuições para a consulta pública podem ser enviadas de 3 de dezembro de 2026 a 3 de março de 2027, na modalidade intercâmbio documental, pelo e-mail: cp047_2026@aneel.gov.br . Para mais",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "b91051b1e9b7",
-   "titulo": "Consulta e Audiência Públicas nº 26/2026",
-   "orgao": "ANP — Consultas",
-   "tema": "Consultas e Audiências Públicas",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "gas",
-    "consulta"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Audiência pública",
-    "Proposta de resolução",
-    "Minuta de resolução",
-    "Prazo para contribuições"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-26-2026",
-   "desc": "Info Consulta e Audiência Públicas nº 26/2026 Dia 30/11 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 30/11/2026 11h37 Atualizado em 30/11/2026 11h43 Proposta de resolução que dispõe sobre os requisitos e procedimentos para a apuração de excedentes de conteúdo local nas unidades estacionárias de produção, nos termos previstos na Lei nº 15.075, de 26 de dezembro de 2024, e pa",
-   "prazo": "15/12/2026",
-   "prazo_trecho": "Unidade responsável : Superintendência de Conteúdo Local Período da consulta pública: 01/12/2026 a 15/12/2026 Data da audiência pública : 21/12/2026 Horário da audiência pública: 10h00 às 12h00",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "317a7ec37285",
-   "titulo": "ANP realizará consulta e audiência públicas sobre revisão das regras para queima e perda de petróleo e gás natural",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "energia",
-    "gas",
-    "tarifa"
-   ],
-   "palavras": [
-    "Agenda regulatória"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-realizara-consulta-e-audiencia-publicas-sobre-revisao-das-regras-para-queima-e-perda-de-petroleo-e-gas-natural",
-   "desc": "Proposta busca ampliar o aproveitamento do gás natural e contribuir para a redução das emissões",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "12d59f23dfb8",
-   "titulo": "Audiência pública discute prioridades na aplicação do 6º Plano Anual de Aplicação de Recursos do Procel",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "26/11/2026",
-   "data_estimada": false,
-   "impacto": "critico",
-   "tags": [
-    "critico",
-    "energia",
-    "consulta"
-   ],
-   "palavras": [
-    "Audiência pública"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/audiencia-publica-discute-prioridades-na-aplicacao-do-6o-plano-anual-de-aplicacao-de-recursos-do-procel",
-   "desc": "Cerca de 90 participantes acompanharam a transmissão da reunião pela plataforma Microsoft Teams e no YouTube",
-   "prazo": "25/01/2027",
-   "prazo_trecho": "denado pelo MME, em reunião marcada para 4 de dezembro de 2026. O comitê terá o prazo de 60 dias para aprovar o planejamento financeiro. Com a aprovação, a ANEEL autoriza o recolhimento dos recursos e",
-   "prazo_estimado": true,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "4b76cb280cdb",
-   "titulo": "Leilão de baterias realizado hoje contrata 824 MW em baterias e prevê R$ 5,51 bilhões em investimentos",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Reserva de capacidade",
-    "Comercialização de energia elétrica"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-baterias-realizado-hoje-contrata-824-mw-em-baterias-e-preve-r-5-51-bilhoes-em-investimentos",
-   "desc": "Certames realizados nesta semana (2 e 4/12) contrataram quase 3 mil MW de potência, com deságio médio de 53,50% e economia estimada de R$ 45 bilhões",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "441e6463d450",
-   "titulo": "Com alta competitividade, Leilão de Baterias contrata 3 GW e garante R$ 20 bilhões em investimentos",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Reserva de capacidade",
-    "Comercialização de energia elétrica"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos",
-   "desc": "Realizado pela ANEEL e pela CCEE, com base em diretrizes do MME e no planejamento da EPE, certame negociou 93 empreendimentos",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "1552a9aa4a38",
-   "titulo": "Cigás programa intervenção na avenida Nossa Senhora da Conceição, no bairro Cidade de Deus",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "gas"
-   ],
-   "palavras": [
-    "Distribuição de gás natural",
-    "Gasoduto",
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-programa-interven%C3%A7%C3%A3o-na-avenida-nossa-senhora-da-concei%C3%A7%C3%A3o-no-bairro-cidade-de-deus",
-   "desc": "Serviço ocorrerá entre os dias 9 e 11 de dezembro e integra a reta final das obras do Gasoduto Norte-Leste A Companhia de Gás do Amazonas (Cigás) realizará, entre os dias 9 e 11 de dezembro, uma intervenção pontual na avenida Nossa Senhora da Conceição, no cruzamento com a Rua Santa Ana, em frente ao 13º Distrito Integrado de Polícia (DIP), no bairro Cidade de Deus, zona leste de Manaus. Os trabalhos serão executados das 21h às 5h, para minimizar as interferências no trânsito e na rotina da...",
-   "prazo": "11/12/2026",
-   "prazo_trecho": "da Conceição, cruzamento com a Rua Santa Ana, bairro Cidade de Deus, zona Leste de Manaus Período: 9 a 11 de dezembro Horário: das 21h às 5h Atendimento à população: SAC 117 – 24 horas Mais informações:",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "66f4b6834e34",
-   "titulo": "Nota à imprensa - Leilão de Reserva de Capacidade para armazenamento de energia do dia 2/12",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Reserva de capacidade"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
-   "desc": "A ANEEL informa que, conforme disposto no Edital do Leilão nº 5/2026-ANEEL (LRCAP 2026 - Armazenamento Nacional), os proponentes vencedores da sessão pública, realizada na data de 02 de dezembro de 2026, seguirão agora para a etapa de Habilitação. Nesta etapa serão analisadas as documentações entregues pelas companhias participantes de forma a aferir sua capacidade jurídica, econômico-financeira e técnica para a implantação dos empreendimentos contratados, bem como sua regularidade fiscal e trab",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "7698e88f5001",
-   "titulo": "Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "seguranca"
-   ],
-   "palavras": [
-    "Comercialização de energia elétrica",
-    "Segurança energética"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/primeiro-leilao-de-baterias-do-brasil-impulsiona-a-industria-nacional-com-r-14-9-bilhoes-em-investimentos",
-   "desc": "Com exigência de montagem, testes e engenharia no país, certame contratou 69 projetos de 17 empresas em nove estados, com forte concorrência, deságio médio de 53,58% e economia de R$ 33,57 bilhões para os consumidores",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "6ed1269ef4b6",
-   "titulo": "Leilão de Sistemas de Armazenamento negocia mais de 2,17 mil MW em baterias para reforçar o abastecimento de energia no Brasil",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Reserva de capacidade",
-    "Comercialização de energia elétrica"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil",
-   "desc": "Certame realizado nesta quarta-feira (02) foi organizado por ANEEL, CCEE, com base em diretrizes do MME e dos estudos de planejamento da EPE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "43d365dc45a0",
-   "titulo": "ANEEL aprova medidas para adequar segmentos do setor elétrico à Reforma Tributária",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "consulta",
-    "tarifa",
-    "tributacao"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Tomada de subsídios",
-    "Agenda regulatória",
-    "Sistema isolado",
-    "Reforma tributária"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria",
-   "desc": "A lei complementar nº 214/2025 estabelece a possibilidade de a Administração Pública promover as adequações necessárias para restabelecer o equilíbrio econômico-financeiro dos contratos, em decorrência de alterações na carga tributária.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "2de3ad255ff4",
-   "titulo": "ANP prorroga até 11/12 a consulta prévia sobre a Agenda Regulatória 2027-2028",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "tarifa"
-   ],
-   "palavras": [
-    "Agenda regulatória"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028",
-   "desc": "A Diretoria da ANP prorrogou por 15 dias o prazo da Consulta Prévia nº 2/2026 , referente à construção da Agenda Regulatória 2027-2028. Com a decisão, o período para o envio de sugestões foi estendido de 26/11 para 11/12/2026. A ampliação do prazo visa qualificar ainda mais o processo de participação social. Esses 15 dias adicionais oferecem aos agentes regulados, instituições e à sociedade em geral uma janela mais robusta para aprofundar a análise sobre as propostas em debate, apresentar subsíd",
-   "prazo": "11/12/2026",
-   "prazo_trecho": "novas demandas oriundas do mercado e da sociedade. Próximos passos Encerrado o prazo da consulta prévia em 11/12, a ANP fará a análise técnica de todas as manifestações recebidas. Em seguida, a",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "47c8d5c514f0",
-   "titulo": "Leilão inédito de baterias contrata 2 GW para modernizar o setor elétrico",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "tarifa"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Reserva de capacidade",
-    "Comercialização de energia elétrica"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/leilao-inedito-de-baterias-contrata-para-modernizar-o-setor-eletrico",
-   "desc": "Com regras de conteúdo nacional certificadas pelo BNDES, o certame integra o Novo PAC. A tecnologia amplia o aproveitamento de fontes renováveis a partir de 2028",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "fa7e289c0408",
-   "titulo": "Resultados do Leilão - Leilões de Reserva de Capacidade na forma de Potência de 2026 - 005 e 006/2026-ANEEL - Proponentes ate",
-   "orgao": "CCEE",
-   "tema": "Comercialização de Energia",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia"
-   ],
-   "palavras": [
-    "Reserva de capacidade"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNnZrOC04eVdScEU2VkxPbzlNOTRnOFRod1Z3TzVoNld1MWtxemxobWtCTEtpaGdZTEd3VUNDYng5bXo4c3Vsd2NVNTdYaFVMNEhjeENpMl9ublhNWENNc2U2WUJobHhhWlBfMkhUNGhROEttMTRtMi1JWWNUN2FtTG1QdFNycTNmSjRORVRpbXU3enpYZXdQVTFsc3FJdVRHTkhJNEFOZUpzUTBMbmhrQkxB?oc=5",
-   "desc": "Resultados do Leilão - Leilões de Reserva de Capacidade na forma de Potência de 2026 - 005 e 006/2026-ANEEL - Proponentes ate CCEE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "08f0aed2697d",
-   "titulo": "ATUALIZADO - CO - Leilão de Reserva de Capacidade será retomado às 12h15",
-   "orgao": "CCEE",
-   "tema": "Comercialização de Energia",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Reserva de capacidade"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXEzOFFsY3hpSXpNeWktNkxPeVpVSldXRG9KLXJKblNxSzJwYTdtUjVSZG53U2loQTBtb2FVNjdkMFlmUHN2RjB0UG1oNktscmNySnU2bk4xMEQzXy1Qb0Zhd0stUHZaMTlLUzlEa3B4Sm85b3dQN3pCZDQ5eE9ndGYycw?oc=5",
-   "desc": "ATUALIZADO - CO - Leilão de Reserva de Capacidade será retomado às 12h15 CCEE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "c299e12f2f58",
-   "titulo": "DOE-AM nº 35836 — DECRETO N.º 56.501, DE 1.º DE DEZEMBRO DE 2026",
-   "orgao": "DOE-AM",
-   "tema": "Atos Oficiais Estaduais",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "tributacao"
-   ],
-   "palavras": [
-    "Incentivos fiscais energia"
-   ],
-   "url": "https://diario.imprensaoficial.am.gov.br/portal/visualizacoes/pdf/18292/#e:18292&ato=DECRETO%20N.%C2%BA%2056.501%2C%20DE%201.%C2%BA%20DE%20DEZEMBRO%20D",
-   "desc": "CONCEDE incentivos fiscais à sociedade empresária MUTZ - MOBILIDADE ELÉTRICA FLUVIAL E TERRESTRE LTDA. O GOVERNADOR DO ESTADO DO AMAZONAS, no uso das atribuições que lhe são conferidas pelo artigo 54, IV, da Constituição do Estado, e CONSIDERANDO o Parecer de Análise do Projeto de Implantação n.º 172/2026-GPIN/DCI/SEDEC, aprovado na 321ª reunião do Conselho de Desenvolvimento do Estado do Amazonas - CODAM, realizada em 27 de agosto de 2026, referendado pela Resolução n.º 005/2026-CODAM, que apro",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "efe60690b943",
-   "titulo": "Luz do Povo: famílias têm até 30 de abril de 2027 para regularizar o cadastro",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Sistema isolado",
-    "CDE"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
-   "desc": "Cerca de 2,7 milhões de famílias beneficiárias da Tarifa Social precisam ajustar a titularidade da conta de luz ou o endereço para continuar a receber o desconto",
-   "prazo": "30/04/2027",
-   "prazo_trecho": "de 2026 a 29 de janeiro de 2027, sobre o tratamento das famílias que não regularizarem o cadastro até 30 de abril. A proposta da ANEEL prevê o bloqueio temporário do benefício, com possibilidade de",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "eca0a80f26d2",
-   "titulo": "Alexandre Silveira participa, em São Paulo, do primeiro leilão de baterias da história do Brasil",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "tarifa",
-    "seguranca"
-   ],
-   "palavras": [
-    "Comercialização de energia elétrica",
-    "Segurança energética"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/alexandre-silveira-participa-em-sao-paulo-do-primeiro-leilao-de-baterias-da-historia-do-brasil",
-   "desc": "Nova tecnologia tem como objetivo ampliar segurança energética, reduzir desperdício de energia renovável e desenvolver a indústria nacional",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "62a1082271fa",
-   "titulo": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "seguranca"
-   ],
-   "palavras": [
-    "Leilão de energia",
-    "Segurança operacional"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-investimento-de-r-234-milhoes-nova-linha-de-transmissao-fortalece-infraestrutura-eletrica-no-norte-do-pais",
-   "desc": "Empreendimento em Manaus foi concluído com 11 meses de antecedência e mobilizou cerca de 250 postos de trabalho diretos e indiretos",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "a3b0da518974",
-   "titulo": "Cigás celebra 16 anos de operação com recorde histórico na contratação de novos usuários em 2026",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "gas",
-    "seguranca"
-   ],
-   "palavras": [
-    "Distribuição de gás natural",
-    "Gasoduto",
-    "Contrato de suprimento de gás",
-    "Gás natural canalizado",
-    "Segurança operacional"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-celebra-16-anos-de-opera%C3%A7%C3%A3o-com-recorde-hist%C3%B3rico-na-contrata%C3%A7%C3%A3o-de-novos-usu%C3%A1rios-em-2026",
-   "desc": "Concessionária soma 7.180 novas unidades consumidoras apenas nos primeiros dez meses de 2026 Neste 1º de dezembro, a Companhia de Gás do Amazonas (Cigás) chega aos 16 anos de operação comercial, comemorando o melhor desempenho de sua história na captação de novos usuários de gás natural em um único ano. De janeiro a outubro de 2026, a concessionária contratou 7.180 unidades consumidoras (UCs). O número alcançado, nesses 10 meses, superou o recorde anterior registrado em 2024, quando foram...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "560c766de9f7",
-   "titulo": "DOE-AM nº 35835 — DESPACHO",
-   "orgao": "DOE-AM",
-   "tema": "Atos Oficiais Estaduais",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "gas",
-    "tarifa"
-   ],
-   "palavras": [
-    "Revisão tarifária",
-    "Urucu-Coari-Manaus",
-    "Gás natural canalizado"
-   ],
-   "url": "https://diario.imprensaoficial.am.gov.br/portal/visualizacoes/pdf/18289/#e:18289&ato=DESPACHO",
-   "desc": "CONSIDERANDO as obrigações constantes do Contrato de concessão para exploração dos serviços públicos de gás natural, que entre si celebraram o Estado do Amazonas e a Companhia de Gás do Amazonas - CIGÁS; CONSIDERANDO a Manifestação Técnica n.º 052/2026/DECT/DECT/ ARSEPAM e o Parecer Jurídico n.º 160/2026 da Assessoria Jurídica da ARSEPAM, que em análise à proposta tarifária apresentada pela CIGÁS entenderam possível a Homologação das Tabelas Tarifárias da CIGÁS (GNI-GNV) n.º 07/2026 Bacia Do Rio",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "e7c189679c50",
-   "titulo": "Dezembro terá bandeira tarifária verde",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "energia",
-    "tarifa"
-   ],
-   "palavras": [
-    "Bandeira tarifária",
-    "Geração termelétrica",
-    "Usina termelétrica"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/dezembro-tera-bandeira-tarifaria-verde",
-   "desc": "Boas condições de geração no País permitem que consumidores não tenham valor adicional nas faturas de dezembro",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "6b868e9dab32",
-   "titulo": "Cigás conquista recertificação nas normas ISO 9001 e ISO 14001 sem registro de não conformidades",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "gas",
-    "ambiental"
-   ],
-   "palavras": [
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-conquista-recertifica%C3%A7%C3%A3o-nas-normas-iso-9001-e-iso-14001-sem-registro-de-n%C3%A3o-conformidades",
-   "desc": "Resultado atesta sistema de gestão da companhia e reconhece a consistência dos processos nas áreas operacionais e administrativas A Companhia de Gás do Amazonas (Cigás) conquistou mais uma recertificação nas normas internacionais ISO 9001:2015 e ISO 14001:2015, que atestam, respectivamente, a qualidade dos processos de gestão e o compromisso com a responsabilidade ambiental. O resultado da auditoria, conduzida pela Rina, foi marcado pela ausência de não conformidades em ambas as...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "9703dbf9d726",
-   "titulo": "Cigás realiza 12º Simulado de Emergência para avaliar procedimentos de segurança e resposta operacional",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "26/11/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "gas",
-    "ambiental",
-    "seguranca"
-   ],
-   "palavras": [
-    "Distribuição de gás natural",
-    "Contrato de suprimento de gás",
-    "Gás natural canalizado",
-    "Segurança operacional"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-realiza-12%C2%BA-simulado-de-emerg%C3%AAncia-para-avaliar-procedimentos-de-seguran%C3%A7a-e-resposta-operacio",
-   "desc": "Exercício avaliou a capacidade de resposta das equipes e a atuação integrada dos órgãos parceiros diante de um vazamento simulado na rede de gás natural Com foco no aprimoramento contínuo dos procedimentos de segurança operacional e na avaliação dos protocolos de atendimento a situações emergenciais, a Companhia de Gás do Amazonas (Cigás) realizou, nesta quarta-feira (25), a 12ª edição do Simulado de Emergência na rede de distribuição de gás natural (RDGN). A atividade ocorreu na rua Rio...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "f9974a5201c8",
-   "titulo": "Arsepam define regras para destinação de créditos judiciais do gás natural",
-   "orgao": "ARSEPAM",
-   "tema": "Regulação Estadual / AM",
-   "data": "05/11/2026",
-   "data_estimada": false,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "gas",
-    "tarifa"
-   ],
-   "palavras": [
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.arsepam.am.gov.br/arsepam-define-regras-para-destinacao-de-creditos-judiciais-do-gas-natural/",
-   "desc": "Resolução estabelece que os valores recebidos pela concessionária sejam registrados em conta específica e destinados aos usuários do serviço A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) estabeleceu regras para a destinação de créditos judiciais recebidos pela concessionária de gás natural canalizado. Conforme a Resolução nº 006/2026, publicada no […]",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "3f9bc43dcbab",
-   "titulo": "ARSEPAM — RESOLUÇÃO Nº 006/2026 – ARSEPAM Disciplina os critérios e procedimentos regulatórios para a destinação dos créditos originados de provimentos judiciais definitivos, no âmbito de ações judiciais propos",
-   "orgao": "ARSEPAM — Legislação",
-   "tema": "Regulação Estadual / AM",
-   "data": "01/11/2026",
-   "data_estimada": true,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "gas"
-   ],
-   "palavras": [
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/RESOLUCAO-No-006-2026-CERCON-ARSEPAM.pdf",
-   "desc": "RESOLUÇÃO Nº 006/2026 – ARSEPAM Disciplina os critérios e procedimentos regulatórios para a destinação dos créditos originados de provimentos judiciais definitivos, no âmbito de ações judiciais propostas pela concessionária de serviços locais de gás canalizado.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "tipo": "Legislação",
-   "notificado": false
-  },
-  {
-   "id": "fa65742b86fd",
-   "titulo": "ARSEPAM — RESOLUÇÃO Nº 008/2026 – CERCON/ARSEPAM – Dispõe sobre o reajuste das tarifas do Serviço Regular do Transporte Rodoviário Intermunicipal Coletivo de Passageiros do Estado do Amazonas.",
-   "orgao": "ARSEPAM — Legislação",
-   "tema": "Regulação Estadual / AM",
-   "data": "01/11/2026",
-   "data_estimada": true,
-   "impacto": "alto",
-   "tags": [
-    "alto",
-    "tarifa"
-   ],
-   "palavras": [
-    "Reajuste tarifário"
-   ],
-   "url": "https://www.arsepam.am.gov.br/wp-content/uploads/2026/11/RESOLUCAO-No-008-2026-CERCON-ARSEPAM.pdf",
-   "desc": "RESOLUÇÃO Nº 008/2026 – CERCON/ARSEPAM – Dispõe sobre o reajuste das tarifas do Serviço Regular do Transporte Rodoviário Intermunicipal Coletivo de Passageiros do Estado do Amazonas.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "tipo": "Legislação",
-   "notificado": false
-  },
-  {
-   "id": "79000f7a9858",
-   "titulo": "ANP fiscaliza mercado de abastecimento em 14 estados brasileiros",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "seguranca"
-   ],
-   "palavras": [
-    "Auto de infração"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fiscaliza-mercado-de-abastecimento-em-14-estados-brasileiros",
-   "desc": "Foram verificados o fornecimento correto e a qualidade dos combustíveis, dentre outras normas da Agência.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "5ba8f5d1d38b",
-   "titulo": "ANP propõe aperfeiçoamentos nas regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "consulta"
-   ],
-   "palavras": [
-    "Minuta de resolução"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-propoe-aperfeicoamentos-nas-regras-do-novo-programa-de-monitoramento-da-qualidade-dos-combustiveis",
-   "desc": "A Diretoria da ANP aprovou hoje (4/12) a realização de consulta e audiência públicas sobre a revisão das regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis (PMQC) . O Novo PMQC foi instituído em 2019, pela Resolução ANP nº 790/2019 , e teve projeto piloto implementado em Goiás e do Distrito Federal. O Programa tem como objetivo acompanhar a qualidade dos combustíveis comercializados no país (diesel, etanol e gasolina), por meio de coletas e análises realizadas por laboratório",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "b694e9ab4478",
-   "titulo": "Em Lisboa, Alexandre Silveira defende parcerias com a União Europeia para industrializar terras raras no Brasil",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "ambiental"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/em-lisboa-alexandre-silveira-defende-parcerias-com-a-uniao-europeia-para-industrializar-terras-raras-no-brasil",
-   "desc": "No Fórum de Integração Brasil-Europa, ministro de Minas e Energia destacou as oportunidades de cooperação em tecnologia e processamento mineral e defendeu a continuidade da política industrial iniciada no terceiro mandato do presidente Lula",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "402670c8fe8d",
-   "titulo": "Governo do Amazonas e Sebrae lançam 4ª edição do Amazonas Óleo, Gás & Energia com foco no protagonismo energético da Amazônia",
-   "orgao": "SEMIG",
-   "tema": "Política Energética / AM",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "gas",
-    "seguranca"
-   ],
-   "palavras": [
-    "Mercado de gás natural",
-    "Gás natural canalizado",
-    "Segurança energética"
-   ],
-   "url": "https://www.semig.am.gov.br/governo-do-amazonas-e-sebrae-lancam-4a-edicao-do-amazonas-oleo-gas-energia-com-foco-no-protagonismo-energetico-da-amazonia/",
-   "desc": "O Governo do Amazonas, por meio da Secretaria de Estado de Energia, Mineração e Gás (Semig), e o Serviço Brasileiro de Apoio às Micro e Pequenas Empresas no Amazonas (Sebrae/AM) realizaram, nesta quinta-feira (03/12), o lançamento oficial da quarta edição do Amazonas Óleo, Gás & Energia – Expo & Conferência 2027. A solenidade, realizada no […]",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "e64ce69283d1",
-   "titulo": "ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "tarifa",
-    "tributacao"
-   ],
-   "palavras": [
-    "Agenda regulatória",
-    "Benefício fiscal gás natural"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-versao-2-0-do-manual-para-solicitacao-de-autorizacoes-de-hidrogenio-de-baixa-emissao-de-carbono",
-   "desc": "Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "5f09616a4351",
-   "titulo": "MME debate licenciamento ambiental para viabilizar sistemas de armazenamento hidráulico no país",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "ambiental"
-   ],
-   "palavras": [
-    "Reserva de capacidade",
-    "Planejamento energético",
-    "Licenciamento ambiental"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-debate-licenciamento-ambiental-para-viabilizar-sistemas-de-armazenamento-hidraulico-no-pais",
-   "desc": "Em workshop no Rio de Janeiro promovido pela IHA e pelo BNDES, ministério defende harmonização de critérios ambientais e regulatórios para impulsionar a tecnologia",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "7c349c201356",
-   "titulo": "Brasil compartilha experiências em transição energética com países da América Latina e do Caribe",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "seguranca"
-   ],
-   "palavras": [
-    "Planejamento energético",
-    "Segurança energética"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/brasil-compartilha-experiencias-em-transicao-energetica-com-paises-da-america-latina-e-do-caribe",
-   "desc": "Em evento promovido em parceria com a Cepal e a EPE, MME apresentou políticas públicas que conciliam segurança energética, descarbonização, desenvolvimento econômico e inclusão social",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "3131be11b625",
-   "titulo": "Agência mantém multas no valor total superior a R$ 6 milhões por interrupção de energia no país em 2023",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-mantem-multas-no-valor-total-superior-a-r-6-milhoes-por-interrupcao-de-energia-no-pais-em-2023",
-   "desc": "Foram negados os recursos a 34 centrais geradoras pela ocorrência em todos os estados brasileiros e o Distrito Federal",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "6327b99e5d26",
-   "titulo": "Agência aprova sistemática de rateio do custo e de geração das usinas Angra 1 e Angra 2",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Consulta pública",
-    "Estrutura tarifária"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-aprova-sistematica-de-rateio-do-custo-e-de-geracao-das-usinas-angra-1-e-angra-2",
-   "desc": "Proposta recebeu 201 contribuições na Consulta Pública nº37/2025",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "85fe78bdd0b5",
-   "titulo": "Cotas de custeio e energia elétrica do Proinfa para 2027 são definidas pela ANEEL",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "tarifa",
-    "tributacao"
-   ],
-   "palavras": [
-    "Resolução normativa",
-    "Mercado livre de energia",
-    "Comercialização de energia elétrica",
-    "Reforma tributária"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/cotas-de-custeio-e-energia-eletrica-do-proinfa-para-2027-sao-definidas-pela-aneel",
-   "desc": "A diretoria da Agência aprovou valor total das cotas em R$ 5,07 bi",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "2e67d833246b",
-   "titulo": "Novas instalações do setor elétrico ampliam oferta de energia e reforçam segurança do abastecimento",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "30/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia"
-   ],
-   "palavras": [
-    "Geração termelétrica",
-    "Usina termelétrica",
-    "Leilão de energia",
-    "Reserva de capacidade"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/novas-instalacoes-do-setor-eletrico-ampliam-oferta-de-energia-e-reforcam-seguranca-do-abastecimento",
-   "desc": "Entre julho e outubro de 2026, Brasil acrescentou 2.476 MW à capacidade de geração e 1.763 quilômetros à rede de transmissão",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "0a179f65c052",
-   "titulo": "Justiça fiscal do AM mantém sintonia e otimismo ante à adaptação da Reforma Tributária",
-   "orgao": "SEFAZ-AM",
-   "tema": "Tributação / AM",
-   "data": "28/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "tributacao"
-   ],
-   "palavras": [
-    "Incentivos fiscais energia",
-    "Reforma tributária"
-   ],
-   "url": "https://www.sefaz.am.gov.br/noticias/33613",
-   "desc": "A nova Reforma Tributária, prevista para iniciar sua fase de transição em janeiro de 2027, coloca empresários e represen...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "291bb89865be",
-   "titulo": "ANP apreende 5 milhões de litros de combustíveis em Goiás",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "ambiental",
-    "seguranca"
-   ],
-   "palavras": [
-    "Auto de infração"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-apreende-5-milhoes-de-litros-de-combustiveis-em-goias",
-   "desc": "Ação aconteceu no município de Senador Canedo, em uma distribuidora de combustíveis que não tinha autorização para funcionamento.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "068320e1db20",
-   "titulo": "ANP aprova medidas sobre abastecimento de veículos com gás natural e biometano",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "gas",
-    "consulta",
-    "tarifa"
-   ],
-   "palavras": [
-    "Minuta de resolução",
-    "Agenda regulatória"
-   ],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-medidas-sobre-abastecimento-de-veiculos-com-gas-natural-e-biometano",
-   "desc": "A Diretoria Colegiada da ANP aprovou hoje (27/11) o Relatório de Análise de Impacto Regulatório (AIR) referente a regras para a autorização de operação de instalações de abastecimento de veículos com gás natural comprimido (GNC/GNV) ou gás natural liquefeito (GNL/GNLV), inclusive biometano, e que o tema seja incluído na Agenda Regulatória da Agência. A ação se refere a dois tipos de instalações: 1- Instalações de consumo próprio: destinadas ao abastecimento de veículos da própria empresa, de emp",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "10ff452d1aa1",
-   "titulo": "Cigás alcança mais de 7,1 mil novas unidades consumidoras de gás natural em dez meses",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "gas"
-   ],
-   "palavras": [
-    "Gás natural canalizado",
-    "Geração termelétrica",
-    "Usina termelétrica"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-alcan%C3%A7a-mais-de-7-1-mil-novas-unidades-consumidoras-de-g%C3%A1s-natural-em-dez-meses",
-   "desc": "Resultado ultrapassa em 66% a meta anual e acompanha o aumento da utilização do gás natural em diferentes atividades econômicas A Companhia de Gás do Amazonas (Cigás) alcançou mais de 7,1 mil novas unidades consumidoras (UCs) de gás natural (GN) até outubro de 2026. O resultado representa uma quantidade 66% acima da meta de 4.324 novas unidades estabelecidas para o ano de 2026, conforme previsto no Plano de Negócios (PN) 2026-2030 da concessionária. \"Esse aumento deve-se ao intenso trabalho...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "3d335669d825",
-   "titulo": "ANEEL debate melhorias no fornecimento de energia elétrica no Amazonas",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "25/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "consulta"
-   ],
-   "palavras": [
-    "Audiência pública"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-debate-melhorias-no-fornecimento-de-energia-eletrica-no-amazonas",
-   "desc": "Audiência pública em Manaus reuniu 52 participantes para qualidade do serviço",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "3c2195f978c6",
-   "titulo": "Cigás conclui planejamento para o 12º Simulado de Emergência na rede de distribuição de gás natural",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "23/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "gas",
-    "ambiental"
-   ],
-   "palavras": [
-    "Distribuição de gás natural",
-    "Gasoduto",
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-conclui-planejamento-para-o-12%C2%BA-simulado-de-emerg%C3%AAncia-na-rede-de-distribui%C3%A7%C3%A3o-de-g%C3%A1s-natural",
-   "desc": "Exercício será realizado a partir das 8h50 desta quarta-feira, no bairro Vila Buruti A dois dias do 12º Simulado de Emergência na Rede de Distribuição de Gás Natural (RDGN), a Cigás concluiu todas as etapas de planejamento. O treinamento acontece nesta quarta-feira (25/11), às 8h50, nas proximidades do City Gate Vila Buriti, localizado na rua Rio Quixito, bairro Vila Buriti, zona Sul de Manaus. Além da articulação interinstitucional junto a órgãos das áreas de segurança, saúde e mobilidade...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "27cbc4357493",
-   "titulo": "Cigás avalia nível de eficiência no atendimento a emergências durante simulado",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "18/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "gas",
-    "ambiental"
-   ],
-   "palavras": [
-    "Distribuição de gás natural",
-    "Gasoduto",
-    "Contrato de suprimento de gás",
-    "Gás natural canalizado",
-    "Licença de operação"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-avalia-n%C3%ADvel-de-efici%C3%AAncia-no-atendimento-a-emerg%C3%AAncias-durante-simulado",
-   "desc": "Atividade ocorrerá no próximo dia 25, na rua Rio Quixito, bairro Vila Buriti No dia 25 de novembro, a Companhia de Gás do Amazonas (Cigás) realiza o 12º Simulado de Emergência na rede de distribuição de gás natural (RDGN), a partir das 8h50. A atividade ocorrerá nas proximidades do City Gate Vila Buriti, localizado na rua Rio Quixito, bairro Vila Buriti (zona Sul de Manaus). O objetivo do exercício é avaliar a capacidade de resposta da Cigás e dos órgãos envolvidos diante de situações...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "06215ab6e180",
-   "titulo": "Universitários da Ufam conhecem processos de distribuição de gás natural em visita à Cigás",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "12/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "gas"
-   ],
-   "palavras": [
-    "Distribuição de gás natural",
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.cigas.com.br/post/universit%C3%A1rios-da-ufam-conhecem-processos-de-distribui%C3%A7%C3%A3o-de-g%C3%A1s-natural-em-visita-%C3%A0-cig%C3%A1s",
-   "desc": "A atividade integrou a programação da 8ª Semana de Engenharia de Petróleo e Gás A atuação da Companhia de Gás do Amazonas (Cigás) no setor de distribuição de gás natural foi apresentada a estudantes da Universidade Federal do Amazonas (Ufam) durante a 8ª Semana de Engenharia de Petróleo e Gás (SEPeG). O evento tem como objetivo aproximar os conteúdos acadêmicos da realidade profissional, apresentando aos universitários práticas e procedimentos utilizados no dia a dia do setor. A...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "b0a520b2db69",
-   "titulo": "Semig destaca potencial do Amazonas para Data Centers durante a 3ª edição do Amazônia Solar Business",
-   "orgao": "SEMIG",
-   "tema": "Política Energética / AM",
-   "data": "12/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "gas",
-    "seguranca",
-    "tributacao"
-   ],
-   "palavras": [
-    "Sistema isolado",
-    "Reforma tributária",
-    "Segurança energética"
-   ],
-   "url": "https://www.semig.am.gov.br/semig-destaca-potencial-do-amazonas-para-data-centers-durante-a-3a-edicao-do-amazonia-solar-business/",
-   "desc": "Secretário Ronney Peixoto representou o Governo do Amazonas na abertura do evento e apresentou oportunidades para o desenvolvimento do setor, com destaque para o gás natural e a diversificação da matriz energética A Secretaria de Estado de Energia, Mineração e Gás (Semig) participou, nesta quinta-feira (12/11), da abertura da 3ª edição do Amazônia Solar Business […]",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "f3755f95a77b",
-   "titulo": "Cigás fortalece presença no setor gastronômico durante a Figa 2026",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "09/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "gas",
-    "ambiental"
-   ],
-   "palavras": [
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.cigas.com.br/post/cig%C3%A1s-fortalece-presen%C3%A7a-no-setor-gastron%C3%B4mico-durante-a-figa-2026",
-   "desc": "Companhia foi patrocinadora e expositora do evento, com iniciativas voltadas à divulgação das soluções com gás natural Durante três dias, empreendedores, profissionais e representantes de diferentes segmentos da cadeia gastronômica se encontraram na sétima edição da Feira Internacional de Gastronomia da Amazônia (Figa 2026). Nesse ambiente de troca de experiências e oportunidades para o setor, a Companhia de Gás do Amazonas (Cigás) participou como patrocinadora e expositora, apresentando...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "482e71e00b56",
-   "titulo": "Gás natural fortalece cadeia da alimentação fora do lar no Amazonas",
-   "orgao": "Cigás",
-   "tema": "Gás Natural / AM",
-   "data": "09/11/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "tags": [
-    "medio",
-    "energia",
-    "gas",
-    "ambiental"
-   ],
-   "palavras": [
-    "Distribuição de gás natural",
-    "Gás natural canalizado"
-   ],
-   "url": "https://www.cigas.com.br/post/g%C3%A1s-natural-fortalece-cadeia-da-alimenta%C3%A7%C3%A3o-fora-do-lar-no-amazonas",
-   "desc": "Atualmente, mais de 200 empreendimentos desse segmento já funcionam com gás natural Apontado como aliado estratégico na elevação da competitividade e na eficiência operacional, o gás natural (GN) vem ampliando sua presença no setor de alimentação fora do lar. O avanço é resultado das diretrizes adotadas pelo Governo do Estado e executadas pela Companhia de Gás do Amazonas (Cigás), visando a expansão do serviço de distribuição de gás natural. Atualmente, mais de 200 empreendimentos, entre os...",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "6905b5082101",
-   "titulo": "MME mantém diálogo com povos indígenas do Tapajós-Arapiuns para ampliar acesso à energia elétrica",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-mantem-dialogo-com-povos-indigenas-do-tapajos-arapiuns-para-ampliar-acesso-a-energia-eletrica",
-   "desc": "Levantamento das demandas do território subsidiará o planejamento de novas ligações. Pará tem previsão de R$ 875,6 milhões em investimentos do Luz para Todos em 2027",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "cb832e45aa26",
-   "titulo": "PDE 2036 projeta expansão superior a 100 GW e reforça o papel da flexibilidade na segurança energética brasileira",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia",
-    "gas",
-    "seguranca"
-   ],
-   "palavras": [
-    "Geração termelétrica",
-    "Planejamento energético",
-    "Segurança energética"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira",
-   "desc": "Caderno de Geração de Energia Elétrica apresenta as perspectivas de expansão da matriz elétrica brasileira e os desafios para assegurar energia, potência, flexibilidade e resiliência climática nos próximos dez anos",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "057acd54e7dd",
-   "titulo": "CO - Divulgação de Resultados da Cessão Quadrienal de Energia de Reserva Preliminar Fonte Eólica – 8º LER - out/26",
-   "orgao": "CCEE",
-   "tema": "Comercialização de Energia",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMkMweXMyT0FCVjd1WVBqbk1ORENjWDBBbVd3aXlOZ01NSlZIUGJJYTNEVVRYZnZUZVlJcENxOGl2UzJUamE1MFUzNmdzV1JFWENaN2RmZUFsZ05BT1Y2dXY1dXFRRGU0ZlZfZmtDUFRhU2hES25tVXpfSkxfbEVJNlFUUFNPNnN3MldzTVY1dXF1a25jMkNYOEpZT3ZIV1pTMTF3Q3ZBc3FpaTlNNWRoU2pqRUZLMGJ3ajdaeWU3SUVsZV9zWkRBMnZZemQ3Zw?oc=5",
-   "desc": "CO - Divulgação de Resultados da Cessão Quadrienal de Energia de Reserva Preliminar Fonte Eólica – 8º LER - out/26 CCEE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "8be69fa8b465",
-   "titulo": "Brasil e Países Baixos ampliam agenda de cooperação bilateral em energia e minerais",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "03/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia",
-    "gas",
-    "ambiental"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/brasil-e-paises-baixos-ampliam-agenda-de-cooperacao-bilateral-em-energia-e-minerais",
-   "desc": "Parceria entre os países busca aproximar cadeias produtivas, incentivar o desenvolvimento de novas tecnologias e ampliar oportunidades de investimentos",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "8fefa3079c96",
-   "titulo": "Confira a apresentação e a gravação da edição especial do Encontro do PLD",
-   "orgao": "CCEE",
-   "tema": "Comercialização de Energia",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [
-    "PLD"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZm9RRjZWZmFld09TeC1hemJYV3FRRVA2Ymd4V3lIMHEtSUlJV0VlVmdKdHpLUlFiWnhlNGV0V3BVdGcwTFh1czBVSU5rdnVaVHB3cVpsYUYxVGVSSTBqSlFlMnFjcGlrSlRtUmxqb05PY2M1bWxlSkE4VW4zZlJaSmJSWm1VSGNwc2k5bzlWTHh3Q09MVm0teE9zOXFtRzE3?oc=5",
-   "desc": "Confira a apresentação e a gravação da edição especial do Encontro do PLD CCEE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "e959eadb4684",
-   "titulo": "CO –Divulgação dos relatórios de apuração das cessões a liquidar do MCSD de Energia Existente referentes à Parcela 3 – Out/26",
-   "orgao": "CCEE",
-   "tema": "Comercialização de Energia",
-   "data": "02/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSjNxRE1EMVQ5SW1GTkM5MzZ3RllXRmhSazhSMllKbElIZUFleTBCZkJMSncwU1FkOF9nTjJQdFRXSzVoWmU0ZDZBRmZOeTNmSi1sWHRfOUswZm9YNkZ1RHRBeG85TjB0MnJVdHRFLVk3RmhkVDBlWERSVEdsQWlNeTg3ZjgtbjIwTUJSWWZSalRSMHIyLTM3cVgyQXhRMEJpN1ViMHU0UEFpVUpuR0taN0VrVzlCT2pUWVFkel9tUXl6a3AwV1dGYVpheDJ1bWtLQWZIbHc1S1lWSGJnSFVWS213?oc=5",
-   "desc": "CO –Divulgação dos relatórios de apuração das cessões a liquidar do MCSD de Energia Existente referentes à Parcela 3 – Out/26 CCEE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "2b2bbb6f4c43",
-   "titulo": "ANEEL aprova reajuste das tarifas da Equatorial Piauí",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia",
-    "tarifa"
-   ],
-   "palavras": [
-    "Revisão tarifária",
-    "Reajuste tarifário"
-   ],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-reajuste-das-tarifas-da-equatorial-piaui",
-   "desc": "Novos índices entram em vigor a partir desta quarta-feira (2/12)",
-   "prazo": "02/12/2026",
-   "prazo_trecho": "aprova reajuste das tarifas da Equatorial Piauí. Novos índices entram em vigor a partir desta quarta-feira (2/12). Confira os índices que entram em vigor na quarta-feira (2/12): Agência Nacional de",
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "e2ffb70a0cc9",
-   "titulo": "ANP divulga dados consolidados da produção de petróleo e gás em outubro de 2026",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "gas"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-divulga-dados-consolidados-da-producao-de-petroleo-e-gas-em-outubro-de-2026",
-   "desc": "Em outubro de 2026, o Brasil produziu 5,791milhões de barris de óleo equivalente por dia (boe/d) de petróleo e gás natural. Os dados foram divulgados hoje (1/12) pela ANP no Boletim Mensal da Produção de Petróleo e Gás Natural . Com relação ao petróleo, foram extraídos 4,488 milhões de barris por dia (bbl/d), um decréscimo de 4,7% na comparação com o mês anterior e um aumento de 11,4% em relação ao mesmo mês de 2025. A produção de gás natural em outubro foi de 207,05 milhões de metros cúbicos po",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "65bab7d89d8e",
-   "titulo": "CCEE e Itaipu avançam em parceria pioneira para ampliar o mercado brasileiro de certificados de energia renovável",
-   "orgao": "CCEE",
-   "tema": "Comercialização de Energia",
-   "data": "01/12/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUmI5a1c1R2c4N2xUVmY5NEpDanJLU3pDOXc0b1c5X2pJS3JYV2JsQUZKSGQ0SmJObFJXSDdoNDJmRm85NW4xV25oR1ZwaHV3Unh1dWVlQzgzdHljQU8ybzFkTi1qQkxybFNJN1djRWgtV0wxVkdlRjdITmlFTVpKdUgtOVFDdTN2X2EwYmFBVUs2Vk5hZEVzRXN5cnJoaE9wdTZqS2lFUlo4TlM5STlLY2gzUkRnN1hrTG82VTRMV2kxNWt4MW0ybG4xX3lhUlVwcFdHb2d3?oc=5",
-   "desc": "CCEE e Itaipu avançam em parceria pioneira para ampliar o mercado brasileiro de certificados de energia renovável CCEE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "4e1e317d2373",
-   "titulo": "ANP aprova estudos geológicos e econômicos do bloco Sudeste de Gato do Mato",
-   "orgao": "ANP",
-   "tema": "Gás Natural / Petróleo",
-   "data": "27/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia",
-    "gas"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-aprova-estudos-geologicos-e-economicos-do-bloco-sudeste-de-gato-do-mato",
-   "desc": "Área está localizada na Bacia de Santos e será submetida à apreciação do Ministério de Minas e Energia.",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "3ea694a3942b",
-   "titulo": "ANEEL reconhece atuações de destaque dos Conselhos de Consumidores de Energia Elétrica",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "26/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-reconhece-atuacoes-de-destaque-dos-conselhos-de-consumidores-de-energia-eletrica",
-   "desc": "Premiação ocorreu durante o Encontro Nacional de Conselhos de Consumidores, na tarde desta quinta-feira (26)",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "75b85a04c33b",
-   "titulo": "ANEEL monitora restabelecimento do fornecimento de energia em Tupanciretã (RS)",
-   "orgao": "ANEEL",
-   "tema": "Energia Elétrica",
-   "data": "26/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-monitora-restabelecimento-do-fornecimento-de-energia-em-tupancireta-rs",
-   "desc": "Agência acompanha atuação da distribuidora e medidas adotadas para normalizar o atendimento aos consumidores da região",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "notificado": false
-  },
-  {
-   "id": "b56b34323405",
-   "titulo": "Contagem regressiva: como serão os próximos 365 dias até a abertura do mercado de energia",
-   "orgao": "CCEE",
-   "tema": "Comercialização de Energia",
-   "data": "25/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [
-    "Mercado livre de energia"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1U2Nk1WMnRQdUZjOEhTRFdIMmhHbzZoR29RRTdtb0h1T0hqZXJnNTRzRU0yMTZwbmUyR2lxSWFuTWpTb1dSNlJXUmlzeXNaa1o1aU9icDRLWVJieHJuZm9CNG9xX1lCN2I2RWdoRjBmdkVVVjJvX3BWNW1McGdWQi1SdTAzSzRNcjI3NXVJYWliT0tQUnR1blJySHlkSHhnVW5udV9odlJEck1GNmF0VmJESW8?oc=5",
-   "desc": "Contagem regressiva: como serão os próximos 365 dias até a abertura do mercado de energia CCEE",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "35081377e2f4",
-   "titulo": "CRONOGRAMA DE INTERVENÇÕES - 2027 - TAG – Transportadora Associada de Gás",
-   "orgao": "TAG",
-   "tema": "Transporte de Gás",
-   "data": "25/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "gas"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMy16SmxQQ3NBSFQzN1I5TU1jcVFoV0RfSUlaRHZYdWFXTE5QbjJ6SFRxa1BFellLMHpZeWF3bkQ1a21wTnoxOFJHd183T0I3Rkk2by1sY0Jfa0szUXd1bm5mRmNyRzZleURTdjhVNjZ2SmY3N2kwSzItNzVYb2FDWHNtMXlTMEkwclNySUQ1V2lvTG9MaDFweEI5ZkdIZw?oc=5",
-   "desc": "CRONOGRAMA DE INTERVENÇÕES - 2027 TAG – Transportadora Associada de Gás",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "6ff4e9771d50",
-   "titulo": "Integração De Novos Equipamentos e Linhas De Transmissão No SIN",
-   "orgao": "ONS",
-   "tema": "Operação do Sistema",
-   "data": "21/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia"
-   ],
-   "palavras": [],
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHh2OThacTRfRDdGNVZBMVQ2M0ZRNHBtR1RVV1F6MF9KR0Y1MmRKNUVzcHNZcnN5cTVwdlFjUGtURXd2bWhHSHNXOUhBOGxBdWNhajRNNFh5eFVTYVBzak1iZlR3S1pSUl84b3BVOHFMXzVwQUZDOEFOWHBvYkY5cmExOFMtUHhjYXg1NXBYODlBMUtpQ1E?oc=5",
-   "desc": "Integração De Novos Equipamentos e Linhas De Transmissão No SIN - ONS ONS - Operador Nacional do Sistema Elétrico",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:07",
-   "regras": 3,
-   "via": "Google Notícias",
-   "notificado": false
-  },
-  {
-   "id": "d6caf346d7e0",
-   "titulo": "Semig nas Escolas encerra atividades de 2026 com edição para estudantes da Escola Estadual Nossa Senhora Aparecida",
-   "orgao": "SEMIG",
-   "tema": "Política Energética / AM",
-   "data": "16/11/2026",
-   "data_estimada": false,
-   "impacto": "baixo",
-   "tags": [
-    "baixo",
-    "energia",
-    "gas"
-   ],
-   "palavras": [],
-   "url": "https://www.semig.am.gov.br/semig-nas-escolas-encerra-atividades-de-2026-com-edicao-para-estudantes-da-escola-estadual-nossa-senhora-aparecida/",
-   "desc": "Projeto contemplou sete escolas da rede estadual de ensino ao longo do ano, aproximando estudantes das oportunidades profissionais nos setores de energia, mineração e gás no Amazonas A Secretaria de Estado de Energia, Mineração e Gás do Amazonas (Semig) realizou, nesta segunda-feira (16/11), a última edição de 2026 do projeto Semig nas Escolas. A ação […]",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 01:08",
-   "regras": 3,
-   "notificado": false
-  }
- ]
+  "ultima_coleta": "04/12/2026 15:40",
+  "mes_ano": "Dez/2026",
+  "total": 58,
+  "fontes": 18,
+  "fontes_com_falha": [],
+  "stats": {
+    "critico": 7,
+    "alto": 19,
+    "medio": 5,
+    "baixo": 27,
+    "consultas_abertas": 3
+  },
+  "por_orgao": {
+    "ANEEL": 8,
+    "ANP": 8,
+    "ARSEPAM": 8,
+    "ANA": 6,
+    "SEMIG": 5,
+    "Prefeitura Manaus": 4,
+    "SEFAZ-AM": 4,
+    "Implurb": 3,
+    "IMMU": 3,
+    "AmE": 1,
+    "Cigás": 1,
+    "DOU": 1,
+    "DOE-AM": 1,
+    "CCEE": 1,
+    "ONS": 1,
+    "Petrobras": 1,
+    "TAG": 1,
+    "Seinfra-AM": 1
+  },
+  "publicacoes": [
+    {
+      "titulo": "Acessibilidade na Sede da ANEEL",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/acessibilidade-sede-aneel",
+      "desc": "Confira aqui o laudo de acessibilidade e o plano de trabalho do edifício sede da ANEEL. A Portaria Interministerial n. 323, de 10 de setembro de 2020, estabeleceu os procedimentos para a elaboração de diagnósticos e a definição de metas de adequação dos imóveis da administração pública federal às regras de acessibilidade. A implementação dessa Portaria está em conformidade com a legislação de acessibilidade brasileira, incluindo a Convenção Internacional sobre os Direitos das Pessoas com Deficiência, promulgada no Brasil pelo Decreto nº 6.949, de 25 de agosto de 2009, que determina a adoção de medidas para a melhoria do acesso das pessoas com deficiência ao meio físico, ao transporte, à comunicação e à informação, aos serviços e instalações abertas ao público ou de uso público. Conforme pr"
+    },
+    {
+      "titulo": "Contratos de Concessão e Permissão",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/contratos-de-concessao-e-permissao",
+      "desc": "Contratos de Concessão e Permissão"
+    },
+    {
+      "titulo": "ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-publica-versao-2-0-do-manual-para-solicitacao-de-autorizacoes-de-hidrogenio-de-baixa-emissao-de-carbono",
+      "desc": "Notícias ANP publica versão 2.0 do Manual para Solicitação de Autorizações de hidrogênio de baixa emissão de carbono Edição incorpora o decreto regulamentador e cria registro para produtores dispensados de autorização Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 09h32 Atualizado em 03/12/2026 19h58 A ANP publicou em seu site, página Hidrogênio , a versão 2.0 do Manual para Solicitação de Autorizações \"Hidrogênio de Baixa Emissão de Carbono\", que orienta as empresas interessadas em atuar na cadeia do hidrogênio no país. A atualização, aprovada pela Diretoria da ANP, adapta o guia ao Decreto nº 13.096/2026, publicado em agosto deste ano, para regulamentar a L"
+    },
+    {
+      "titulo": "Informações",
+      "orgao": "AmE",
+      "tema": "Energia Elétrica / AM",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico",
+        "energia"
+      ],
+      "url": "https://website.ambarenergia-am.com.br/informacoes/decretos-de-situacao-de-emergencia/",
+      "desc": "Informações Decretos de Situação de Emergência Alteração de Carga Cadastro de Equipamento Vital Cliente Alta Tensão Cliente Mercado Livre Compartilhamento de infraestruturas Contrato Contribuição de Iluminação Pública por Município Decretos de Situação de Emergência Desligamentos Programados Despesas Associadas a CCC Dicas de Consumo Consciente Dicas de Segurança Direitos e Deveres Furto de energia elétrica é crime Iluminação Pública Indicadores de Continuidade Ligação Nova Ligação Provisória Localizar App na Loja Micro/Minigeração Distribuída Normas Técnicas e Manuais Notícias Orçamento de Conexão / Projeto / Vistoria Padrão de Entrada Pesquisa de Curvas de Carga e Hábitos de Consumo Poda e Arborização Programa de Eficiência Energética Programa de Eletrificação Rural Programa de Pesquisa "
+    },
+    {
+      "titulo": "MEIO AMBIENTE",
+      "orgao": "Cigás",
+      "tema": "Gás Natural / AM",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico",
+        "gas",
+        "ambiental"
+      ],
+      "url": "https://www.cigas.com.br/post/cigás-programa-intervenção-na-avenida-nossa-senhora-da-conceição-no-bairro-cidade-de-deus",
+      "desc": "Cigás programa intervenção na avenida Nossa Senhora da Conceição, no bairro Cidade de Deus há 20 minutos 2 min de leitura Serviço ocorrerá entre os dias 9 e 11 de dezembro e integra a reta final das obras do Gasoduto Norte-Leste A Companhia de Gás do Amazonas (Cigás) realizará, entre os dias 9 e 11 de dezembro, uma intervenção pontual na avenida Nossa Senhora da Conceição, no cruzamento com a Rua Santa Ana, em frente ao 13º Distrito Integrado de Polícia (DIP), no bairro Cidade de Deus, zona leste de Manaus. Os trabalhos serão executados das 21h às 5h, para minimizar as interferências no trânsito e na rotina da população. A atividade integra o empreendimento Gasoduto Norte-Leste e envolve a instalação de um componente do sistema de proteção do gasoduto, contribuindo para a integridade e a v"
+    },
+    {
+      "titulo": "Prefeitura de Manaus tem orçamento de R$ 12,4 bilhões para 2027 aprovado pela Câmara Municipal para ações e investimentos na capital",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/financas/orcamento-de-r-124-bilhoes-para-2027-aprovado-pela-cmm/",
+      "desc": "Finanças ‘Refis 2026’ da Prefeitura de Manaus oferece desconto de 100% em juros e multas para devedores de ISSQN"
+    },
+    {
+      "titulo": "Prefeitura reforça interdição da praia da Ponta Negra com instalação de cerquite",
+      "orgao": "Implurb",
+      "tema": "Planejamento Urbano",
+      "data": "04/12/2026",
+      "impacto": "critico",
+      "tags": [
+        "critico"
+      ],
+      "url": "https://www.manaus.am.gov.br/implurb/prefeitura-reforca-interdicao-da-praia-da-ponta-negra-com-instalacao-de-cerquite/",
+      "desc": "Prevenção Rio Negro chega a 15,82 metros e prefeitura reforça alerta sobre risco de banho na Ponta Negra"
+    },
+    {
+      "titulo": "Licitações e Contratos",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/licitacoes-e-contratos",
+      "desc": "Esta página disponibiliza informações sobre as licitações, dispensas, inexigibilidades, ata de registros de preços e contratos administrativos firmados por este Órgão, em cumprimento ao dever de transparência estabelecido no ordenamento jurídico brasileiro."
+    },
+    {
+      "titulo": "Micro e Minigeração Distribuída",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "energia"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida",
+      "desc": "As regras aplicáveis à MMGD foram alteradas pela ANEEL, com aprimoramentos que modificaram, entre outras disposições, os limites de potência instalada e as modalidades de participação no SCEE. Isso ocorreu, por exemplo, por meio das Resoluções Normativas nº 687, de 24 de novembro de 2015, e nº 786, de 17 de outubro de 2017. Nova atualização, prevista inicialmente para 2019, foi realizada por meio da Resolução Normativa nº 1.059, de 7 de fevereiro de 2023. Esse Ato promoveu adequações dos regulamentos da ANEEL às disposições da Lei nº 14.300, de 7 de janeiro de 2022, bem como aos estudos promovidos desde 2018, além de consolidar as disposições referentes à MMGD e ao SCEE nas condições gerais de fornecimento de energia (Resolução Normativa nº 1.000/2021). É importante lembrar, ainda, da veda"
+    },
+    {
+      "titulo": "ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento",
+      "desc": "Notícias ABASTECIMENTO ANP inicia consulta pública sobre acesso a documentos fiscais eletrônicos de agentes do abastecimento Ação integra a implantação da Plataforma Integrada de Supervisão e Transparência do Abastecimento de Combustíveis (PISTA). Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 15h21 A ANP iniciou hoje (4/12) a consulta pública referente à minuta de resolução que dispõe sobre a obrigatoriedade de os agentes regulados autorizarem os órgãos fazendários a concederem à ANP acesso aos documentos fiscais eletrônicos por eles emitidos ou a eles destinados. A consulta terá prazo de 45 dias, encerrando-se em 17/01/2027, e a audiência pública sobre o te"
+    },
+    {
+      "titulo": "ANP fiscaliza mercado de abastecimento em 14 estados brasileiros",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-fiscaliza-mercado-de-abastecimento-em-14-estados-brasileiros",
+      "desc": "Notícias ANP fiscaliza mercado de abastecimento em 14 estados brasileiros Foram verificados o fornecimento correto e a qualidade dos combustíveis, dentre outras normas da Agência. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 15h20 Entre os dias 30/11 e 4/12, a ANP fiscalizou o mercado de abastecimento em 14 unidades da Federação. Nas ações, os fiscais da Agência verificaram a qualidade dos combustíveis, fornecimento do volume correto pelas bombas medidoras, adequação de equipamentos, documentações, entre outros aspectos das normas da Agência. A Agência segue ainda com as ações com foco em preços abusivos, conforme o plano de fiscalização iniciado em 1º de o"
+    },
+    {
+      "titulo": "NAVE: ANP aprova edital da 2ª edição de seu programa de empreendedorismo",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "energia",
+        "gas"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-aprova-edital-da-2a-edicao-de-seu-programa-de-empreendedorismo",
+      "desc": "Notícias NAVE: ANP aprova edital da 2ª edição de seu programa de empreendedorismo Nova versão visa aumentar a efetividade, a governança e o alcance dos investimentos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 13h00 Atualizado em 04/12/2026 15h17 A Diretoria da ANP aprovou hoje (4/12) o edital da 2ª edição do NAVE - Programa ANP de Empreendedorismo. Lançado em 2024, o programa conecta empresas de energia, startups e ICTs, transformando em soluções tecnológicas os investimentos obrigatórios da Cláusula de Pesquisa, Desenvolvimento e Inovação (PD&I) dos contratos de exploração e produção de petróleo e gás. O edital da 2ª edição do NAVE-ANP incorpora ajustes "
+    },
+    {
+      "titulo": "ANP propõe aperfeiçoamentos nas regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-propoe-aperfeicoamentos-nas-regras-do-novo-programa-de-monitoramento-da-qualidade-dos-combustiveis",
+      "desc": "Notícias ANP propõe aperfeiçoamentos nas regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 11h35 A Diretoria da ANP aprovou hoje (4/12) a realização de consulta e audiência públicas sobre a revisão das regras do Novo Programa de Monitoramento da Qualidade dos Combustíveis (PMQC) . O Novo PMQC foi instituído em 2019, pela Resolução ANP nº 790/2019 , e teve projeto piloto implementado em Goiás e do Distrito Federal. O Programa tem como objetivo acompanhar a qualidade dos combustíveis comercializados no país (diesel, etanol e gasolina), por meio de coletas e análises realizadas por laboratórios "
+    },
+    {
+      "titulo": "ANA declara situação de escassez hídrica nos rios Purus, Acre, Iaco e Juruá (AC/AM) até fevereiro de 2027",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-declara-situacao-de-escassez-hidrica-nos-rios-purus-acre-iaco-e-jurua-ac-am-ate-fevereiro-de-2027",
+      "desc": "Notícias ANA declara situação de escassez hídrica nos rios Purus, Acre, Iaco e Juruá (AC/AM) até fevereiro de 2027 Declaração da Agência se deve à forte redução das chuvas no início do período chuvoso. Rio Acre (AC/AM) registra os menores níveis da série histórica para a época do ano em Brasiléia, Xapuri e Rio Branco (AC). Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 08h21 - Foto:\n    Marcus Fuckner O Diário Oficial da União desta quinta-feira (3), publica a Resolução nº 315, de 2 de dezembro de 2026 (aprovada ad referendum da Diretoria Colegiada). Por meio desse documento, a Agência Nacional de Águas e Saneamento Básico (ANA) declara situação crítica de es"
+    },
+    {
+      "titulo": "Diretoria Colegiada da ANA defere outorga preventiva na Bahia, renova declaração de reserva hídrica no Paraná e julga recursos de fiscalização",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "energia"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/diretoria-colegiada-da-ana-defere-outorga-preventiva-na-bahia-renova-declaracao-de-reserva-hidrica-no-parana-e-julga-recursos-de-fiscalizacao",
+      "desc": "Notícias Diretoria Colegiada da ANA defere outorga preventiva na Bahia, renova declaração de reserva hídrica no Paraná e julga recursos de fiscalização Em sua 963ª Reunião Deliberativa Ordinária, realizada nesta terça-feira (1º), colegiado deliberou sobre outorga para projetos de irrigação e geração hidrelétrica e analisou sanções em São Paulo e Pernambuco Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 02/12/2026 12h02 Atualizado em 02/12/2026 13h09 Nesta terça-feira, 1º de dezembro, às 15h, em Brasília, a Diretoria Colegiada da Agência Nacional de Águas e Saneamento Básico (ANA) realizou sua 963ª Reunião Deliberativa Ordinária. A pauta reuniu cinco processos voltados à"
+    },
+    {
+      "titulo": "Audiência pública discute no Ceará regularização da piscicultura no açude Castanhão",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "consulta"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/audiencia-publica-discute-regularizacao-da-piscicultura-no-acude-castanhao-no-ceara",
+      "desc": "Notícias Audiência pública discute no Ceará regularização da piscicultura no açude Castanhão Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 26/11/2026 19h41 Viviane Brandão (à dir.), superintendente de Fiscalização, participa da audiência pública. Audiência pública realizada em Jaguaribara (CE). A Agência Nacional de Águas e Saneamento Básico (ANA) participou, no dia 25 de novembro, de audiência pública organizada pelo Ministério da Pesca e Aquicultura (MPA) em Jaguaribara, no Ceará, sobre a proposta de regularização e reordenamento da piscicultura em tanques-rede no açude Padre Cícero, também conhecido como açude Castanhão. Principal reservatório de múltiplos usos da á"
+    },
+    {
+      "titulo": "ANA conclui emissão de outorgas que aguardavam análise há vários anos na bacia do rio Preto (MG/GO)",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/agencia-realiza-emissao-de-151-pedidos-de-outorga-para-usos-da-agua-na-bacia-do-rio-preto-df-go-mg",
+      "desc": "Notícias ANA conclui emissão de outorgas que aguardavam análise há vários anos na bacia do rio Preto (MG/GO) Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 25/11/2026 18h03 Atualizado em 26/11/2026 10h43 A Agência Nacional de Água s e Saneamento Básico (ANA) emitiu , de janeiro a novembro de ste ano, um total de 151 outorgas preventivas e de direito de uso de recursos hídricos na bacia do rio Preto ; que abrange áreas do Distrito Federal, Goiás e Minas Gerais . Esses p edidos estavam em análise desde 2021 , po is não pod ia m ser atendidos devido ao esgotamento da vazão de referência normativa adotada anteriormente . Com o intuito de solucionar a situação sem compromete"
+    },
+    {
+      "titulo": "ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-promove-oficina-de-integracao-sobre-fiscalizacao-do-uso-de-recursos-hidricos",
+      "desc": "Notícias ANA promove oficina de integração sobre fiscalização do uso de recursos hídricos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 25/11/2026 14h58 Com o objetivo de promover a troca de conhecimentos e experiências e discutir estratégias para a fiscalização e o monitoramento do uso de recursos hídricos, a Agência Nacional de Águas e Saneamento Básico (ANA) realiza, entre os dias 24 e 26 de novembro, a Oficina de Integração sobre Fiscalização do Uso de Recursos Hídricos. Promovida pela Superintendência de Fiscalização (SFI) da Agência, a iniciativa reúne representantes da ANA e de entidades estaduais gestoras de recursos hídricos, na sede da instituição, em Brasíli"
+    },
+    {
+      "titulo": "Arsepam define regras para destinação de créditos judiciais do gás natural",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-define-regras-para-destinacao-de-creditos-judiciais-do-gas-natural/",
+      "desc": "Arsepam define regras para destinação de créditos judiciais do gás natural 05 de nov de 2026 | 11:55 Ouvir Compartilhar Tweet Resolução estabelece que os valores recebidos pela concessionária sejam registrados em conta específica e destinados aos usuários do serviço A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) estabeleceu regras para a destinação de créditos judiciais recebidos pela concessionária de gás natural canalizado. Conforme a Resolução nº 006/2026, publicada no Diário Oficial do Estado, em 29 de outubro, os valores deverão ser registrados em uma conta específica e utilizados em benefício dos usuários do serviço, de acordo com a legislação. A norma regulamenta a destinação de créditos obtidos em decisões judiciais relacionadas à "
+    },
+    {
+      "titulo": "Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-atualiza-regras-do-passe-legal-intermunicipal-para-pessoas-com-deficiencia/",
+      "desc": "Arsepam atualiza regras do Passe Legal Intermunicipal para Pessoas com Deficiência 04 de nov de 2026 | 13:45 Ouvir Compartilhar Tweet Resolução autoriza normas do benefício no transporte rodoviário e hidroviário e estabelece prazo para adaptação das empresas Pessoas com Deficiência (PcD) que utilizam o transporte intermunicipal no Amazonas passam a contar com regras atualizadas para o Passe Legal Intermunicipal. A Resolução nº 007/2026, publicada no Diário Oficial do Estado, em 29 de outubro, autoriza as normas referentes ao benefício e define responsabilidades dos órgãos públicos e das empresas de transporte. A medida também contempla pessoas com Transtorno do Espectro Autista (TEA) e mantém a previsão de gratuidade e desconto, conforme os critérios estabelecidos na resolução. A Agência R"
+    },
+    {
+      "titulo": "Arsepam reforça fiscalização da gratuidade para pessoas idosas no transporte intermunicipal",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-reforca-fiscalizacao-da-gratuidade-para-pessoas-idosas-no-transporte-intermunicipal/",
+      "desc": "Arsepam reforça fiscalização da gratuidade para pessoas idosas no transporte intermunicipal 22 de jun de 2026 | 09:58 Ouvir Compartilhar Tweet Blitz integrou as ações da campanha Junho Violeta em Manaus Fotos: Arquivo/Arsepam Garantir que o direito à gratuidade da pessoa idosa seja respeitado no transporte intermunicipal exige fiscalização, orientação e a atuação integrada dos órgãos públicos. Com esse objetivo, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam), em parceria com a Secretaria de Estado de Justiça, Direitos Humanos e Cidadania (Sejusc) e o Conselho Estadual dos Direitos da Pessoa Idosa, realizou, na quarta e nesta quinta-feira (17 e 18/06), uma ação de fiscalização no Terminal Rodoviário de Manaus e no Porto de Manaus, como part"
+    },
+    {
+      "titulo": "Festival de Parintins 2026: Arsepam prorroga prazo de inscrições com vistas a autorização temporária para embarcações",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/festival-de-parintins-2026-arsepam-prorroga-prazo-de-inscricoes-com-vistas-a-autorizacao-temporaria-para-embarcacoes/",
+      "desc": "Festival de Parintins 2026: Arsepam prorroga prazo de inscrições com vistas a autorização temporária para embarcações 22 de jun de 2026 | 09:56 Ouvir Compartilhar Tweet Operadores interessados têm até sexta-feira para participar do chamamento público e reforçar a oferta do transporte hidroviário Fotos: Raquel Oliveira/Arsepam A Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) prorrogou até sexta-feira (19/06) o prazo de inscrições do Edital de Chamamento Público Emergencial nº 002/2026, destinado à seleção de operadores interessados em obter autorização temporária para atuar no transporte hidroviário intermunicipal durante o Festival de Parintins 2026. A decisão estende o período para que mais operadores possam participar do processo de habili"
+    },
+    {
+      "titulo": "Governo do Amazonas abre inscrições para autorização temporária de embarcações durante o Festival de Parintins 2026",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/governo-do-amazonas-abre-inscricoes-para-autorizacao-temporaria-de-embarcacoes-durante-o-festival-de-parintins-2026/",
+      "desc": "Governo do Amazonas abre inscrições para autorização temporária de embarcações durante o Festival de Parintins 2026 16 de jun de 2026 | 12:47 Ouvir Compartilhar Tweet Autorização temporária da Arsepam está com inscrições abertas até 15 de junho para reforçar a oferta de viagens e a segurança no transporte hidroviário durante o festival Com inscrições abertas até o dia 15 de junho, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) publicou o Edital de Chamamento Público Emergencial nº 002/2026, destinado à seleção de operadores interessados em obter autorização temporária para atuar no transporte hidroviário intermunicipal durante o Festival de Parintins 2026. A autorização permitirá a atuação de embarcações no trecho Manaus–Parintins–Manaus d"
+    },
+    {
+      "titulo": "Arsepam lança Operação Parintins 2026 e reforça fiscalização do transporte hidroviário durante o festival",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-lanca-operacao-parintins-2026-e-reforca-fiscalizacao-do-transporte-hidroviario-durante-o-festival/",
+      "desc": "Arsepam lança Operação Parintins 2026 e reforça fiscalização do transporte hidroviário durante o festival 16 de jun de 2026 | 12:45 Ouvir Compartilhar Tweet Operação segue até 30 de junho com foco na segurança dos passageiros Com a aproximação do Festival de Parintins, aumenta também o movimento de passageiros nos portos de Manaus e de outros municípios do Amazonas. A expectativa é que mais de 100 mil pessoas utilizem o transporte hidroviário rumo à Ilha Tupinambarana até o 26 de junho. Para garantir viagens mais seguras e organizadas, a Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) inicia, nesta quarta-feira (03/06), a Operação Parintins 2026. A operação segue até o dia 30 de junho e contará com o reforço das ações de fiscalização no trans"
+    },
+    {
+      "titulo": "Arsepam passa a exigir comprovação do DPEM para embarcações do transporte hidroviário intermunicipal",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto"
+      ],
+      "url": "https://www.arsepam.am.gov.br/arsepam-passa-a-exigir-comprovacao-do-dpem-para-embarcacoes-do-transporte-hidroviario-intermunicipal/",
+      "desc": "Arsepam passa a exigir comprovação do DPEM para embarcações do transporte hidroviário intermunicipal 16 de jun de 2026 | 12:44 Ouvir Compartilhar Tweet Medida passa a exigir a comprovação do DPEM e fortalece a regularidade das embarcações que operam no transporte hidroviário intermunicipal do Amazonas Foto : Beatriz Aquino/Arsepam As embarcações que operam no Serviço Público de Transporte Hidroviário Intermunicipal de Passageiros e Cargas (SPTHI) no Amazonas passarão a apresentar à Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam) a comprovação do Seguro Obrigatório de Danos Pessoais Causados por Embarcações ou por sua Carga (DPEM). A medida foi estabelecida pela Resolução nº 004/2026-CERCON/ARSEPAM e adequa a regulamentação estadual às exigênc"
+    },
+    {
+      "titulo": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves",
+      "orgao": "SEMIG",
+      "tema": "Política Energética / AM",
+      "data": "04/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "alto",
+        "gas"
+      ],
+      "url": "https://www.semig.am.gov.br/semig-destaca-avanco-do-setor-de-gas-natural-com-licenca-concedida-a-eneva-em-silves/",
+      "desc": "Semig destaca avanço do setor de gás natural com licença concedida à Eneva em Silves 19 de jun de 2026 | 11:31 Ouvir Compartilhar Tweet Autorização concedida pelo Ipaam fortalece a política do Governo do Amazonas para expansão da produção de gás natural e consolida o estado como polo estratégico do setor energético nacional Licença concedida à Eneva                                                                  FOTO: Divulgação/Semig A atuação do Governo do Amazonas para impulsionar o setor energético do estado ganhou mais um importante reforço nesta quinta-feira (18/06), durante a 320ª Reunião Ordinária do Conselho de Desenvolvimento do Estado do Amazonas (Codam). Na ocasião, a Eneva S.A. recebeu do Instituto de Proteção Ambiental do Amazonas (Ipaam) a Licença de Instalação (LI nº 0932/"
+    },
+    {
+      "titulo": "Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-pesquisa-desenvolvimento-e-inovacao",
+      "desc": "Bem-vindo ao portal do Programa de Pesquisa, Desenvolvimento e Inovação da ANEEL, destinado a impulsionar a inovação no setor elétrico brasileiro através de esforços direcionados. O programa se baseia em diretrizes que visam estimular o avanço tecnológico, promover uma cultura de inovação e desenvolver competências técnicas por meio de parcerias com a indústria, acadêmicos e instituições de pesquisa. Os princípios do Programa da ANEEL se concentram em promover atividades científicas e tecnológicas para o desenvolvimento sustentável do país, enfatizando a simplificação de processos, transparência e obtenção de resultados práticos por meio da inovação. Este portal oferece recursos como manuais, plano estratégico, relatórios e informações sobre congressos de inovação e movimentações financeir"
+    },
+    {
+      "titulo": "Agenda Regulatória",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/calendario-de-atividades/agenda-regulatoria",
+      "desc": "Agenda Regulatória"
+    },
+    {
+      "titulo": "Relatórios e Indicadores",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/relatorios-e-indicadores",
+      "desc": "Relatórios e Indicadores"
+    },
+    {
+      "titulo": "ANP prorroga até 11/12  a consulta prévia sobre a Agenda Regulatória 2027-2028",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-prorroga-ate-11-12-a-consulta-previa-sobre-a-agenda-regulatoria-2027-2028",
+      "desc": "Notícias ANP prorroga até 11/12  a consulta prévia sobre a Agenda Regulatória 2027-2028 Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 02/12/2026 09h35 A Diretoria da ANP prorrogou por 15 dias o prazo da Consulta Prévia nº 2/2026 , referente à construção da Agenda Regulatória 2027-2028. Com a decisão, o período para o envio de sugestões foi estendido de 26/11 para 11/12/2026. A ampliação do prazo visa qualificar ainda mais o processo de participação social. Esses 15 dias adicionais oferecem aos agentes regulados, instituições e à sociedade em geral uma janela mais robusta para aprofundar a análise sobre as propostas em debate, apresentar subsídios técnicos consistentes "
+    },
+    {
+      "titulo": "ANA lança amanhã (4) relatório sobre a situação dos recursos hídricos no Brasil",
+      "orgao": "ANA",
+      "tema": "Recursos Hídricos",
+      "data": "04/12/2026",
+      "impacto": "medio",
+      "tags": [
+        "medio"
+      ],
+      "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-lanca-amanha-4-relatorio-sobre-a-situacao-dos-recursos-hidricos-no-brasil",
+      "desc": "Notícias ANA lança amanhã (4) relatório sobre a situação dos recursos hídricos no Brasil Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 14h26 Nesta sexta-feira, 4 de dezembro, a Agência Nacional de Águas e Saneamento Básico (ANA) lançará o Conjuntura dos Recursos Hídricos no Brasil 2026 – Informe Anual. O evento acontecerá das 14h30 às 16h, com transmissão ao vivo pelo canal da ANA no YouTube . Referência para o acompanhamento da situação das águas no País, a publicação atualiza dados e indicadores sobre a disponibilidade, a qualidade, os usos, a gestão e a regulação dos recursos hídricos brasileiros. O Informe Anual 2026 é o segundo dos quatro documentos que"
+    },
+    {
+      "titulo": "DOU — Página verificada sem atos relevantes hoje.",
+      "orgao": "DOU",
+      "tema": "Publicações Oficiais Federais",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.in.gov.br/consulta",
+      "desc": "DOU — Página verificada sem atos relevantes hoje."
+    },
+    {
+      "titulo": "DOE-AM — Verificado hoje sem atos relevantes",
+      "orgao": "DOE-AM",
+      "tema": "Atos Oficiais Estaduais",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "estadual"
+      ],
+      "url": "https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/0",
+      "desc": "Edição do dia verificada. Nenhum ato relevante encontrado."
+    },
+    {
+      "titulo": "Consultar minhas solicitações de ouvidoria",
+      "orgao": "ANEEL",
+      "tema": "Energia Elétrica",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.gov.br/aneel/pt-br/consumidores/consultar-solicitacoes",
+      "desc": "Consultar minhas solicitações de ouvidoria"
+    },
+    {
+      "titulo": "Combate ao desvio de metanol é tema de workshop da ANP",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "energia"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/combate-ao-desvio-de-metanol-e-tema-de-workshop-da-anp",
+      "desc": "Notícias Combate ao desvio de metanol é tema de workshop da ANP Encontro reuniu agentes regulados para troca de experiências e estudos de caso Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 04/12/2026 10h32 A ANP realizou ontem (3/12) o Workshop sobre Metanol . O encontro virtual reuniu produtores de biodiesel e representantes de entidades setoriais para apresentar experiências, estudos de caso e iniciativas relevantes no setor, com foco no combate ao desvio de metanol. Na abertura, o superintendente-adjunto de Distribuição e Logística (SDL), Rômulo Prejioni Hansen, destacou a importância de manter um diálogo constante com os agentes econômicos, a fim de inibir o desvio"
+    },
+    {
+      "titulo": "Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026",
+      "orgao": "ANP",
+      "tema": "Gás Natural / Petróleo",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conheca-os-vencedores-do-premio-anp-de-inovacao-tecnologica-2026",
+      "desc": "Notícias Prêmio ANP Conheça os vencedores do Prêmio ANP de Inovação Tecnológica 2026 Cerimônia de premiação aconteceu no Rio de Janeiro e gravação pode ser vista no YouTube. Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 03/12/2026 20h04 A ANP realizou hoje (3/12), no Rio de Janeiro, a cerimônia de entrega da edição 2026 do Prêmio ANP de Inovação Tecnológica. O evento teve transmissão ao vivo pelo canal da ANP no YouTube . O Diretor-Geral da Agência, Artur Watt, realizou a abertura da cerimônia e a Diretora substituta Amanda Gondim falou no encerramento. Eles e os demais Diretores da ANP - Symone Araújo, Pietro Mendes e o Diretor substituto Julio Nishida - fizeram as en"
+    },
+    {
+      "titulo": "CCEE — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "orgao": "CCEE",
+      "tema": "Comercialização de Energia",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.ccee.org.br/busca-ccee?q=&dtIni=&dtFim=&structure=ccee-noticias&ordenacao=Mais%20recentes",
+      "desc": "CCEE — Falha temporária de acesso. Próxima tentativa amanhã."
+    },
+    {
+      "titulo": "ONS — Página verificada sem atos relevantes hoje.",
+      "orgao": "ONS",
+      "tema": "Operação do Sistema",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.ons.org.br/paginas/imprensa/noticias",
+      "desc": "ONS — Página verificada sem atos relevantes hoje."
+    },
+    {
+      "titulo": "Petrobras — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "orgao": "Petrobras",
+      "tema": "Petróleo e Gás",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://petrobras.com.br/noticias",
+      "desc": "Petrobras — Falha temporária de acesso. Próxima tentativa amanhã."
+    },
+    {
+      "titulo": "TAG — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "orgao": "TAG",
+      "tema": "Transporte de Gás",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.tag.com.br/noticias",
+      "desc": "TAG — Falha temporária de acesso. Próxima tentativa amanhã."
+    },
+    {
+      "titulo": "SEPcD participa da Ouvidoria Cidadã e oferece serviços gratuitos para pessoas com deficiência em Manaus",
+      "orgao": "ARSEPAM",
+      "tema": "Regulação Estadual / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.arsepam.am.gov.br/sepcd-participa-da-ouvidoria-cidada-e-oferece-servicos-gratuitos-para-pessoas-com-deficiencia-em-manaus/",
+      "desc": "SEPcD participa da Ouvidoria Cidadã e oferece serviços gratuitos para pessoas com deficiência em Manaus 22 de jun de 2026 | 09:55 Ouvir Compartilhar Tweet Ação acontece nos dias 18 e 19 de junho, no Terminal Rodoviário, com orientações e solicitações de documentos como Passe Livre Intermunicipal e Ciptea Fotos: Raquel Oliveira/Arsepam A Secretaria de Estado dos Direitos da Pessoa com Deficiência (SEPcD) participará, na quinta e sexta-feira (18 e 19/06), da ação “Ouvidoria Cidadã – Inclusão em Movimento”, promovida pela Agência Reguladora de Serviços Públicos Delegados e Contratados do Estado do Amazonas (Arsepam). A atividade será realizada no Terminal Rodoviário Engenheiro Huascar Angelim, localizado na zona centro-sul de Manaus, com atendimento ao público das 8h às 14h. Durante a ação, a"
+    },
+    {
+      "titulo": "Semig nas Escolas encerra atividades de 2026 com edição para estudantes da Escola Estadual Nossa Senhora Aparecida",
+      "orgao": "SEMIG",
+      "tema": "Política Energética / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "energia",
+        "gas"
+      ],
+      "url": "https://www.semig.am.gov.br/semig-nas-escolas-encerra-atividades-de-2026-com-edicao-para-estudantes-da-escola-estadual-nossa-senhora-aparecida/",
+      "desc": "Semig nas Escolas encerra atividades de 2026 com edição para estudantes da Escola Estadual Nossa Senhora Aparecida 16 de nov de 2026 | 13:34 Ouvir Compartilhar Tweet Projeto contemplou sete escolas da rede estadual de ensino ao longo do ano, aproximando estudantes das oportunidades profissionais nos setores de energia, mineração e gás no Amazonas Escola Estadual Nossa Aparecida                                                            FOTO: Divulgação/Semig A Secretaria de Estado de Energia, Mineração e Gás do Amazonas (Semig) realizou, nesta segunda-feira (16/11), a última edição de 2026 do projeto Semig nas Escolas. A ação aconteceu na Escola Estadual Nossa Senhora Aparecida, localizada no bairro Aparecida, zona sul de Manaus, e contou com a participação de 30 estudantes concluintes do "
+    },
+    {
+      "titulo": "Semig destaca potencial do Amazonas para Data Centers durante a 3ª edição do Amazônia Solar Business",
+      "orgao": "SEMIG",
+      "tema": "Política Energética / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "energia",
+        "gas"
+      ],
+      "url": "https://www.semig.am.gov.br/semig-destaca-potencial-do-amazonas-para-data-centers-durante-a-3a-edicao-do-amazonia-solar-business/",
+      "desc": "Semig destaca potencial do Amazonas para Data Centers durante a 3ª edição do Amazônia Solar Business 12 de nov de 2026 | 13:45 Ouvir Compartilhar Tweet Secretário Ronney Peixoto representou o Governo do Amazonas na abertura do evento e apresentou oportunidades para o desenvolvimento do setor, com destaque para o gás natural e a diversificação da matriz energética 3ª edição do Amazônia Solar Business A Secretaria de Estado de Energia, Mineração e Gás (Semig) participou, nesta quinta-feira (12/11), da abertura da 3ª edição do Amazônia Solar Business 2026, realizada no Clube da Ordem dos Advogados do Brasil, Seccional Amazonas (OAB-AM), em Manaus. Representando o Governo do Amazonas, o secretário Ronney Peixoto ministrou a primeira palestra do evento, com o tema “Programa Estadual para Data C"
+    },
+    {
+      "titulo": "Semig garante mais comodidade ao público com lounges e pontos de recarga em Parintins",
+      "orgao": "SEMIG",
+      "tema": "Política Energética / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "energia",
+        "gas"
+      ],
+      "url": "https://www.semig.am.gov.br/semig-garante-mais-comodidade-ao-publico-com-lounges-e-pontos-de-recarga-em-parintins/",
+      "desc": "Semig garante mais comodidade ao público com lounges e pontos de recarga em Parintins 01 de jul de 2026 | 13:18 Ouvir Compartilhar Tweet Ações da Semig oferecem recarga gratuita para dispositivos móveis e espaços de convivência, unindo inovação, sustentabilidade e conforto durante o 59º Festival Folclórico de Parintins. Lounges instagramáveis com recarga por indução nos camarotes    FOTOS: Divulgação/Semig A Secretaria de Estado de Energia, Mineração e Gás (Semig), por meio do projeto Semig Transforma Parintins, está proporcionando mais comodidade aos moradores e turistas que participam do 59º Festival Folclórico de Parintins. A iniciativa do Governo do Amazonas disponibiliza lounges instagramáveis com carregamento por indução no Bumbódromo e totens de recarga para celulares e dispositivos"
+    },
+    {
+      "titulo": "Festival de Parintins 2026: Experiência de realidade virtual é destaque no estande da Semig no Turistódromo",
+      "orgao": "SEMIG",
+      "tema": "Política Energética / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo",
+        "energia",
+        "gas"
+      ],
+      "url": "https://www.semig.am.gov.br/festival-de-parintins-2026-experiencia-de-realidade-virtual-e-destaque-no-estande-da-semig-no-turistodromo/",
+      "desc": "Festival de Parintins 2026: Experiência de realidade virtual é destaque no estande da Semig no Turistódromo 01 de jul de 2026 | 11:04 Ouvir Compartilhar Tweet Tecnologia imersiva mostra a navegação pelos rios amazônicos e a inovação da rabeta elétrica Passeio virtual com óculos 3D no estande da Semig          FOTO: Divulgação/Semig A experiência de realidade virtual tem encantado moradores e turistas que visitam o estande da Secretaria de Estado de Energia, Mineração e Gás (Semig) no 59º Festival Folclórico de Parintins. A atração integra o projeto ‘Semig Transforma Parintins’ e convida o público a embarcar em um passeio imersivo pelos rios amazônicos, apresentando, de forma interativa, a tecnologia da rabeta elétrica e seu potencial para uma navegação mais sustentável. Com o uso de óculos"
+    },
+    {
+      "titulo": "Secretário da Fazenda recebe Título de Cidadão do Amazonas",
+      "orgao": "SEFAZ-AM",
+      "tema": "Tributação / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.sefaz.am.gov.br/noticias/33614",
+      "desc": "O secretário de Estado da Fazenda, Dario Paim, recebeu, nesta sexta-feira (27/11), o Título de Cidadão do Amazonas, concedido pela Assembleia Legislativa do Estado do Amazonas (Aleam). A honraria reconhece sua trajetória profissional e os serviços prestados à administração pública amazonense."
+    },
+    {
+      "titulo": "Conselho de Recursos Fiscais da Sefaz-AM celebra 70 anos com debate sobre justiça fiscal",
+      "orgao": "SEFAZ-AM",
+      "tema": "Tributação / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.sefaz.am.gov.br/noticias/33593",
+      "desc": "O Conselho de Recursos Fiscais (CRF) da Secretaria de Estado da Fazenda do Amazonas (Sefaz-AM) deu início, na manhã desta quinta-feira (26/11), em Manaus, as comemorações pelas sete décadas de história. O evento, que tem o tema “70 Anos de Justiça Fiscal”, continua até sexta-feira (27/11) com homenagens, mesas-redondas, palestras e atividades técnicas. A abertura contou com a presença do vice-governador, Serafim Corrêa, conselheiros, representantes do setor produtivo, especialistas e servidores do Fisco. Eles celebram a trajetória da instituição e discutem o papel da justiça fiscal no desenvolvimento do Amazonas."
+    },
+    {
+      "titulo": "70 Anos do Conselho de Recursos Fiscais",
+      "orgao": "SEFAZ-AM",
+      "tema": "Tributação / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.sefaz.am.gov.br/noticias/33513",
+      "desc": "Conselho de Recursos Fiscais da Sefaz celebra 70 anos de atuação no Estado do Amazonas com vasta programação direcionada para a área tributária. O evento acontece nos dias 26 e 27 de novembro, no auditório Arivaldo Silveira Fontes, localizado na Avenida Rodrigo Otávio nº 2394, prédio do Senai-AM, Distrito Industrial."
+    },
+    {
+      "titulo": "Escola de Manaus representa o Amazonas em premiação nacional de Educação Fiscal",
+      "orgao": "SEFAZ-AM",
+      "tema": "Tributação / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.sefaz.am.gov.br/noticias/33493",
+      "desc": "A Escola Estadual Governador Melo e Póvoas, localizada na zona Oeste de Manaus, está entre os 17 finalistas da 14ª edição do Prêmio Nacional de Educação Fiscal, na categoria Escolas. A instituição concorre com o projeto “EFA: Educação Fiscal no Amazonas: Participar, Fiscalizar e Transformar”, idealizado pela professora Deylla Lopes Garcez e desenvolvido por 196 estudantes."
+    },
+    {
+      "titulo": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã.",
+      "orgao": "Seinfra-AM",
+      "tema": "Infraestrutura / AM",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.seinfra.am.gov.br/category/noticias/",
+      "desc": "Seinfra-AM — Falha temporária de acesso. Próxima tentativa amanhã."
+    },
+    {
+      "titulo": "Prefeito Renato Junior dá posse ao novo presidente da Junta de Serviço Militar e destaca oportunidades para a juventude de Manaus",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/integracao/novo-presidente-da-junta-de-servico-militar/",
+      "desc": "Integração Defesa Civil de Manaus destaca importância do planejamento preventivo durante encontro sobre a cheia de 2027"
+    },
+    {
+      "titulo": "Prefeito Renato Junior destaca ampliação da autonomia de Manaus no abastecimento de oxigênio durante inauguração de indústria",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/investimento/rascunho-automatico-prefeito-renato-junior-destaca-ampliacao-da-autonomia-de-manaus-no-abastecimento-de-oxigenio/",
+      "desc": "Investimento Prefeito Renato Junior anuncia construção de novo complexo esportivo no bairro Colônia Santo Antônio e amplia áreas de esporte e lazer para os moradores da região"
+    },
+    {
+      "titulo": "Semsa Manaus alerta para a necessidade de atualização vacinal para matrículas na rede de ensino",
+      "orgao": "Prefeitura Manaus",
+      "tema": "Gestão Municipal",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/noticia/saude/atualizacao-vacinal-para-matriculas-na-rede-de-ensino/",
+      "desc": "Saúde Médicos da Prefeitura de Manaus participam de treinamento para oferta da insulina Glargina na rede básica"
+    },
+    {
+      "titulo": "Prefeito Renato Junior sanciona lei aguardada há 25 anos que garante subsídio de até R$ 3 milhões mensais para o transporte complementar de Manaus",
+      "orgao": "IMMU",
+      "tema": "Mobilidade Urbana",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/immu/compromisso/prefeito-subsidio-de-ate-r-3-milhoes/",
+      "desc": "Compromisso Prefeito Renato Junior reafirma subsídio ao transporte alternativo e cobra melhoria no serviço"
+    },
+    {
+      "titulo": "Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus",
+      "orgao": "IMMU",
+      "tema": "Mobilidade Urbana",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/immu/transito/prefeito-renato-junior-apresenta-tecnologia-transito/",
+      "desc": "Página Inicial Notícias Trânsito Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus Prefeito Renato Junior apresenta tecnologia que leva informações do trânsito em tempo real aos motoristas em Manaus Por Prefeitura de Manaus 17/08/2026 21h58 #paratodosverem – prefeito Renato Junior fala sobre o painel Manaus passa a contar com uma nova ferramenta para orientar motoristas em tempo real. O primeiro Painel de Mensagem Variável (PMV) da capital foi apresentado nesta segunda-feira, 17/8, pelo prefeito Renato Junior, na avenida Mário Ypiranga Monteiro, na subida do viaduto Miguel Arraes, zona Centro-Sul. Serão exibidas informações sobre acidentes, interdições, obras, congestionamentos e outras ocorrências de trânsito. “Esse é o pri"
+    },
+    {
+      "titulo": "Prefeitura de Manaus realiza ação educativa sobre nova opção de tráfego na Djalma Batista",
+      "orgao": "IMMU",
+      "tema": "Mobilidade Urbana",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/immu/transito/prefeitura-immu-acao-educativa-trafego-djalma-batista/",
+      "desc": "Página Inicial Notícias Trânsito Prefeitura de Manaus realiza ação educativa sobre nova opção de tráfego na Djalma Batista Prefeitura de Manaus realiza ação educativa sobre nova opção de tráfego na Djalma Batista Por Prefeitura de Manaus 02/12/2026 14h19 #paratodosverem – Equipe de educação de trânsito do IMMU, na Djalma Batista, para orientação dos motoristas sobre nova opção de desvio A Prefeitura de Manaus , por meio do Instituto Municipal de Mobilidade Urbana (IMMU), realizou, nesta quarta-feira, 2/12, uma ação educativa na avenida no cruzamento das avenidas Djalma Batista e Pedro Teixeira para orientar os motoristas sobre a nova opção de desvio. Com a mudança, os condutores vindos da Djalma Batista poderão dobrar à direita na avenida Pedro Teixeira e seguir em direção à avenida Consta"
+    },
+    {
+      "titulo": "Prefeito Renato Junior anuncia 60% de execução das obras da primeira rua gastronômica de Manaus e destaca resgate de pedras históricas",
+      "orgao": "Implurb",
+      "tema": "Planejamento Urbano",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/implurb/prefeito-obras-da-primeira-rua-gastronomica-de-manaus/",
+      "desc": "Centro Histórico Obras da Prefeitura de Manaus na rua gastronômica avançam com serviços simultâneos nos dois trechos"
+    },
+    {
+      "titulo": "Prefeito Renato Junior celebra Teatro Amazonas como Patrimônio Mundial da Unesco e destaca reconhecimento do espaço mais democrático para o acesso à cultura",
+      "orgao": "Implurb",
+      "tema": "Planejamento Urbano",
+      "data": "04/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "baixo"
+      ],
+      "url": "https://www.manaus.am.gov.br/implurb/teatro-patrimonio-mundial/",
+      "desc": "Valorização Teatro Amazonas recebe certificado de Patrimônio Mundial e reconhecimento destaca trabalho técnico da Prefeitura de Manaus"
+    }
+  ]
 }
