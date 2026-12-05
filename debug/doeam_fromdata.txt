@@ -1,0 +1,2 @@
+
+{"erro":false,"msg":"","data":null,"numero":null,"ano":"","itens":[{"id":18294,"data":"02\/12\/2026","suplemento":0,"numero":35837,"tipo_edicao_id":1,"tipo_edicao_nome":"Di\u00e1rio Oficial do Estado do Amazonas","capa":1,"paginas":50}]}

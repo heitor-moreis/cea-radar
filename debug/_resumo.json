@@ -1,0 +1,79 @@
+{
+ "doeam_ultimas": {
+  "url": "https://diario.imprensaoficial.am.gov.br/apifront/portal/edicoes/ultimas_edicoes.json",
+  "status": 200,
+  "final": "https://diario.imprensaoficial.am.gov.br/apifront/portal/edicoes/ultimas_edicoes.json",
+  "ct": "application/json; charset=UTF-8",
+  "len": 4255
+ },
+ "doeam_fromdata": {
+  "url": "https://diario.imprensaoficial.am.gov.br/apifront/portal/edicoes/edicoes_from_data.json",
+  "status": 200,
+  "final": "https://diario.imprensaoficial.am.gov.br/apifront/portal/edicoes/edicoes_from_data.json",
+  "ct": "application/json; charset=UTF-8",
+  "len": 238
+ },
+ "doeam_dia": {
+  "url": "https://diario.imprensaoficial.am.gov.br/apifront/portal/edicoes/edicoes_from_data/2026-12-04.json",
+  "status": 200,
+  "final": "https://diario.imprensaoficial.am.gov.br/apifront/portal/edicoes/edicoes_from_data/2026-12-04.json",
+  "ct": "application/json; charset=UTF-8",
+  "len": 90
+ },
+ "ibama_2026": {
+  "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026",
+  "status": 200,
+  "final": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026",
+  "ct": "text/html;charset=utf-8",
+  "len": 378195
+ },
+ "anp_cpa": {
+  "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica",
+  "status": 200,
+  "final": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica",
+  "ct": "text/html;charset=utf-8",
+  "len": 308422
+ },
+ "anp_cpa2026": {
+  "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026",
+  "status": 200,
+  "final": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026",
+  "ct": "text/html;charset=utf-8",
+  "len": 315222
+ },
+ "ntag_feed": {
+  "url": "https://ntag.com.br/feed/",
+  "status": 403,
+  "final": "https://ntag.com.br/feed/",
+  "ct": "text/html",
+  "len": 919
+ },
+ "aneel_item": {
+  "url": "https://www.gov.br/aneel/++api++/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao",
+  "status": 200,
+  "final": "https://www.gov.br/aneel/++api++/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao",
+  "ct": "application/json",
+  "len": 32136
+ },
+ "inlabs_login": {
+  "url": "https://inlabs.in.gov.br/acessar.php",
+  "status": 200,
+  "final": "https://inlabs.in.gov.br/acessar.php",
+  "ct": "text/html; charset=UTF-8",
+  "len": 5700
+ },
+ "petro_noticias": {
+  "url": "https://agencia.petrobras.com.br/noticias",
+  "status": 404,
+  "final": "https://agencia.petrobras.com.br/noticias",
+  "ct": "text/html;charset=UTF-8",
+  "len": 640644
+ },
+ "ons_noticias2": {
+  "url": "https://www.ons.org.br/_api/web/lists/getbytitle('Pages')/items?$top=3",
+  "status": 404,
+  "final": "https://www.ons.org.br/_api/web/lists/getbytitle('Pages')/items?$top=3",
+  "ct": "application/xml;charset=utf-8",
+  "len": 286
+ }
+}

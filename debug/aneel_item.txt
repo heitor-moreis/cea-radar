@@ -1,0 +1,764 @@
+{
+  "@components": {
+    "actions": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@actions"
+    }, 
+    "aliases": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@aliases"
+    }, 
+    "breadcrumbs": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@breadcrumbs"
+    }, 
+    "contextnavigation": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@contextnavigation"
+    }, 
+    "navigation": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@navigation"
+    }, 
+    "navroot": {
+      "@id": "https://www.gov.br/aneel/pt-br", 
+      "@type": "LRF", 
+      "title": "Portugu\u00eas (Brasil)"
+    }, 
+    "translations": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@translations"
+    }, 
+    "types": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@types"
+    }, 
+    "workflow": {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@workflow"
+    }
+  }, 
+  "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao", 
+  "@type": "News Item", 
+  "UID": "a3405afb88ff4a8e8f35be5f290546d5", 
+  "allow_discussion": false, 
+  "alt": "Diretora Agnes recebendo premia\u00e7\u00e3o", 
+  "blocks": {
+    "018ed812-8d7f-452a-a739-50a4e09f7b6a": {
+      "@type": "dateSocialShareBlock", 
+      "fixed": true, 
+      "required": true
+    }, 
+    "0b9d78c7-928e-4d4c-99ac-37327636b10f": {
+      "@type": "slate", 
+      "plaintext": "A Associa\u00e7\u00e3o Brasileira das Empresas Geradoras de Energia El\u00e9trica (Abrage) tamb\u00e9m prestou homenagem \u00e0 ANEEL durante seu evento de fim de ano. Em placa entregue \u00e0 diretora Agnes da Costa, a entidade destacou os 30 anos da Ag\u00eancia e o legado constru\u00eddo ao longo desse per\u00edodo, ressaltando o papel desempenhado na constru\u00e7\u00e3o de um ambiente regulat\u00f3rio que proporciona seguran\u00e7a e previsibilidade ao futuro da energia.", 
+      "value": [
+        {
+          "children": [
+            {
+              "text": "A Associa\u00e7\u00e3o Brasileira das Empresas Geradoras de Energia El\u00e9trica (Abrage) tamb\u00e9m prestou homenagem \u00e0 ANEEL durante seu evento de fim de ano. Em placa entregue \u00e0 diretora Agnes da Costa, a entidade destacou os 30 anos da Ag\u00eancia e o legado constru\u00eddo ao longo desse per\u00edodo, ressaltando o papel desempenhado na constru\u00e7\u00e3o de um ambiente regulat\u00f3rio que proporciona seguran\u00e7a e previsibilidade ao futuro da energia."
+            }
+          ], 
+          "type": "p"
+        }
+      ]
+    }, 
+    "17c5f74b-9dca-48d1-85e9-e5d9543dbb7a": {
+      "@type": "slate", 
+      "plaintext": "Ao completar 30 anos, a ANEEL segue atuando para assegurar o equil\u00edbrio entre os agentes do setor e contribuir para o desenvolvimento sustent\u00e1vel do pa\u00eds.", 
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Ao completar 30 anos, a ANEEL segue atuando para assegurar o equil\u00edbrio entre os agentes do setor e contribuir para o desenvolvimento sustent\u00e1vel do pa\u00eds."
+            }
+          ], 
+          "type": "p"
+        }
+      ]
+    }, 
+    "375cdc05-ac42-41f5-9768-2f17ef9bb1a7": {
+      "@type": "title", 
+      "fixed": true, 
+      "required": true
+    }, 
+    "3e5837eb-ea19-4b8b-8cf5-6488b75d97de": {
+      "@type": "slate", 
+      "plaintext": "Uma das homenagens ocorreu durante encontro institucional promovido pelo Tribunal de Contas da Uni\u00e3o (TCU), realizado na sede do \u00f3rg\u00e3o, em Bras\u00edlia. O evento reuniu lideran\u00e7as e representantes das principais ag\u00eancias reguladoras do pa\u00eds para celebrar as tr\u00eas d\u00e9cadas de exist\u00eancia da ANEEL. A diretora Agnes da Costa representou a ANEEL na ocasi\u00e3o.", 
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Uma das homenagens ocorreu durante encontro institucional promovido pelo Tribunal de Contas da Uni\u00e3o (TCU), realizado na sede do \u00f3rg\u00e3o, em Bras\u00edlia. O evento reuniu lideran\u00e7as e representantes das principais ag\u00eancias reguladoras do pa\u00eds para celebrar as tr\u00eas d\u00e9cadas de exist\u00eancia da ANEEL. A diretora Agnes da Costa representou a ANEEL na ocasi\u00e3o."
+            }
+          ], 
+          "type": "p"
+        }
+      ]
+    }, 
+    "45211c03-164f-471c-b2e4-ca5cb58d2cef": {
+      "@type": "carouselBlock", 
+      "aspectRatioDesktop": "56.25%", 
+      "aspectRatioMode": "fixed", 
+      "aspectRatioPhone": "66.6666%", 
+      "aspectRatioTablet": "75%", 
+      "autoplaySpeed": 6, 
+      "columns": [
+        {
+          "@id": "c0604eee-4b2d-4803-b70a-59532434ca84", 
+          "customized": {
+            "Description": "", 
+            "Description_desktop": "", 
+            "Title": "premio-2-2.jpeg", 
+            "Title_desktop": "premio-2-2.jpeg", 
+            "alt_desktop": "ANEEL recebe homenagens pelos de 30 anos de atua\u00e7\u00e3o"
+          }, 
+          "hide_info": true, 
+          "horizontal_alignment": "center", 
+          "href": [
+            {
+              "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/premio-2-2.jpeg", 
+              "Description": "", 
+              "Title": "premio-2-2.jpeg", 
+              "alt": "ANEEL recebe homenagens pelos de 30 anos de atua\u00e7\u00e3o", 
+              "image_field": "image", 
+              "image_scales": {
+                "image": [
+                  {
+                    "content-type": "image/jpeg", 
+                    "download": "@@images/image-1150-07c4d233709560c5060f912ea6fdc52e.jpeg", 
+                    "filename": "premio-2-2.jpeg", 
+                    "height": 647, 
+                    "scales": {
+                      "icon": {
+                        "download": "@@images/image-32-4028f3b267c4f9aaa2e6b561fb481ab2.jpeg", 
+                        "height": 18, 
+                        "width": 32
+                      }, 
+                      "large": {
+                        "download": "@@images/image-800-eb70e75daf3bcd8063d488d42e69ca99.jpeg", 
+                        "height": 450, 
+                        "width": 800
+                      }, 
+                      "larger": {
+                        "download": "@@images/image-1000-fef0247ff02f071e961befb5330bfff9.jpeg", 
+                        "height": 562, 
+                        "width": 1000
+                      }, 
+                      "mini": {
+                        "download": "@@images/image-200-9b50fdd4fc3f5065f65fb49e77ed837a.jpeg", 
+                        "height": 112, 
+                        "width": 200
+                      }, 
+                      "preview": {
+                        "download": "@@images/image-400-6af36168f4b83309d06f8bb5e43584c9.jpeg", 
+                        "height": 225, 
+                        "width": 400
+                      }, 
+                      "teaser": {
+                        "download": "@@images/image-600-c4b5447f3980e9cbd93907912b5aff2e.jpeg", 
+                        "height": 337, 
+                        "width": 600
+                      }, 
+                      "thumb": {
+                        "download": "@@images/image-128-c600634f7ed6c8323d96642e7b270998.jpeg", 
+                        "height": 72, 
+                        "width": 128
+                      }, 
+                      "tile": {
+                        "download": "@@images/image-64-34f8db10a3fcc57dad79db6d1d5c88b2.jpeg", 
+                        "height": 36, 
+                        "width": 64
+                      }
+                    }, 
+                    "size": 100873, 
+                    "width": 1150
+                  }
+                ]
+              }, 
+              "review_state": "published", 
+              "title": "premio-2-2.jpeg"
+            }
+          ], 
+          "vertical_alignment": "center"
+        }, 
+        {
+          "@id": "8f56280b-b89a-4821-aeb4-6747ca90395f", 
+          "customized": {
+            "Description": "", 
+            "Description_desktop": "", 
+            "Title": "premio-3-3.jpeg", 
+            "Title_desktop": "premio-3-3.jpeg", 
+            "alt_desktop": "ANEEL recebe homenagens pelos de 30 anos de atua\u00e7\u00e3o"
+          }, 
+          "hide_info": true, 
+          "horizontal_alignment": "center", 
+          "href": [
+            {
+              "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/premio-3-3.jpeg", 
+              "Description": "", 
+              "Title": "premio-3-3.jpeg", 
+              "alt": "ANEEL recebe homenagens pelos de 30 anos de atua\u00e7\u00e3o", 
+              "image_field": "image", 
+              "image_scales": {
+                "image": [
+                  {
+                    "content-type": "image/jpeg", 
+                    "download": "@@images/image-1150-b2794170e2a76911a95b92beb0bc3874.jpeg", 
+                    "filename": "premio-3-3.jpeg", 
+                    "height": 647, 
+                    "scales": {
+                      "icon": {
+                        "download": "@@images/image-32-4a42a31e599d5e74b71ea8e41c747398.jpeg", 
+                        "height": 18, 
+                        "width": 32
+                      }, 
+                      "large": {
+                        "download": "@@images/image-800-e88e9b4dd94fd13ba0e2383aaed5c530.jpeg", 
+                        "height": 450, 
+                        "width": 800
+                      }, 
+                      "larger": {
+                        "download": "@@images/image-1000-9dd37a0a8fda2d8904a51424491ec66a.jpeg", 
+                        "height": 562, 
+                        "width": 1000
+                      }, 
+                      "mini": {
+                        "download": "@@images/image-200-ccf140cf738d5402c63f32166a17f8de.jpeg", 
+                        "height": 112, 
+                        "width": 200
+                      }, 
+                      "preview": {
+                        "download": "@@images/image-400-4871cf6cfacd84d3020590da5b812232.jpeg", 
+                        "height": 225, 
+                        "width": 400
+                      }, 
+                      "teaser": {
+                        "download": "@@images/image-600-1698d9096123c086c2a63919c09ab1e8.jpeg", 
+                        "height": 337, 
+                        "width": 600
+                      }, 
+                      "thumb": {
+                        "download": "@@images/image-128-e21753ca6c2b7f118f895386f5a019cb.jpeg", 
+                        "height": 72, 
+                        "width": 128
+                      }, 
+                      "tile": {
+                        "download": "@@images/image-64-f081d74d5e38692dca57495ae02026df.jpeg", 
+                        "height": 36, 
+                        "width": 64
+                      }
+                    }, 
+                    "size": 88836, 
+                    "width": 1150
+                  }
+                ]
+              }, 
+              "review_state": "published", 
+              "title": "premio-3-3.jpeg"
+            }
+          ], 
+          "vertical_alignment": "center"
+        }, 
+        {
+          "@id": "98ddcc40-a53a-47ea-8fae-dfcf758a003a", 
+          "customized": {
+            "Description": "", 
+            "Description_desktop": "", 
+            "Title": "premio-4-4.jpeg", 
+            "Title_desktop": "premio-4-4.jpeg", 
+            "alt_desktop": "ANEEL recebe homenagens pelos de 30 anos de atua\u00e7\u00e3o"
+          }, 
+          "hide_info": true, 
+          "horizontal_alignment": "center", 
+          "href": [
+            {
+              "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/premio-4-4.jpeg", 
+              "Description": "", 
+              "Title": "premio-4-4.jpeg", 
+              "alt": "ANEEL recebe homenagens pelos de 30 anos de atua\u00e7\u00e3o", 
+              "image_field": "image", 
+              "image_scales": {
+                "image": [
+                  {
+                    "content-type": "image/jpeg", 
+                    "download": "@@images/image-1150-65cd409e8976726dd871fb7c17d669fa.jpeg", 
+                    "filename": "premio-4-4.jpeg", 
+                    "height": 647, 
+                    "scales": {
+                      "icon": {
+                        "download": "@@images/image-32-e7b50dcf426677c34c710799e49eee29.jpeg", 
+                        "height": 18, 
+                        "width": 32
+                      }, 
+                      "large": {
+                        "download": "@@images/image-800-85feb717f92902b1d63b1da4b2206818.jpeg", 
+                        "height": 450, 
+                        "width": 800
+                      }, 
+                      "larger": {
+                        "download": "@@images/image-1000-b473cfeee3bf92539863b64fd5b31888.jpeg", 
+                        "height": 562, 
+                        "width": 1000
+                      }, 
+                      "mini": {
+                        "download": "@@images/image-200-84148fdc71b1a0af5a478ce9c6f02be8.jpeg", 
+                        "height": 112, 
+                        "width": 200
+                      }, 
+                      "preview": {
+                        "download": "@@images/image-400-7655c9f2198eefb5effd88b2013c1731.jpeg", 
+                        "height": 225, 
+                        "width": 400
+                      }, 
+                      "teaser": {
+                        "download": "@@images/image-600-c927fd618c97ffe657d70f9947b1b57b.jpeg", 
+                        "height": 337, 
+                        "width": 600
+                      }, 
+                      "thumb": {
+                        "download": "@@images/image-128-494cb71c5c1d01cbf500b466ea1a633e.jpeg", 
+                        "height": 72, 
+                        "width": 128
+                      }, 
+                      "tile": {
+                        "download": "@@images/image-64-588c301ec4607d0bdc3e8cdf0c23e231.jpeg", 
+                        "height": 36, 
+                        "width": 64
+                      }
+                    }, 
+                    "size": 113477, 
+                    "width": 1150
+                  }
+                ]
+              }, 
+              "review_state": "published", 
+              "title": "premio-4-4.jpeg"
+            }
+          ], 
+          "overwrite": false, 
+          "vertical_alignment": "center", 
+          "withoutSource": false
+        }
+      ], 
+      "items_to_show": 1, 
+      "layout": "c-default"
+    }, 
+    "7296f17f-93cf-4d06-870c-81dc1092601a": {
+      "@type": "leadimage", 
+      "fixed": true
+    }, 
+    "9d384172-b17f-4d03-9f21-4c4980e85631": {
+      "@type": "slate", 
+      "plaintext": "A Ag\u00eancia Nacional de Energia El\u00e9trica (ANEEL) recebeu, nesta semana, homenagens em celebra\u00e7\u00e3o aos seus 30 anos de atua\u00e7\u00e3o. As manifesta\u00e7\u00f5es de reconhecimento partiram de institui\u00e7\u00f5es e entidades representativas do segmento, destacando a contribui\u00e7\u00e3o da Ag\u00eancia para o desenvolvimento do setor e para a seguran\u00e7a do fornecimento de energia no pa\u00eds.", 
+      "value": [
+        {
+          "children": [
+            {
+              "text": "A Ag\u00eancia Nacional de Energia El\u00e9trica (ANEEL) recebeu, nesta semana, homenagens em celebra\u00e7\u00e3o aos seus 30 anos de atua\u00e7\u00e3o. As manifesta\u00e7\u00f5es de reconhecimento partiram de institui\u00e7\u00f5es e entidades representativas do segmento, destacando a contribui\u00e7\u00e3o da Ag\u00eancia para o desenvolvimento do setor e para a seguran\u00e7a do fornecimento de energia no pa\u00eds."
+            }
+          ], 
+          "type": "p"
+        }
+      ]
+    }, 
+    "a4763882-65ba-4561-a400-3ff987196774": {
+      "@type": "textToSpeech", 
+      "fixed": true, 
+      "required": true
+    }, 
+    "b7c5efa5-ff65-4ff8-82d2-28f43484b096": {
+      "@type": "slate", 
+      "plaintext": "Outra entidade que destacou o legado da Ag\u00eancia foi a Associa\u00e7\u00e3o Brasileira das Empresas de Transmiss\u00e3o de Energia El\u00e9trica (Abrate). A homenagem ocorreu em cerim\u00f4nia que contou com a presen\u00e7a do diretor Gentil Nogueira e refor\u00e7ou o reconhecimento do papel desempenhado pela ANEEL na evolu\u00e7\u00e3o do ambiente regulat\u00f3rio.", 
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Outra entidade que destacou o legado da Ag\u00eancia foi a Associa\u00e7\u00e3o Brasileira das Empresas de Transmiss\u00e3o de Energia El\u00e9trica (Abrate). A homenagem ocorreu em cerim\u00f4nia que contou com a presen\u00e7a do diretor Gentil Nogueira e refor\u00e7ou o reconhecimento do papel desempenhado pela ANEEL na evolu\u00e7\u00e3o do ambiente regulat\u00f3rio."
+            }
+          ], 
+          "type": "p"
+        }
+      ]
+    }, 
+    "cc675417-5558-4165-abea-a564ae20618c": {
+      "@type": "subtitleBlock", 
+      "fixed": true
+    }, 
+    "e6e376cb-04d2-41de-98e5-f6c1bac39976": {
+      "@type": "slate", 
+      "plaintext": "A cerim\u00f4nia da Abrage reuniu parceiros, autoridades e agentes do setor el\u00e9trico brasileiro e foi marcada pelo reconhecimento do trabalho conjunto desenvolvido por institui\u00e7\u00f5es e empresas em prol do fortalecimento e da moderniza\u00e7\u00e3o do setor.", 
+      "value": [
+        {
+          "children": [
+            {
+              "text": "A cerim\u00f4nia da Abrage reuniu parceiros, autoridades e agentes do setor el\u00e9trico brasileiro e foi marcada pelo reconhecimento do trabalho conjunto desenvolvido por institui\u00e7\u00f5es e empresas em prol do fortalecimento e da moderniza\u00e7\u00e3o do setor."
+            }
+          ], 
+          "type": "p"
+        }
+      ]
+    }, 
+    "fd843f04-278a-47bc-b757-1b5ac892c8e1": {
+      "@type": "description", 
+      "fixed": true
+    }
+  }, 
+  "blocks_layout": {
+    "items": [
+      "cc675417-5558-4165-abea-a564ae20618c", 
+      "375cdc05-ac42-41f5-9768-2f17ef9bb1a7", 
+      "fd843f04-278a-47bc-b757-1b5ac892c8e1", 
+      "018ed812-8d7f-452a-a739-50a4e09f7b6a", 
+      "a4763882-65ba-4561-a400-3ff987196774", 
+      "7296f17f-93cf-4d06-870c-81dc1092601a", 
+      "9d384172-b17f-4d03-9f21-4c4980e85631", 
+      "3e5837eb-ea19-4b8b-8cf5-6488b75d97de", 
+      "0b9d78c7-928e-4d4c-99ac-37327636b10f", 
+      "e6e376cb-04d2-41de-98e5-f6c1bac39976", 
+      "b7c5efa5-ff65-4ff8-82d2-28f43484b096", 
+      "17c5f74b-9dca-48d1-85e9-e5d9543dbb7a", 
+      "45211c03-164f-471c-b2e4-ca5cb58d2cef"
+    ]
+  }, 
+  "category": {
+    "categoriaSuperior": {
+      "categoriaSuperior": null, 
+      "classeCssCategoria": "fas fa-charging-station", 
+      "descricaoCategoria": "Servi\u00e7os relacionados \u00e0 presta\u00e7\u00e3o de energia el\u00e9trica, comercializa\u00e7\u00e3o de minerais, entre outros.", 
+      "id": 8, 
+      "indicadorCategoriaRestrita": false, 
+      "nomeCategoria": "Energia, Minerais e Combust\u00edveis", 
+      "statusCategoria": "P"
+    }, 
+    "classeCssCategoria": "", 
+    "descricaoCategoria": "", 
+    "id": 51, 
+    "indicadorCategoriaRestrita": false, 
+    "nomeCategoria": "Energia El\u00e9trica", 
+    "statusCategoria": "P"
+  }, 
+  "changeNote": "", 
+  "contributors": [], 
+  "created": "2026-12-03T14:55:52+00:00", 
+  "creators": [], 
+  "description": "Reconhecimentos foram prestados por institui\u00e7\u00f5es e entidades do setor el\u00e9trico em celebra\u00e7\u00e3o \u00e0s tr\u00eas d\u00e9cadas da Ag\u00eancia", 
+  "effective": "2026-12-03T14:58:39+00:00", 
+  "expires": null, 
+  "id": "aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao", 
+  "image": {
+    "content-type": "image/jpeg", 
+    "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-1150-18cf8b81a35f39f0436b357134e15ff7.jpeg", 
+    "filename": "premio-1-1.jpeg", 
+    "height": 647, 
+    "scales": {
+      "great": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-1200-1436112a08b029aefa7831af96bdd2ac.jpeg", 
+        "height": 647, 
+        "width": 1150
+      }, 
+      "huge": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-1600-2d482647da4419dd25dd5cc863e80ea5.jpeg", 
+        "height": 647, 
+        "width": 1150
+      }, 
+      "icon": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-32-87f1c8cb3581e779eb2347fee0e09088.jpeg", 
+        "height": 18, 
+        "width": 32
+      }, 
+      "large": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-800-9afb4bd1172fe12c3ef51906d618236d.jpeg", 
+        "height": 450, 
+        "width": 800
+      }, 
+      "larger": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-1000-001539d0ba4dbacee3a387d58dfb2af6.jpeg", 
+        "height": 562, 
+        "width": 1000
+      }, 
+      "mini": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-200-b0ae6d6a4aade6008ad34e2b7952c432.jpeg", 
+        "height": 112, 
+        "width": 200
+      }, 
+      "preview": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-400-f5bde29e8dc72454cee54cb7c94f3e1f.jpeg", 
+        "height": 225, 
+        "width": 400
+      }, 
+      "teaser": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-600-b4d010d8cd6cab3d1b12282b4ea530be.jpeg", 
+        "height": 337, 
+        "width": 600
+      }, 
+      "thumb": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-128-fe135dc4533216fcd694e06b54e0f89e.jpeg", 
+        "height": 72, 
+        "width": 128
+      }, 
+      "tile": {
+        "download": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/@@images/image-64-f2d8a733f0dc62dd1b9223c84950463d.jpeg", 
+        "height": 36, 
+        "width": 64
+      }
+    }, 
+    "size": 93676, 
+    "width": 1150
+  }, 
+  "image_caption": null, 
+  "is_folderish": true, 
+  "items": [
+    {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/premio-4-4.jpeg", 
+      "@type": "Image", 
+      "description": "", 
+      "effective": "2026-12-03T14:57:20+00:00", 
+      "end": null, 
+      "getObjSize": "110.8 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1150-65cd409e8976726dd871fb7c17d669fa.jpeg", 
+            "filename": "premio-4-4.jpeg", 
+            "height": 647, 
+            "scales": {
+              "icon": {
+                "download": "@@images/image-32-e7b50dcf426677c34c710799e49eee29.jpeg", 
+                "height": 18, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-85feb717f92902b1d63b1da4b2206818.jpeg", 
+                "height": 450, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-b473cfeee3bf92539863b64fd5b31888.jpeg", 
+                "height": 562, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-84148fdc71b1a0af5a478ce9c6f02be8.jpeg", 
+                "height": 112, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-7655c9f2198eefb5effd88b2013c1731.jpeg", 
+                "height": 225, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-c927fd618c97ffe657d70f9947b1b57b.jpeg", 
+                "height": 337, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-494cb71c5c1d01cbf500b466ea1a633e.jpeg", 
+                "height": 72, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-588c301ec4607d0bdc3e8cdf0c23e231.jpeg", 
+                "height": 36, 
+                "width": 64
+              }
+            }, 
+            "size": 113477, 
+            "width": 1150
+          }
+        ]
+      }, 
+      "mime_type": "image/jpeg", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "premio-4-4.jpeg", 
+      "type_title": "Imagem"
+    }, 
+    {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/premio-3-3.jpeg", 
+      "@type": "Image", 
+      "description": "", 
+      "effective": "2026-12-03T14:57:21+00:00", 
+      "end": null, 
+      "getObjSize": "86.8 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1150-b2794170e2a76911a95b92beb0bc3874.jpeg", 
+            "filename": "premio-3-3.jpeg", 
+            "height": 647, 
+            "scales": {
+              "icon": {
+                "download": "@@images/image-32-4a42a31e599d5e74b71ea8e41c747398.jpeg", 
+                "height": 18, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-e88e9b4dd94fd13ba0e2383aaed5c530.jpeg", 
+                "height": 450, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-9dd37a0a8fda2d8904a51424491ec66a.jpeg", 
+                "height": 562, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-ccf140cf738d5402c63f32166a17f8de.jpeg", 
+                "height": 112, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-4871cf6cfacd84d3020590da5b812232.jpeg", 
+                "height": 225, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-1698d9096123c086c2a63919c09ab1e8.jpeg", 
+                "height": 337, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-e21753ca6c2b7f118f895386f5a019cb.jpeg", 
+                "height": 72, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-f081d74d5e38692dca57495ae02026df.jpeg", 
+                "height": 36, 
+                "width": 64
+              }
+            }, 
+            "size": 88836, 
+            "width": 1150
+          }
+        ]
+      }, 
+      "mime_type": "image/jpeg", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "premio-3-3.jpeg", 
+      "type_title": "Imagem"
+    }, 
+    {
+      "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-recebe-homenagens-pelos-de-30-anos-de-atuacao/premio-2-2.jpeg", 
+      "@type": "Image", 
+      "description": "", 
+      "effective": "2026-12-03T14:57:19+00:00", 
+      "end": null, 
+      "getObjSize": "98.5 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1150-07c4d233709560c5060f912ea6fdc52e.jpeg", 
+            "filename": "premio-2-2.jpeg", 
+            "height": 647, 
+            "scales": {
+              "icon": {
+                "download": "@@images/image-32-4028f3b267c4f9aaa2e6b561fb481ab2.jpeg", 
+                "height": 18, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-eb70e75daf3bcd8063d488d42e69ca99.jpeg", 
+                "height": 450, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-fef0247ff02f071e961befb5330bfff9.jpeg", 
+                "height": 562, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-9b50fdd4fc3f5065f65fb49e77ed837a.jpeg", 
+                "height": 112, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-6af36168f4b83309d06f8bb5e43584c9.jpeg", 
+                "height": 225, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-c4b5447f3980e9cbd93907912b5aff2e.jpeg", 
+                "height": 337, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-c600634f7ed6c8323d96642e7b270998.jpeg", 
+                "height": 72, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-34f8db10a3fcc57dad79db6d1d5c88b2.jpeg", 
+                "height": 36, 
+                "width": 64
+              }
+            }, 
+            "size": 100873, 
+            "width": 1150
+          }
+        ]
+      }, 
+      "mime_type": "image/jpeg", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "premio-2-2.jpeg", 
+      "type_title": "Imagem"
+    }
+  ], 
+  "items_total": 3, 
+  "language": {
+    "title": "Portugu\u00eas (Brasil)", 
+    "token": "pt-br"
+  }, 
+  "layout": "newsitem_view", 
+  "lock": {
+    "locked": false, 
+    "stealable": true
+  }, 
+  "modified": "2026-12-03T14:58:39+00:00", 
+  "nav_title": null, 
+  "next_item": {}, 
+  "parent": {
+    "@id": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026", 
+    "@type": "Document", 
+    "description": "", 
+    "effective": "2026-01-02T10:14:00+00:00", 
+    "end": null, 
+    "getObjSize": null, 
+    "getRemoteUrl": null, 
+    "head_title": null, 
+    "image_field": null, 
+    "image_scales": {}, 
+    "mime_type": null, 
+    "nav_title": null, 
+    "review_state": "published", 
+    "start": null, 
+    "title": "2026", 
+    "type_title": "P\u00e1gina"
+  }, 
+  "preview_caption_link": null, 
+  "preview_image_link": null, 
+  "previous_item": {}, 
+  "relatedItems": [], 
+  "review_state": "published", 
+  "rights": "ANEEL", 
+  "subjects": [], 
+  "subtitle": "INSTITUCIONAL", 
+  "title": "ANEEL recebe homenagens pelos de 30 anos de atua\u00e7\u00e3o", 
+  "type_title": "Not\u00edcia", 
+  "uf_noticia": null, 
+  "version": "current", 
+  "versioning_enabled": true, 
+  "working_copy": null, 
+  "working_copy_of": null
+}
