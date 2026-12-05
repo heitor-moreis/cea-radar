@@ -36,7 +36,7 @@ ARQ_PALAVRAS = RAIZ / "config" / "palavras_chave.json"
 MANAUS_TZ = timezone(timedelta(hours=-4))
 DIAS_HISTORICO = 120          # publicações mais antigas que isso saem do painel
 MAX_PUBLICACOES = 800
-REGRAS_VERSAO = 3             # suba este número ao mudar filtros/classificação: o histórico antigo é refeito
+REGRAS_VERSAO = 4             # suba este número ao mudar filtros/classificação: o histórico antigo é refeito
 IDADE_MAX_NOVA = 45           # na 1ª vez que vemos um item, ignorar se tiver mais de 45 dias
 
 HEADERS = {
@@ -118,7 +118,7 @@ SETOR = [_compila(t) for t in [
 # Menção direta à CEA ou ao seu entorno imediato (sobe o impacto em um nível)
 DIRETO_CEA = [_compila(t) for t in [
     "CEA", "termoelétrica do amazonas", "termelétrica do amazonas", "sistema isolado", "sistemas isolados",
-    "urucu", "coari", "cigás", "amazonas energia", "âmbar energia", "arsepam",
+    "urucu", "coari", "cigás", "amazonas energia", "âmbar energia",
 ]]
 
 
@@ -255,60 +255,172 @@ def extrair_prazo(texto: str, data_pub: date | None) -> dict | None:
 
 
 # ════════════════════════════════════════════════════════════════════════════
-# CLASSIFICAÇÃO DE IMPACTO (critérios do painel "Como o impacto é calculado")
-#   Crítico: consultas públicas abertas, revisões tarifárias, minutas de resolução com prazo ativo
-#   Alto:    tomadas de subsídio, notas técnicas e resoluções que afetam operação ou contratos
-#   Médio:   portarias, comunicados e decisões com impacto indireto ou de médio prazo
-#   Baixo:   publicações informativas, atos sem efeito imediato na CEA
+# CLASSIFICAÇÃO DE IMPACTO (regras rígidas, versão 4)
+#   Cada publicação é lida em três perguntas:
+#     1. Relevância: o assunto é da atuação da CEA (geração termelétrica, gás natural,
+#        mercado de energia, tributos do setor, licenciamento, segurança) ou cita a CEA/entorno?
+#     2. Natureza: é consulta/audiência, regra nova ou alterada, tarifa, leilão aberto,
+#        notícia comum ou notícia institucional?
+#     3. Prazo: o texto traz uma data real para agir (contribuir, se adequar, transição)?
+#   Crítico: relevante + consulta, regra, tarifa ou leilão + prazo ativo no texto.
+#   Alto:    relevante + regra/consulta/tarifa sem prazo no texto (avaliar internamente),
+#            ou relevante + outra publicação com prazo ativo.
+#   Médio:   notícia relevante sem ação, consulta encerrada, ou consulta/regra fora da
+#            atuação da CEA que ainda tem prazo (fica visível, sem alarme).
+#   Baixo:   notícia institucional, ato individual de outra empresa, assunto fora do setor.
+#   O motivo da classificação vai junto ("motivo") e aparece no painel.
 # ════════════════════════════════════════════════════════════════════════════
 
-T_CRITICO = [_compila(t) for t in [
-    "consulta pública", "consultas públicas", "audiência pública", "audiências públicas",
-    "consulta e audiência públicas", "consulta e audiência pública", "minuta de resolução", "minuta de norma",
-    "proposta de resolução", "revisão tarifária", "reajuste tarifário", "prazo para contribuições",
-    "recebe contribuições",
-]]
-T_ALTO = [_compila(t) for t in [
-    "tomada de subsídios", "nota técnica", "resolução normativa", "resolução homologatória",
-    "resolução autorizativa", "resolução", "decreto", "lei", "medida provisória", "instrução normativa",
-    "leilão", "outorga", "autorização", "auto de infração", "multa", "penalidade", "interdição",
-    "suspensão", "revogação", "segurança operacional", "bandeira tarifária", "contrato de concessão",
-]]
-T_MEDIO = [_compila(t) for t in [
-    "portaria", "despacho", "comunicado", "deliberação", "decisão", "edital", "chamada pública",
-    "agenda regulatória", "aviso", "nota à imprensa", "regulamentação", "regras", "norma", "normas",
-]]
 ORDEM = ["baixo", "medio", "alto", "critico"]
+
+# Categorias de palavras-chave que, sozinhas, provam relação com a atividade da CEA
+CATS_SETOR = {"Gás Natural", "Energia Elétrica", "Tributação", "Licenciamento Ambiental", "Segurança"}
+PALAVRAS_SETOR_EXTRA = {"Tarifa da Cigás", "Revisão tarifária da Cigás"}
+
+
+def _re(*termos: str) -> re.Pattern:
+    return re.compile("|".join(termos))
+
+
+R_CONSULTA = _re(r"consultas? publicas?", r"audiencias? publicas?", r"consulta e audiencia", r"consulta previa",
+                 r"tomada de subsidios", r"minuta de (resolucao|norma|portaria)", r"proposta de resolucao",
+                 r"contribuicoes", r"chamada publica")
+R_NORMA = _re(r"\bresolucao\b", r"\bdecreto\b", r"\blei\b", r"\bportaria\b", r"instrucao normativa",
+              r"medida provisoria", r"novas? regras?", r"estabelece", r"\baltera\b", r"regulament",
+              r"define (regras|criterios|procedimentos)", r"aprova (regras|medidas|norma|procedimentos)",
+              r"disciplina", r"dispoe sobre", r"entra em vigor", r"revoga")
+R_TARIFA = _re(r"revisao tarifaria", r"reajuste (tarifario|das tarifas|da tarifa)", r"tabelas? tarifarias?",
+               r"homologa\w* .{0,40}tarif", r"tarifa de gas", r"tarifas? da cigas")
+R_LEILAO_ABERTO = _re(r"edital", r"cadastramento", r"habilitacao", r"inscricoes? (para|no|do) leilao",
+                      r"diretrizes (do|para o) leilao", r"sistematica do leilao")
+R_TRANSICAO = _re(r"periodo de transicao", r"regras? de transicao", r"prazo (de|para) (a )?adequac",
+                  r"deverao (se )?adequar", r"terao (ate|prazo)", r"entra(ra)? em vigor", r"vigencia a partir",
+                  r"produz\w* efeitos? a partir", r"prazo para (o )?cumprimento", r"prazo para implementa",
+                  r"a partir de \d")
+# Títulos de notícia institucional (sem efeito regulatório): ficam em Baixo
+R_INSTITUCIONAL = _re(r"\bcelebra", r"\bconquista", r"\bparticipa", r"\bvisita", r"\bsimulado", r"\brecorde",
+                      r"homenage", r"\breconhece", r"premi", r"\blanca", r"\bevento\b", r"seminario", r"workshop",
+                      r"webinar", r"\bfeira\b", r"aniversario", r"\bdestaca", r"\bdefende", r"\bentrevista",
+                      r"\bescolas?\b", r"estudantes", r"universitarios", r"cooperacao", r"\bdialogo", r"\bcompartilha",
+                      r"fortalece presenca", r"intervencao na", r"\bobras? na\b", r"apreende", r"recertifica",
+                      r"monitora restabelecimento", r"encontro do pld", r"confira a apresentacao")
+R_RESULTADO = _re(r"resultados?", r"\bcontrata\b", r"\bnegocia\b", r"realizado", r"\bdivulga", r"retomado",
+                  r"balanco", r"dados consolidados", r"\bproducao de petroleo")
+# Ato que concede algo a uma empresa específica (que não é a CEA)
+R_ATO_INDIVIDUAL = _re(r"conced\w+ .{0,60}a (sociedade empresaria|empresa)", r"\ba sociedade empresaria",
+                       r"autoriza a empresa", r"outorga a empresa")
+# Reajuste/revisão de distribuidora de energia de outro estado
+R_OUTRA_DISTRIBUIDORA = _re(r"\b(equatorial|enel|cemig|light|copel|celesc|cpfl|energisa|coelba|celpe|cosern|"
+                            r"neoenergia|edp|rge|elektro|ceee|cea equatorial|roraima energia|eletropaulo|"
+                            r"sulgipe|dmed|celpa|cemar|ceal|amapa)\b")
+R_FORA_ESCOPO = _re(r"revend\w+ de combustiveis", r"postos? (de|revendedor)", r"abastecimento de combustiveis",
+                    r"agentes do abastecimento", r"fidelidade a bandeira", r"qualidade dos combustiveis",
+                    r"\bbiodiesel\b", r"\betanol\b", r"\bquerosene\b", r"lubrificantes", r"\bglp\b",
+                    r"queima e perda de petroleo", r"conteudo local", r"oferta permanente", r"\bblocos?\b",
+                    r"pre-?sal", r"royalties", r"transporte rodoviario", r"passageiros", r"saneamento",
+                    r"luz do povo", r"tarifa social", r"\bprocel\b")
+R_GENERICO_TITULO = re.compile(r"^(consulta e audiencia publicas?|consulta publica|audiencia publica|"
+                               r"doe-am n[oº°]? ?\d+ — (despacho|portaria|aviso|resolucao|decreto))[^—]*$")
+R_LOCAL = re.compile(r"\bamazonas\b|\bmanaus\b")
+NOME_NIVEL = {"critico": "Crítico", "alto": "Alto", "medio": "Médio", "baixo": "Baixo"}
 
 
 def _algum(pads, texto_norm: str) -> bool:
     return any(p.search(texto_norm) for p in pads)
 
 
-def classificar(titulo: str, texto: str, prazo: dict | None, data_pub: date | None) -> str:
+def relevancia(titulo: str, texto: str, achadas: list[dict], federal: bool) -> tuple[str, str]:
+    """('direta'|'setor'|'fora', explicação curta)"""
+    # Menção direta só conta no título/resumo; citação solta no corpo da notícia não basta
+    completo = f"{titulo} {texto[:600]}"
+    original, norm = _texto_norm(completo)
+    for p in DIRETO_CEA:
+        m = p.search(original if p.pattern.startswith("(?<![\\w-])") else norm)
+        if m:
+            trecho = completo[m.start():m.end()] if len(norm) == len(completo) else m.group(0)
+            return "direta", f"cita diretamente a CEA ou o seu entorno ({trecho})"
+    setor = [p["t"] for p in achadas if p["cat"] in CATS_SETOR or p["t"] in PALAVRAS_SETOR_EXTRA]
+    if setor:
+        return "setor", "trata de " + ", ".join(setor[:3])
+    if federal and R_LOCAL.search(sem_acento(titulo.lower())) and tem_setor(titulo):
+        return "setor", "assunto federal do setor que toca o Amazonas"
+    return "fora", "assunto fora da atuação da CEA"
+
+
+def classificar(titulo: str, texto: str, prazo: dict | None, data_pub: date | None,
+                achadas: list[dict] | None = None, federal: bool = False) -> tuple[str, str]:
+    """Devolve (nível, motivo em uma frase)."""
+    achadas = achadas or []
     norm_t = sem_acento(titulo.lower())
     norm = sem_acento((titulo + " " + texto).lower())
+    # Títulos genéricos ("Consulta e Audiência Públicas nº 30/2026", "DOE-AM nº ... — DESPACHO")
+    # são decididos pelo texto do ato; os demais, pelo título.
+    base = norm[:1500] if R_GENERICO_TITULO.search(norm_t) else norm_t
+
     prazo_dt = parse_br(prazo["data"]) if prazo else None
     prazo_ativo = bool(prazo_dt and prazo_dt >= hoje())
-    recente = bool(data_pub and (hoje() - data_pub).days <= 30)
+    recente = bool(data_pub is None or (hoje() - data_pub).days <= 45)
+    txt_prazo = f"prazo{' estimado' if prazo and prazo.get('estimado') else ''} até {prazo['data']}" if prazo else ""
 
-    if _algum(T_CRITICO, norm_t):
-        if prazo_ativo or (not prazo_dt and recente):
-            nivel = "critico"
-        else:
-            nivel = "medio"          # consulta já encerrada
-    elif _algum(T_ALTO, norm_t):
-        nivel = "alto"
-    elif _algum(T_MEDIO, norm_t) or _algum(T_ALTO, norm):
-        nivel = "medio"
+    rel, por_que = relevancia(titulo, texto, achadas, federal)
+    if rel == "setor" and (R_FORA_ESCOPO.search(base) or R_FORA_ESCOPO.search(norm_t)):
+        rel, por_que = "fora", "o tema principal é de outro segmento (" + \
+            (R_FORA_ESCOPO.search(base) or R_FORA_ESCOPO.search(norm_t)).group(0) + ")"
+    if rel != "direta" and R_ATO_INDIVIDUAL.search(norm[:600]):
+        return "baixo", "Ato individual de outra empresa; não altera regras para a CEA."
+    if R_TARIFA.search(base) and rel != "direta" and R_OUTRA_DISTRIBUIDORA.search(norm_t):
+        return "baixo", "Tarifa de distribuidora de outro estado; não afeta a CEA."
+
+    if R_INSTITUCIONAL.search(norm_t) and not (R_CONSULTA.search(norm_t) or R_NORMA.search(norm_t)):
+        return "baixo", "Notícia institucional, sem regra nova nem prazo para a empresa."
+
+    if R_CONSULTA.search(base):
+        natureza = "consulta"
+    elif R_TARIFA.search(base):
+        natureza = "tarifa"
+    elif (re.search(r"leilao", base) and R_LEILAO_ABERTO.search(norm) and prazo_ativo
+          and not R_RESULTADO.search(norm_t) and not re.search(r"nota a imprensa", norm_t)):
+        natureza = "leilao"
+    elif R_NORMA.search(base) and not R_RESULTADO.search(norm_t):
+        natureza = "norma"
     else:
-        nivel = "baixo"
+        natureza = "noticia"
+    if re.search(r"bandeira tarifaria", norm_t):
+        natureza = "noticia"                     # bandeira do mês: informativo para o gerador
+    if re.search(r"agenda regulatoria", norm_t) and natureza == "consulta":
+        natureza = "agenda"                      # planejamento do regulador, não muda regra agora
+    transicao = bool(R_TRANSICAO.search(norm))
 
-    if prazo_ativo and nivel in ("baixo", "medio"):
-        nivel = "alto"               # tem data para agir: no mínimo Alto
-    if menciona_cea(titulo + " " + texto) and nivel != "critico":
-        nivel = ORDEM[min(ORDEM.index(nivel) + 1, 2)]
-    return nivel
+    rotulo = {"consulta": "Consulta/audiência pública", "tarifa": "Mudança de tarifa", "leilao": "Leilão com inscrição aberta",
+              "norma": "Regra nova ou alterada", "agenda": "Consulta sobre a agenda regulatória", "noticia": "Notícia"}[natureza]
+
+    if rel == "fora":
+        if natureza in ("consulta", "norma", "tarifa", "agenda", "leilao") and prazo_ativo:
+            return "medio", f"{rotulo} com {txt_prazo}, mas {por_que}."
+        return "baixo", f"{rotulo}; {por_que}."
+
+    acionavel = natureza in ("consulta", "norma", "tarifa", "leilao")
+    if acionavel and prazo_ativo:
+        extra = " (período de transição/adequação)" if natureza == "norma" and transicao else ""
+        return "critico", f"{rotulo}{extra} com {txt_prazo}; {por_que}."
+    if acionavel and prazo_dt and not prazo_ativo:
+        return "medio", f"{rotulo} com prazo encerrado em {prazo['data']}; {por_que}."
+    if acionavel and recente:
+        if natureza == "consulta":
+            return "alto", f"{rotulo} sem prazo identificado no texto (confira na fonte); {por_que}."
+        if transicao:
+            return "alto", f"{rotulo} com regra de vigência/transição sem data no texto; {por_que}. Avaliar adequação."
+        return "alto", f"{rotulo}; {por_que}. Avaliar impacto interno."
+    if acionavel:
+        return "medio", f"{rotulo} antiga (mais de 45 dias), sem prazo ativo; {por_que}."
+    if natureza == "agenda":
+        return ("medio", f"{rotulo} com {txt_prazo}; {por_que}.") if prazo_ativo else \
+               ("baixo", f"{rotulo} sem prazo ativo; {por_que}.")
+    if prazo_ativo and rel == "direta":
+        return "alto", f"Publicação com {txt_prazo}; {por_que}."
+    if prazo_ativo:
+        return "medio", f"Notícia com data citada ({prazo['data']}), sem regra nova; {por_que}."
+    return "medio", f"Notícia do setor, sem regra nova nem prazo; {por_que}."
 
 
 def gerar_tags(texto: str, impacto: str, achadas: list[dict]) -> list[str]:
@@ -446,9 +558,7 @@ def montar(fonte: Fonte, titulo: str, url: str, data_pub: date | None, resumo: s
     if fonte.exige_palavra and not achadas:
         return None
     prazo = extrair_prazo(f"{titulo}. {resumo}. {texto}", data_pub)
-    impacto = classificar(titulo, f"{resumo} {texto}", prazo, data_pub)
-    if fonte.nome in FEDERAIS and impacto in ("baixo", "medio") and re.search(r"\bAmazonas\b|\bManaus\b", f"{titulo} {resumo}"):
-        impacto = ORDEM[ORDEM.index(impacto) + 1]    # assunto federal que toca o Amazonas
+    impacto, motivo = classificar(titulo, f"{resumo} {texto}", prazo, data_pub, achadas, fonte.nome in FEDERAIS)
     desc = resumo or texto[:500]
     pub = {
         "id": hashlib.sha1(url.encode("utf-8")).hexdigest()[:12],
@@ -458,6 +568,7 @@ def montar(fonte: Fonte, titulo: str, url: str, data_pub: date | None, resumo: s
         "data": fmt(data_pub) or fmt(hoje()),
         "data_estimada": data_pub is None,
         "impacto": impacto,
+        "motivo": motivo,
         "tags": gerar_tags(completo, impacto, achadas),
         "palavras": [p["t"] for p in achadas][:8],
         "url": url,
