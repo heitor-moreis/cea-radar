@@ -1,10 +1,10 @@
 {
  "versao": 2,
- "ultima_coleta": "05/12/2026 02:40",
+ "ultima_coleta": "05/12/2026 13:40",
  "mes_ano": "Dez/2026",
- "total": 71,
- "fontes": 20,
- "fontes_ok": 19,
+ "total": 79,
+ "fontes": 25,
+ "fontes_ok": 24,
  "fontes_com_falha": [
   "DOU"
  ],
@@ -16,9 +16,9 @@
    "critica": true,
    "itens_lidos": 0,
    "relevantes": 0,
-   "erro": "HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)",
+   "erro": "HTTP 404 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22Ag%C3%AAncia%20Nacional%20de%20Energia%20El%C3%A9trica%22&s=do1&exactDate=semana&sortType=0&delta=50. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)",
    "ultima_ok": null,
-   "falhas_seguidas": 2,
+   "falhas_seguidas": 3,
    "via": null
   },
   "DOE-AM": {
@@ -29,7 +29,7 @@
    "itens_lidos": 527,
    "relevantes": 2,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -41,7 +41,7 @@
    "itens_lidos": 25,
    "relevantes": 16,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -53,7 +53,7 @@
    "itens_lidos": 30,
    "relevantes": 10,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -65,7 +65,7 @@
    "itens_lidos": 31,
    "relevantes": 6,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -77,7 +77,7 @@
    "itens_lidos": 30,
    "relevantes": 12,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -89,7 +89,7 @@
    "itens_lidos": 30,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -101,7 +101,7 @@
    "itens_lidos": 30,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -113,7 +113,7 @@
    "itens_lidos": 45,
    "relevantes": 8,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -122,12 +122,12 @@
    "url": "https://www.ons.org.br/paginas/imprensa/noticias",
    "tema": "Operação do Sistema",
    "critica": false,
-   "itens_lidos": 14,
-   "relevantes": 0,
+   "itens_lidos": 11,
+   "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
-   "via": null
+   "via": "Google Notícias"
   },
   "Petrobras": {
    "ok": true,
@@ -137,7 +137,7 @@
    "itens_lidos": 62,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -149,7 +149,7 @@
    "itens_lidos": 1,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": "Google Notícias"
   },
@@ -161,7 +161,7 @@
    "itens_lidos": 9,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -173,7 +173,7 @@
    "itens_lidos": 20,
    "relevantes": 10,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -185,7 +185,7 @@
    "itens_lidos": 5,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -197,7 +197,7 @@
    "itens_lidos": 139,
    "relevantes": 2,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -209,7 +209,7 @@
    "itens_lidos": 10,
    "relevantes": 3,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -221,7 +221,7 @@
    "itens_lidos": 10,
    "relevantes": 1,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -233,7 +233,67 @@
    "itens_lidos": 1,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
+   "falhas_seguidas": 0,
+   "via": null
+  },
+  "MME — Portarias": {
+   "ok": true,
+   "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias",
+   "tema": "Política Energética",
+   "critica": false,
+   "itens_lidos": 27,
+   "relevantes": 3,
+   "erro": null,
+   "ultima_ok": "05/12/2026 13:36",
+   "falhas_seguidas": 0,
+   "via": null
+  },
+  "EPE": {
+   "ok": true,
+   "url": "https://www.epe.gov.br/pt/imprensa/noticias",
+   "tema": "Planejamento e Leilões",
+   "critica": false,
+   "itens_lidos": 40,
+   "relevantes": 2,
+   "erro": null,
+   "ultima_ok": "05/12/2026 13:36",
+   "falhas_seguidas": 0,
+   "via": null
+  },
+  "ONS — Consultas": {
+   "ok": true,
+   "url": "https://www.ons.org.br",
+   "tema": "Operação do Sistema",
+   "critica": false,
+   "itens_lidos": 9,
+   "relevantes": 0,
+   "erro": null,
+   "ultima_ok": "05/12/2026 13:36",
+   "falhas_seguidas": 0,
+   "via": null
+  },
+  "ARSEPAM — Consultas": {
+   "ok": true,
+   "url": "https://www.arsepam.am.gov.br/consultas-publicas-vigentes/",
+   "tema": "Regulação Estadual / AM",
+   "critica": false,
+   "itens_lidos": 0,
+   "relevantes": 0,
+   "erro": null,
+   "ultima_ok": "05/12/2026 13:36",
+   "falhas_seguidas": 0,
+   "via": null
+  },
+  "IPAAM": {
+   "ok": true,
+   "url": "https://www.ipaam.am.gov.br",
+   "tema": "Licenciamento Ambiental / AM",
+   "critica": false,
+   "itens_lidos": 10,
+   "relevantes": 3,
+   "erro": null,
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   },
@@ -245,33 +305,37 @@
    "itens_lidos": 15,
    "relevantes": 0,
    "erro": null,
-   "ultima_ok": "05/12/2026 02:36",
+   "ultima_ok": "05/12/2026 13:36",
    "falhas_seguidas": 0,
    "via": null
   }
  },
  "stats": {
   "critico": 0,
-  "alto": 4,
+  "alto": 6,
   "medio": 32,
-  "baixo": 35,
+  "baixo": 41,
   "consultas_abertas": 11,
-  "prazos_ativos": 13,
-  "prazos_15_dias": 3,
-  "novas_hoje": 71
+  "prazos_ativos": 14,
+  "prazos_15_dias": 4,
+  "novas_hoje": 79
  },
  "por_orgao": {
   "ANEEL": 16,
-  "MME": 12,
+  "MME": 11,
   "ANP": 10,
   "Cigás": 10,
   "CCEE": 7,
   "ANP — Consultas": 6,
+  "MME — Portarias": 3,
   "SEMIG": 3,
+  "IPAAM": 3,
   "DOE-AM": 2,
   "ARSEPAM — Legislação": 2,
+  "EPE": 2,
   "ARSEPAM": 1,
   "SEFAZ-AM": 1,
+  "ONS": 1,
   "TAG": 1
  },
  "publicacoes": [
@@ -303,8 +367,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "560c766de9f7",
@@ -331,8 +395,61 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
+  },
+  {
+   "id": "0e735924e6cd",
+   "titulo": "MME — Portaria MME nº 948/2026 — Ficam previstos os gastos da Conta de Desenvolvimento Energético - CDE destinada ao Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - Luz para Todos, para",
+   "orgao": "MME — Portarias",
+   "tema": "Política Energética",
+   "data": "19/11/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "motivo": "Regra nova ou alterada; trata de CDE. Avaliar impacto interno.",
+   "tags": [
+    "alto",
+    "energia"
+   ],
+   "palavras": [
+    "CDE"
+   ],
+   "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-948-2026.pdf",
+   "desc": "Ficam previstos os gastos da Conta de Desenvolvimento Energético - CDE destinada ao Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - Luz para Todos, para o ano de 2027, conforme os valores e as metas físicas constantes do Anexo desta Portaria, de que tratam o art. 13, inciso I, da Lei nº 10.438, de 26 de abril de 2002, o art. 4º, inciso I, do Decreto nº 9.022, de 31 de março de 2017, e o Decreto nº 11.628, de 4 de agosto de 2023.",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:39",
+   "regras": 5,
+   "tipo": "Portaria"
+  },
+  {
+   "id": "652ee6f942b2",
+   "titulo": "MME — Portaria MME nº 947/2026 — Fica extinta, pelo advento do termo contratual, a Concessão da Usina Termelétrica denominada UTE Piratininga, cadastrada sob o Código Único de Empreendimento de Geração - CEG UTE.P",
+   "orgao": "MME — Portarias",
+   "tema": "Política Energética",
+   "data": "11/11/2026",
+   "data_estimada": false,
+   "impacto": "alto",
+   "motivo": "Regra nova ou alterada; trata de Geração termelétrica, Usina termelétrica. Avaliar impacto interno.",
+   "tags": [
+    "alto",
+    "energia",
+    "tarifa"
+   ],
+   "palavras": [
+    "Resolução normativa",
+    "Geração termelétrica",
+    "Usina termelétrica"
+   ],
+   "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-947-2026.pdf",
+   "desc": "Fica extinta, pelo advento do termo contratual, a Concessão da Usina Termelétrica denominada UTE Piratininga, cadastrada sob o Código Único de Empreendimento de Geração - CEG UTE.PE.SP.002082-6.01, com potência instalada de 390.000 kW, localizada no Município de São Paulo, Estado de São Paulo, outorgada à Baixada Santista Energia S.A. - BSE, inscrita no CNPJ sob o nº 03.059.729/0001-21, cuja exploração foi originalmente outorgada à The São Paulo Tramway, Light and Power Company, Limited, por meio do Decreto nº 29.535, de 1º de maio de 1951, posteriormente transferida à Eletropaulo - Eletricida",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:39",
+   "regras": 5,
+   "tipo": "Portaria"
   },
   {
    "id": "f9974a5201c8",
@@ -356,8 +473,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "3f9bc43dcbab",
@@ -380,9 +497,35 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "tipo": "Legislação"
+  },
+  {
+   "id": "fc60ec76155a",
+   "titulo": "PDE 2036 projeta expansão superior a 100 GW e reforça o papel da flexibilidade na segurança energética brasileira",
+   "orgao": "EPE",
+   "tema": "Planejamento e Leilões",
+   "data": "05/12/2026",
+   "data_estimada": true,
+   "impacto": "medio",
+   "motivo": "Notícia do setor, sem regra nova nem prazo; trata de Planejamento energético, Segurança energética.",
+   "tags": [
+    "medio",
+    "energia",
+    "seguranca"
+   ],
+   "palavras": [
+    "Planejamento energético",
+    "Segurança energética"
+   ],
+   "url": "https://www.epe.gov.br/pt/imprensa/noticias/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira",
+   "desc": "",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:39",
+   "regras": 5
   },
   {
    "id": "4b76cb280cdb",
@@ -407,8 +550,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "8ae55cee024c",
@@ -433,8 +576,8 @@
    "prazo": "17/01/2027",
    "prazo_trecho": "eletrônicos por eles emitidos ou a eles destinados. A consulta terá prazo de 45 dias, encerrando-se em 17/01/2027, e a audiência pública sobre o tema está marcada para 27/01/2027. Trata-se de uma das",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "79000f7a9858",
@@ -457,8 +600,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "f5e4c8ff9a82",
@@ -484,8 +627,8 @@
    "prazo": "21/12/2026",
    "prazo_trecho": "responsável: Superintendência de Distribuição e Logística Período da Consulta Pública : 07/12/2026 a 21/12/2026 Data da Audiência Pública : 12/01/2027 Horário da Audiência Pública : 9h30 às 12h30",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "441e6463d450",
@@ -510,36 +653,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
-  },
-  {
-   "id": "cb832e45aa26",
-   "titulo": "PDE 2036 projeta expansão superior a 100 GW e reforça o papel da flexibilidade na segurança energética brasileira",
-   "orgao": "MME",
-   "tema": "Política Energética",
-   "data": "04/12/2026",
-   "data_estimada": false,
-   "impacto": "medio",
-   "motivo": "Notícia do setor, sem regra nova nem prazo; trata de Geração termelétrica, Planejamento energético, Segurança energética.",
-   "tags": [
-    "medio",
-    "energia",
-    "gas",
-    "seguranca"
-   ],
-   "palavras": [
-    "Geração termelétrica",
-    "Planejamento energético",
-    "Segurança energética"
-   ],
-   "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira",
-   "desc": "Caderno de Geração de Energia Elétrica apresenta as perspectivas de expansão da matriz elétrica brasileira e os desafios para assegurar energia, potência, flexibilidade e resiliência climática nos próximos dez anos",
-   "prazo": null,
-   "prazo_trecho": null,
-   "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "66f4b6834e34",
@@ -563,8 +678,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "e64ce69283d1",
@@ -590,8 +705,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "2431d6b9d922",
@@ -620,8 +735,8 @@
    "prazo": "01/02/2027",
    "prazo_trecho": "responsável: Superintendência de Desenvolvimento e Produção Período da Consulta Pública : 04/12/2026 a 01/02/2027 Data da Audiência Pública : 25/02/2027 Horário da Audiência Pública : 14h às 18h00 Link",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "92378a61f5fd",
@@ -649,8 +764,8 @@
    "prazo": "17/01/2027",
    "prazo_trecho": "responsável: Superintendência de Defesa da Concorrência (SDC) Período da Consulta Pública: 04/12/2026 a 17/01/2027 (45 dias) Data da Audiência Pública: 27/01/2027 (prazo para inscrição: 20/01/2027)",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "ae40f7a44eff",
@@ -678,8 +793,8 @@
    "prazo": "17/01/2027",
    "prazo_trecho": "Superintendência de Infraestrutura e Movimentação (SIM) Período da Consulta Pública: 04/12/2026 a 17/01/2027 Data da Audiência Pública: 17/02/2027 Horário da Audiência Pública: 14 às 18h Clique",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "40948833223e",
@@ -704,8 +819,8 @@
    "prazo": "18/01/2027",
    "prazo_trecho": "Unidade responsável: Superintendência de Promoção de Licitações Período da consulta pública: 4/12/2026 a 18/1/2027 Data da audiência pública: 2/2/2027 Horário da audiência pública: 14h00 às 17h00 Link",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "5f09616a4351",
@@ -731,8 +846,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "7698e88f5001",
@@ -757,8 +872,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "6ed1269ef4b6",
@@ -783,8 +898,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "5d5d939e4a11",
@@ -810,8 +925,8 @@
    "prazo": "28/02/2027",
    "prazo_trecho": "aprimorar o Banco de Preços de Referência da ANEEL. Período de contribuições vai de 3 de dezembro de 2026 a 28 de fevereiro de 2027. As contribuições serão recebidas do dia 3 de dezembro de 2026 até 28 de fevereiro de",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "a1cd8cda2631",
@@ -839,8 +954,8 @@
    "prazo": "03/03/2027",
    "prazo_trecho": "caráter obrigatório; As contribuições para a consulta pública podem ser enviadas de 3 de dezembro de 2026 a 3 de março de 2027, na modalidade intercâmbio documental, pelo e-mail: cp047_2026@aneel.gov.br . Para mais",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "2de3ad255ff4",
@@ -863,8 +978,8 @@
    "prazo": "11/12/2026",
    "prazo_trecho": "novas demandas oriundas do mercado e da sociedade. Próximos passos Encerrado o prazo da consulta prévia em 11/12, a ANP fará a análise técnica de todas as manifestações recebidas. Em seguida, a",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "47c8d5c514f0",
@@ -890,8 +1005,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "fa7e289c0408",
@@ -914,8 +1029,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -940,8 +1055,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -970,8 +1085,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "62a1082271fa",
@@ -996,8 +1111,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "b91051b1e9b7",
@@ -1025,8 +1140,8 @@
    "prazo": "15/12/2026",
    "prazo_trecho": "Unidade responsável : Superintendência de Conteúdo Local Período da consulta pública: 01/12/2026 a 15/12/2026 Data da audiência pública : 21/12/2026 Horário da audiência pública: 10h00 às 12h00",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "2e67d833246b",
@@ -1052,8 +1167,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "0a179f65c052",
@@ -1077,8 +1192,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:38",
+   "regras": 5
   },
   {
    "id": "e7c189679c50",
@@ -1104,8 +1219,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "10ff452d1aa1",
@@ -1131,8 +1246,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "12d59f23dfb8",
@@ -1156,8 +1271,8 @@
    "prazo": "25/01/2027",
    "prazo_trecho": "denado pelo MME, em reunião marcada para 4 de dezembro de 2026. O comitê terá o prazo de 60 dias para aprovar o planejamento financeiro. Com a aprovação, a ANEEL autoriza o recolhimento dos recursos e",
    "prazo_estimado": true,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "3d335669d825",
@@ -1181,8 +1296,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "b56b34323405",
@@ -1205,8 +1320,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -1233,8 +1348,32 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
+  },
+  {
+   "id": "2ea33179f990",
+   "titulo": "Sinergias e Planejamento energético: Workshop entre Instituições NLR, WRI e GEA",
+   "orgao": "EPE",
+   "tema": "Planejamento e Leilões",
+   "data": "05/12/2026",
+   "data_estimada": true,
+   "impacto": "baixo",
+   "motivo": "Notícia institucional, sem regra nova nem prazo para a empresa.",
+   "tags": [
+    "baixo",
+    "energia"
+   ],
+   "palavras": [
+    "Planejamento energético"
+   ],
+   "url": "https://www.epe.gov.br/pt/imprensa/noticias/sinergias-e-planejamento-energetico-workshop-entre-instituicoes-nlr-wri-e-gea",
+   "desc": "",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:39",
+   "regras": 5
   },
   {
    "id": "5ba8f5d1d38b",
@@ -1257,8 +1396,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "6905b5082101",
@@ -1279,8 +1418,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "b694e9ab4478",
@@ -1302,8 +1441,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "057acd54e7dd",
@@ -1324,8 +1463,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -1351,8 +1490,8 @@
    "prazo": "11/12/2026",
    "prazo_trecho": "da Conceição, cruzamento com a Rua Santa Ana, bairro Cidade de Deus, zona Leste de Manaus Período: 9 a 11 de dezembro Horário: das 21h às 5h Atendimento à população: SAC 117 – 24 horas Mais informações:",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "402670c8fe8d",
@@ -1379,8 +1518,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:38",
+   "regras": 5
   },
   {
    "id": "7c349c201356",
@@ -1405,8 +1544,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "8be69fa8b465",
@@ -1429,11 +1568,11 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
-   "id": "8fefa3079c96",
+   "id": "08acee9dcd6a",
    "titulo": "Confira a apresentação e a gravação da edição especial do Encontro do PLD",
    "orgao": "CCEE",
    "tema": "Comercialização de Energia",
@@ -1448,13 +1587,13 @@
    "palavras": [
     "PLD"
    ],
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZm9RRjZWZmFld09TeC1hemJYV3FRRVA2Ymd4V3lIMHEtSUlJV0VlVmdKdHpLUlFiWnhlNGV0V3BVdGcwTFh1czBVSU5rdnVaVHB3cVpsYUYxVGVSSTBqSlFlMnFjcGlrSlRtUmxqb05PY2M1bWxlSkE4VW4zZlJaSmJSWm1VSGNwc2k5bzlWTHh3Q09MVm0teE9zOXFtRzE3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0l1bnRwaEhKUHBROWg2ZmE4bXQxLTBtUWdGZWctMHN0anl3d3I4cFRhMjdjSUUwUlZZaUpGWXVraC1hRGUxZUJEd0RGWWV4aUQxTzBUdWctdFQ1enhYNHlDTU1xNXRBRnF1SnoxbVViaHVjVXJWdUxic3J4VHJlZS1UaWNmZGpyaFNuY0dJVE9HbWd2TjFxRVZ5SXZKdmhSTUZrOXlzN2pMb0NOVnc?oc=5",
    "desc": "Confira a apresentação e a gravação da edição especial do Encontro do PLD CCEE",
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -1476,8 +1615,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -1502,8 +1641,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:36",
+   "regras": 5
   },
   {
    "id": "3131be11b625",
@@ -1524,8 +1663,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "efe60690b943",
@@ -1550,10 +1689,10 @@
    "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
    "desc": "Cerca de 2,7 milhões de famílias beneficiárias da Tarifa Social precisam ajustar a titularidade da conta de luz ou o endereço para continuar a receber o desconto",
    "prazo": "30/04/2027",
-   "prazo_trecho": "de 2026 a 29 de janeiro de 2027, sobre o tratamento das famílias que não regularizarem o cadastro até 30 de abril. A proposta da ANEEL prevê o bloqueio temporário do benefício, com possibilidade de",
+   "prazo_trecho": "para regularizar o cadastro. O prazo de regularização, que terminaria em 31 de dezembro, foi estendido até 30 de abril de 2027 pela diretoria da Agência Nacional de Energia Elétrica (ANEEL), em reunião nesta",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "6327b99e5d26",
@@ -1579,8 +1718,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "2b2bbb6f4c43",
@@ -1605,8 +1744,8 @@
    "prazo": "02/12/2026",
    "prazo_trecho": "aprova reajuste das tarifas da Equatorial Piauí. Novos índices entram em vigor a partir desta quarta-feira (2/12). Confira os índices que entram em vigor na quarta-feira (2/12): Agência Nacional de",
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "e2ffb70a0cc9",
@@ -1627,8 +1766,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "eca0a80f26d2",
@@ -1654,8 +1793,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "65bab7d89d8e",
@@ -1676,8 +1815,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -1707,8 +1846,82 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
+  },
+  {
+   "id": "e9597fb79658",
+   "titulo": "1º Simpósio Nacional de Transformação Energética e Digital 2026 — UFF × ONS",
+   "orgao": "ONS",
+   "tema": "Operação do Sistema",
+   "data": "30/11/2026",
+   "data_estimada": false,
+   "impacto": "baixo",
+   "motivo": "Notícia; assunto fora da atuação da CEA.",
+   "tags": [
+    "baixo",
+    "energia"
+   ],
+   "palavras": [],
+   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9Scjg2WGotZEs4N1NETkFqU1ZWOW9WNnpDN1RSNEkzcFlJWEVHRm9GLXY5c2FVNzNBZldrcTlR?oc=5",
+   "desc": "1º Simpósio Nacional de Transformação Energética e Digital 2026 — UFF × ONS ONS - Operador Nacional do Sistema Elétrico",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
+   "via": "Google Notícias"
+  },
+  {
+   "id": "5bb9ec1be104",
+   "titulo": "Mulher é multada pelo Ipaam em R$ 10 milhões por queimada em área embargada pelo Ibama em Canutama",
+   "orgao": "IPAAM",
+   "tema": "Licenciamento Ambiental / AM",
+   "data": "30/11/2026",
+   "data_estimada": false,
+   "impacto": "baixo",
+   "motivo": "Fiscalização ou multa aplicada a terceiros; não altera regras para a CEA.",
+   "tags": [
+    "baixo",
+    "ambiental",
+    "seguranca"
+   ],
+   "palavras": [
+    "Auto de infração"
+   ],
+   "url": "https://www.ipaam.am.gov.br/mulher-e-multada-pelo-ipaam-em-r-10-milhoes-por-queimada-em-area-embargada-pelo-ibama-em-canutama/",
+   "desc": "Área estava embargada havia mais de um ano pelo Ibama, e penalidade foi agravada devido à emergência climática Uma mulher foi multada em mais de R$ 10 milhões pelo Instituto de Proteção Ambiental do Amazonas (Ipaam), neste domingo (29/11), por utilizar fogo ilegalmente em uma área que estava embargada havia mais de um ano pelo […] O post Mulher é multada pelo Ipaam em R$ 10 milhões por queimada em área embargada pelo Ibama em Canutama apareceu primeiro em IPAAM .",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:40",
+   "regras": 5
+  },
+  {
+   "id": "00808adcad39",
+   "titulo": "Homem descumpre decreto de proibição do fogo e é multado pelo Ipaam em R$ 3 milhões em Canutama",
+   "orgao": "IPAAM",
+   "tema": "Licenciamento Ambiental / AM",
+   "data": "28/11/2026",
+   "data_estimada": false,
+   "impacto": "baixo",
+   "motivo": "Fiscalização ou multa aplicada a terceiros; não altera regras para a CEA.",
+   "tags": [
+    "baixo",
+    "ambiental",
+    "seguranca"
+   ],
+   "palavras": [
+    "Emissões atmosféricas",
+    "Auto de infração"
+   ],
+   "url": "https://www.ipaam.am.gov.br/homem-descumpre-decreto-de-proibicao-do-fogo-e-e-multado-pelo-ipaam-em-r-3-milhoes-em-canutama/",
+   "desc": "Área foi embargada e penalidade foi multiplicada por cinco devido à prática intencional da infração durante a emergência climática Um homem foi multado em mais de R$ 3 milhões pelo Instituto de Proteção Ambiental do Amazonas (Ipaam), na sexta-feira (27/11), por realizar uma queimada ilegal em 200,15 hectares de área agropastoril no município de […] O post Homem descumpre decreto de proibição do fogo e é multado pelo Ipaam em R$ 3 milhões em Canutama apareceu primeiro em IPAAM .",
+   "prazo": "18/12/2026",
+   "prazo_trecho": "ivo, por meio do Decreto Estadual nº 54.274/2026, de 1º de junho. O autuado tem prazo de 20 dias para efetuar o pagamento da multa ou apresentar defesa administrativa, conforme previsto no Decreto Fed",
+   "prazo_estimado": true,
+   "coletado_em": "05/12/2026 13:40",
+   "regras": 5
   },
   {
    "id": "291bb89865be",
@@ -1732,8 +1945,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "4e1e317d2373",
@@ -1755,8 +1968,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "068320e1db20",
@@ -1782,8 +1995,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "317a7ec37285",
@@ -1808,8 +2021,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "6b868e9dab32",
@@ -1833,8 +2046,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "3ea694a3942b",
@@ -1855,8 +2068,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "75b85a04c33b",
@@ -1877,8 +2090,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:37",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "9703dbf9d726",
@@ -1906,8 +2119,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "35081377e2f4",
@@ -1928,8 +2141,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "via": "Google Notícias"
   },
   {
@@ -1956,8 +2169,34 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
+  },
+  {
+   "id": "7cddda31ef9c",
+   "titulo": "Ipaam mobiliza três operações na estiagem e aplica R$ 6,4 milhões em multas em sete dias",
+   "orgao": "IPAAM",
+   "tema": "Licenciamento Ambiental / AM",
+   "data": "23/11/2026",
+   "data_estimada": false,
+   "impacto": "baixo",
+   "motivo": "Fiscalização ou multa aplicada a terceiros; não altera regras para a CEA.",
+   "tags": [
+    "baixo",
+    "ambiental",
+    "seguranca"
+   ],
+   "palavras": [
+    "Autorização ambiental",
+    "Auto de infração"
+   ],
+   "url": "https://www.ipaam.am.gov.br/ipaam-mobiliza-tres-operacoes-na-estiagem-e-aplica-r-64-milhoes-em-multas-em-sete-dias/",
+   "desc": "Com apoio de satélites, drones e equipes em campo, fiscalização resultou em 32 autuações e 30 embargos O Instituto de Proteção Ambiental do Amazonas (Ipaam) aplicou R$ 6.438.882 em multas ambientais, lavrou 32 autos de infração e emitiu 30 termos de embargo, entre os dias 16 e 22 de novembro de 2026. Os resultados integram […] O post Ipaam mobiliza três operações na estiagem e aplica R$ 6,4 milhões em multas em sete dias apareceu primeiro em IPAAM .",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:40",
+   "regras": 5
   },
   {
    "id": "27cbc4357493",
@@ -1985,8 +2224,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "d6caf346d7e0",
@@ -2008,8 +2247,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:38",
+   "regras": 5
   },
   {
    "id": "06215ab6e180",
@@ -2033,8 +2272,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "b0a520b2db69",
@@ -2062,8 +2301,34 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:38",
+   "regras": 5
+  },
+  {
+   "id": "6f4213d0576a",
+   "titulo": "MME — Portaria MME nº 946/2026 — Fica divulgada, para Consulta Pública, a proposta de novo Manual de Operacionalização do Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - Luz para Todos,",
+   "orgao": "MME — Portarias",
+   "tema": "Política Energética",
+   "data": "10/11/2026",
+   "data_estimada": false,
+   "impacto": "baixo",
+   "motivo": "Consulta/audiência pública; assunto fora da atuação da CEA.",
+   "tags": [
+    "baixo",
+    "energia",
+    "consulta"
+   ],
+   "palavras": [
+    "Consulta pública"
+   ],
+   "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-946-2026.pdf",
+   "desc": "Fica divulgada, para Consulta Pública, a proposta de novo Manual de Operacionalização do Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - Luz para Todos, de que trata o parágrafo único do art. 20 do Decreto nº 11.628, de 4 de agosto de 2023.",
+   "prazo": null,
+   "prazo_trecho": null,
+   "prazo_estimado": false,
+   "coletado_em": "05/12/2026 13:39",
+   "regras": 5,
+   "tipo": "Portaria"
   },
   {
    "id": "f3755f95a77b",
@@ -2088,8 +2353,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5
   },
   {
    "id": "fa65742b86fd",
@@ -2112,8 +2377,8 @@
    "prazo": null,
    "prazo_trecho": null,
    "prazo_estimado": false,
-   "coletado_em": "05/12/2026 02:38",
-   "regras": 4,
+   "coletado_em": "05/12/2026 13:37",
+   "regras": 5,
    "tipo": "Legislação"
   }
  ]
