@@ -124,7 +124,7 @@ def mme_boletim_gas() -> dict:
         if links:
             ult = links[-1]
             out["url"] = ult["href"].removesuffix("/view")
-            out["destaque"] = f"Última edição: {limpa(ult.get_text(' '))[:120]}"
+            out["destaque"] = "Última edição: " + re.sub(r"(\.pdf)+$", "", limpa(ult.get_text(' ')), flags=re.I)[:120]
             break
     return out
 

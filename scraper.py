@@ -36,7 +36,7 @@ ARQ_PALAVRAS = RAIZ / "config" / "palavras_chave.json"
 MANAUS_TZ = timezone(timedelta(hours=-4))
 DIAS_HISTORICO = 120          # publicações mais antigas que isso saem do painel
 MAX_PUBLICACOES = 800
-REGRAS_VERSAO = 4             # suba este número ao mudar filtros/classificação: o histórico antigo é refeito
+REGRAS_VERSAO = 5             # suba este número ao mudar filtros/classificação: o histórico antigo é refeito
 IDADE_MAX_NOVA = 45           # na 1ª vez que vemos um item, ignorar se tiver mais de 45 dias
 
 HEADERS = {
@@ -186,10 +186,13 @@ def _monta_data(d: int, m: int, a: int | None, base: date) -> date | None:
     except ValueError:
         return None
     if not a and dt < base - timedelta(days=15):
+        # Sem ano e já passou: só é do ano seguinte se ficar perto (ex.: texto de dezembro
+        # citando "até 15 de janeiro"). Senão é um fato passado ("a contar de 9 de setembro").
         try:
-            dt = date(ano + 1, m, d)
+            prox = date(ano + 1, m, d)
         except ValueError:
             return None
+        return prox if (prox - base).days <= 120 else dt
     return dt
 
 
@@ -304,6 +307,9 @@ R_INSTITUCIONAL = _re(r"\bcelebra", r"\bconquista", r"\bparticipa", r"\bvisita",
                       r"\bescolas?\b", r"estudantes", r"universitarios", r"cooperacao", r"\bdialogo", r"\bcompartilha",
                       r"fortalece presenca", r"intervencao na", r"\bobras? na\b", r"apreende", r"recertifica",
                       r"monitora restabelecimento", r"encontro do pld", r"confira a apresentacao")
+# Fiscalização/multa aplicada a terceiros (queimadas, apreensões): não muda regra para a CEA
+R_FISCALIZACAO_TERCEIROS = _re(r"\bmultad[oa]s?\b", r"aplica .{0,40}multas?", r"\bqueimadas?\b", r"\bembargad",
+                               r"desmatamento", r"\bautuad[oa]s?\b", r"operac(ao|oes) .{0,40}(fiscaliza|estiagem)")
 R_RESULTADO = _re(r"resultados?", r"\bcontrata\b", r"\bnegocia\b", r"realizado", r"\bdivulga", r"retomado",
                   r"balanco", r"dados consolidados", r"\bproducao de petroleo")
 # Ato que concede algo a uma empresa específica (que não é a CEA)
@@ -371,6 +377,8 @@ def classificar(titulo: str, texto: str, prazo: dict | None, data_pub: date | No
     if R_TARIFA.search(base) and rel != "direta" and R_OUTRA_DISTRIBUIDORA.search(norm_t):
         return "baixo", "Tarifa de distribuidora de outro estado; não afeta a CEA."
 
+    if rel != "direta" and R_FISCALIZACAO_TERCEIROS.search(norm_t):
+        return "baixo", "Fiscalização ou multa aplicada a terceiros; não altera regras para a CEA."
     if R_INSTITUCIONAL.search(norm_t) and not (R_CONSULTA.search(norm_t) or R_NORMA.search(norm_t)):
         return "baixo", "Notícia institucional, sem regra nova nem prazo para a empresa."
 
@@ -996,7 +1004,7 @@ def coletar_arsepam_consultas(f: Fonte) -> tuple[list[dict], int]:
     return pubs, len(links)
 
 
-def coletor_lista_html(url: str, seletor_item: str, seletor_data: str | None = None):
+def coletor_lista_html(url: str, seletor_item: str, seletor_data: str | None = None, titulo_min_palavras: int = 0):
     """Páginas HTML simples (SEFAZ-AM, Agência Petrobras, ntag...)."""
     def coletar(f: Fonte) -> tuple[list[dict], int]:
         s = sopa(url)
@@ -1009,7 +1017,7 @@ def coletor_lista_html(url: str, seletor_item: str, seletor_data: str | None = N
             if not a or not a.get("href"):
                 continue
             link = urljoin(url, a["href"])
-            if link in vistos:
+            if link in vistos or len(a.get_text(" ").split()) < titulo_min_palavras:
                 continue
             vistos.add(link)
             data = None
@@ -1089,7 +1097,8 @@ FONTES = [
     Fonte("MME — Portarias", "Política Energética", "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias",
           coletar_mme_portarias, exige_palavra=True, ler_artigo=False, limite=20),
     Fonte("EPE", "Planejamento e Leilões", "https://www.epe.gov.br/pt/imprensa/noticias",
-          coletor_lista_html("https://www.epe.gov.br/pt/imprensa/noticias", "a[href*='/pt/imprensa/noticias/']"),
+          coletor_lista_html("https://www.epe.gov.br/pt/imprensa/noticias", "a[href*='/pt/imprensa/noticias/']",
+                             titulo_min_palavras=5),
           exige_palavra=True, limite=10),
     Fonte("ONS — Consultas", "Operação do Sistema", "https://www.ons.org.br",
           coletor_google_news('site:ons.org.br ("consulta pública" OR "procedimentos de rede" OR "audiência pública")'),
