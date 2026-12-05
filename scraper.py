@@ -229,14 +229,17 @@ def extrair_prazo(texto: str, data_pub: date | None) -> dict | None:
             continue
         dt = _monta_data(d, mth, a, base)
         if dt:
-            trecho = texto[max(0, m.start() - 110):m.end() + 40]
+            trecho = texto[max(0, m.start() - 110):m.end() + 90]
             candidatos.append((dt, trecho))
     minimo = base + timedelta(days=1) if data_pub else base
     futuros = sorted([c for c in candidatos if minimo <= c[0] <= base + timedelta(days=400)], key=lambda c: c[0])
     if futuros:
-        dt, trecho = futuros[0]
+        # prazo prorrogado/estendido: o texto cita o prazo antigo e o novo; vale o novo (o maior)
+        prorrogado = re.search(r"prorrog|estend|ganhar|ganham|novo prazo|adiad", norm)
+        dt, trecho = futuros[-1] if prorrogado else futuros[0]
         trecho = limpa(trecho)
         trecho = trecho[trecho.find(" ") + 1:] if len(trecho) > 140 else trecho
+        trecho = trecho[: trecho.rfind(" ")] if len(trecho) > 180 else trecho
         return {"data": fmt(dt), "trecho": trecho[:240], "estimado": False}
     m = PRAZO_DIAS.search(norm)
     if m and data_pub:
@@ -260,7 +263,8 @@ def extrair_prazo(texto: str, data_pub: date | None) -> dict | None:
 # ════════════════════════════════════════════════════════════════════════════
 
 T_CRITICO = [_compila(t) for t in [
-    "consulta pública", "consultas públicas", "audiência pública", "minuta de resolução", "minuta de norma",
+    "consulta pública", "consultas públicas", "audiência pública", "audiências públicas",
+    "consulta e audiência públicas", "consulta e audiência pública", "minuta de resolução", "minuta de norma",
     "proposta de resolução", "revisão tarifária", "reajuste tarifário", "prazo para contribuições",
     "recebe contribuições",
 ]]
@@ -443,7 +447,7 @@ def montar(fonte: Fonte, titulo: str, url: str, data_pub: date | None, resumo: s
         return None
     prazo = extrair_prazo(f"{titulo}. {resumo}. {texto}", data_pub)
     impacto = classificar(titulo, f"{resumo} {texto}", prazo, data_pub)
-    if fonte.nome in FEDERAIS and impacto in ("baixo", "medio") and re.search(r"\bAmazonas\b|\bManaus\b", completo):
+    if fonte.nome in FEDERAIS and impacto in ("baixo", "medio") and re.search(r"\bAmazonas\b|\bManaus\b", f"{titulo} {resumo}"):
         impacto = ORDEM[ORDEM.index(impacto) + 1]    # assunto federal que toca o Amazonas
     desc = resumo or texto[:500]
     pub = {

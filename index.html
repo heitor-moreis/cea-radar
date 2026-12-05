@@ -829,8 +829,8 @@ input:checked+.tgl-t::before{left:19px}
        </path>
       </svg>
       Alertas
-      <span class="nbadge">
-       3
+      <span class="nbadge" id="navPrazosBadge" style="display:none" title="Prazos que vencem em até 15 dias">
+       0
       </span>
      </div>
      <div class="s-section">
@@ -1017,7 +1017,7 @@ input:checked+.tgl-t::before{left:19px}
        Dashboard Regulatório
       </div>
       <div class="p-sub">
-       Monitoramento contínuo do setor energético da CEA — atualizado em 28/04/2026 às 08:00
+       Monitoramento contínuo do setor energético da CEA — atualizado em <span class="s-coleta">—</span>
       </div>
       <div class="status-bar">
        <span class="s-live">
@@ -1036,8 +1036,8 @@ input:checked+.tgl-t::before{left:19px}
         ·
        </span>
        <span>
-        <b>
-         17
+        <b id="sbFontes">
+         —
         </b>
         fontes monitoradas
        </span>
@@ -1045,8 +1045,8 @@ input:checked+.tgl-t::before{left:19px}
         ·
        </span>
        <span>
-        <b>
-         4
+        <b id="sbConsultas">
+         —
         </b>
         consultas públicas abertas
        </span>
@@ -1055,9 +1055,9 @@ input:checked+.tgl-t::before{left:19px}
        </span>
        <span>
         <b>
-         DOE-AM
+         Prazos em 15 dias:
         </b>
-        edição nº 36.112 disponível
+        <span id="sbPrazos15">—</span>
        </span>
        <button class="btn-refresh" id="btnScraping" onclick="dispararScraping()">
         <svg class="refresh-ico" fill="none" height="14" id="btnScrapingIcon" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24" width="14">
@@ -1147,11 +1147,11 @@ input:checked+.tgl-t::before{left:19px}
            Publicações por órgão
           </div>
           <div class="c-sub">
-           Últimos 30 dias · clique em uma barra para ver publicações
+           Últimos 120 dias · clique em uma barra para ver publicações
           </div>
          </div>
-         <div class="c-meta">
-          Abr/2026
+         <div class="c-meta" id="chartMesAno">
+          —
          </div>
         </div>
         <div class="c-chart">
@@ -3209,14 +3209,11 @@ async function carregarPublicacoes() {
     avisoFontes(null);
   }
 
-  renderPub("todos");
-  renderCharts();
-  atualizarKpiPublicacoes();
-  renderDbAlertas();
-  renderRelatorios();
-  renderFontes();
-  renderPrazos();
-  renderNotificacoes();
+  // Cada bloco é independente: se um falhar (ex.: gráfico sem internet), os outros aparecem.
+  [() => renderPub("todos"), renderCharts, atualizarKpiPublicacoes, renderDbAlertas, renderRelatorios,
+   renderFontes, renderPrazos, renderNotificacoes].forEach(fn => {
+    try { fn(); } catch (e) { console.warn("Falha ao montar parte do painel:", e); }
+  });
 }
 
 // Faixa de aviso no topo do painel: dados fora do ar ou fontes críticas falhando
@@ -3349,6 +3346,12 @@ function atualizarKpiPublicacoes() {
   const ativos = prazosAtivos();
   const consultas = ativos.filter(p => (p.tags || []).includes("consulta"));
   set("kpiConsultas", consultas.length);
+  set("sbConsultas", consultas.length);
+  const n15 = ativos.filter(p => p.dias <= 15).length;
+  set("sbPrazos15", n15);
+  const badge = document.getElementById("navPrazosBadge");
+  if (badge) { badge.textContent = n15; badge.style.display = n15 ? "" : "none"; }
+  set("chartMesAno", (window.RADAR && RADAR.mes_ano) || "—");
   const em15 = consultas.filter(p => p.dias <= 15).length;
   set("kpiConsultasFoot", em15 ? `${em15} com prazo em até 15 dias` : "com prazo de contribuição ativo");
   const st = (window.RADAR && RADAR.fontes_status) || {};
@@ -3357,6 +3360,7 @@ function atualizarKpiPublicacoes() {
     const ok = nomes.filter(n => st[n].ok).length;
     set("kpiFontes", `${ok}/${nomes.length}`);
     set("kpiFontesFoot", ok === nomes.length ? "todas com coleta funcionando" : `${nomes.length - ok} com falha na última coleta`);
+    set("sbFontes", nomes.length);
   } else {
     set("kpiFontes", "—");
   }
@@ -3367,13 +3371,9 @@ document.addEventListener("DOMContentLoaded", carregarPublicacoes);
 
 
 const ALERTAS=[
-  {nome:'Publicações Críticas',desc:'Dispara imediatamente quando qualquer publicação com nível de impacto Crítico é detectada.',tag:'Crítico',tagCls:'red',canal:'E-mail + Plataforma',ultima:'26/04/2026 às 13:23',ativo:true},
-  {nome:'Gás Natural — ANP',desc:'Monitora diariamente todas as novas publicações do órgão ANP relacionadas ao setor de gás natural.',tag:'ANP',tagCls:'blue',canal:'E-mail',ultima:'25/04/2026 às 13:23',ativo:true},
-  {nome:'Prazos próximos (15 dias)',desc:'Alerta diário com todas as consultas públicas e audiências cujo prazo está a 15 dias ou menos.',tag:'≤ 15 dias',tagCls:'green',canal:'Plataforma',ultima:'27/04/2026 às 13:23',ativo:true},
-  {nome:'Segurança Energética',desc:'Resumo semanal de todas as publicações que mencionam segurança energética, sistema isolado ou despacho de usinas.',tag:'Segurança Energética',tagCls:'purple',canal:'E-mail',ultima:'—',ativo:false},
-  {nome:'ARSEPAM — Cigás',desc:'Monitoramento imediato de qualquer publicação da ARSEPAM relacionada à revisão tarifária ou regulação da Cigás.',tag:'Revisão Tarifária',tagCls:'amber',canal:'E-mail + Plataforma',ultima:'17/04/2026 às 09:14',ativo:true},
-  {nome:'ARSEPAM — Novas Legislações', desc:'Monitora publicações na página de legislação da ARSEPAM com palavras-chave do setor energético.', tag:'Estadual', tagCls:'low', canal:'E-mail diário', ativo:true, ultima:'28/04/2026 08:00'},
-  {nome:'DOE-AM — Atos relevantes para CEA', desc:'Varre cada nova edição do Diário Oficial do Amazonas e filtra atos que mencionam CEA, energia, gás, tarifas, concessão ou ARSEPAM. Notificação imediata para atos críticos.', tag:'Diário Oficial', tagCls:'crit', canal:'E-mail imediato + notificação', ativo:true, ultima:'01/05/2026 06:15'},
+  {nome:'Publicações Críticas',desc:'E-mail na coleta em que uma publicação de impacto Crítico aparece pela primeira vez (consulta pública aberta, revisão tarifária, minuta com prazo ativo). Cada publicação é avisada uma vez.',tag:'Crítico',tagCls:'red',canal:'E-mail',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
+  {nome:'Prazos próximos (15 dias)',desc:'E-mail com todos os prazos reais encontrados nos textos oficiais que vencem em até 15 dias. Também aparecem no topo do Dashboard.',tag:'≤ 15 dias',tagCls:'green',canal:'E-mail + Plataforma',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
+  {nome:'Fonte essencial fora do ar',desc:'Se DOU, DOE-AM, ANEEL, ANP, MME, CCEE, Cigás ou ARSEPAM ficarem 3 coletas seguidas sem leitura, o GitHub avisa o administrador por e-mail e o Dashboard mostra uma faixa vermelha.',tag:'Saúde',tagCls:'purple',canal:'E-mail ao administrador + Plataforma',ultima:'a cada coleta',ativo:true},
 ];
 
 const FONTES=[
