@@ -653,7 +653,7 @@ input:checked+.tgl-t::before{left:19px}
        🔴 Crítico
       </strong>
       <span>
-       Consultas públicas abertas, revisões tarifárias, minutas de resolução com prazo ativo.
+       Consulta pública, regra nova ou alterada, tarifa ou leilão sobre o que a CEA faz (gás natural, geração termelétrica, mercado de energia, tributos, licenciamento, segurança) e com prazo real no texto: contribuição, adequação ou transição.
       </span>
      </div>
     </div>
@@ -665,7 +665,7 @@ input:checked+.tgl-t::before{left:19px}
        🟠 Alto
       </strong>
       <span>
-       Tomadas de subsídio, notas técnicas e resoluções que afetam diretamente operação ou contratos.
+       Regra nova ou consulta do setor da CEA sem prazo no texto: pede análise interna.
       </span>
      </div>
     </div>
@@ -677,7 +677,7 @@ input:checked+.tgl-t::before{left:19px}
        🟡 Médio
       </strong>
       <span>
-       Portarias, comunicados e decisões com impacto indireto ou de médio prazo.
+       Notícias do setor sem ação, consultas já encerradas, e consultas de outros segmentos que ainda têm prazo (ex.: revenda de combustíveis).
       </span>
      </div>
     </div>
@@ -689,7 +689,7 @@ input:checked+.tgl-t::before{left:19px}
        🟢 Baixo
       </strong>
       <span>
-       Publicações informativas, atos sem efeito imediato na CEA.
+       Notícias institucionais, atos individuais de outras empresas e assuntos fora da atuação da CEA.
       </span>
      </div>
     </div>
@@ -1209,25 +1209,25 @@ input:checked+.tgl-t::before{left:19px}
           <b>
            Crítico
           </b>
-          — consultas públicas e revisões tarifárias com prazo ativo.
+          — consulta, regra ou tarifa do setor da CEA com prazo ativo.
          </div>
          <div>
           <b>
            Alto
           </b>
-          — subsídios, notas técnicas e resoluções que afetam contratos.
+          — regra nova ou consulta do setor, sem prazo no texto.
          </div>
          <div>
           <b>
            Médio
           </b>
-          — portarias e comunicados com impacto indireto.
+          — notícias do setor ou consultas de outros segmentos.
          </div>
          <div>
           <b>
            Baixo
           </b>
-          — publicações informativas, sem efeito imediato.
+          — institucional ou fora da atuação da CEA.
          </div>
         </div>
        </div>
@@ -2078,7 +2078,7 @@ input:checked+.tgl-t::before{left:19px}
            <b>
             Triagem em duas camadas
            </b>
-           — (a) filtro rápido por palavras-chave primárias; (b) classificação por contexto: atos que alterem valores, prazos ou obrigações recebem impacto Crítico ou Alto.
+           — (a) filtro rápido por palavras-chave primárias; (b) classificação por relevância, natureza e prazo: só é Crítico o que é do setor da CEA e traz prazo real no texto.
           </div>
          </div>
          <div class="crawl-step">
@@ -2283,7 +2283,7 @@ input:checked+.tgl-t::before{left:19px}
        </div>
        <div class="crawl-body">
         <p>
-         Todo texto coletado passa pela mesma função de classificação baseada em correspondência de palavras-chave por categoria:
+         Cada publicação responde a três perguntas: é da atuação da CEA? É consulta, regra nova, tarifa ou só notícia? O texto traz um prazo real? O motivo do nível aparece ao abrir a publicação.
         </p>
         <div>
          <div class="crawl-step">
@@ -2294,7 +2294,7 @@ input:checked+.tgl-t::before{left:19px}
            <b>
             Crítico
            </b>
-           — concessão, decreto, intervenção, emergência, suspensão, cancelamento, cassação, embargo, interdição, autuação
+           — do setor da CEA + consulta, regra nova/alterada, tarifa ou leilão + prazo ativo no texto (contribuições, adequação, período de transição, vigência)
           </div>
          </div>
          <div class="crawl-step">
@@ -2305,7 +2305,7 @@ input:checked+.tgl-t::before{left:19px}
            <b>
             Alto
            </b>
-           — tarifa, reajuste, revisão tarifária, portaria, resolução, regulamentação, fiscalização, chamada pública, licitação, contrato
+           — do setor da CEA + regra nova, consulta ou tarifa sem prazo no texto (avaliar internamente); ou publicação que cita a CEA/Cigás com prazo
           </div>
          </div>
          <div class="crawl-step">
@@ -2316,7 +2316,7 @@ input:checked+.tgl-t::before{left:19px}
            <b>
             Médio
            </b>
-           — consulta pública, audiência pública, instrução normativa, edital, nota técnica, despacho, parecer
+           — notícia do setor sem ação, consulta encerrada, ou consulta/regra de outro segmento (combustíveis, upstream de petróleo) com prazo
           </div>
          </div>
          <div class="crawl-step">
@@ -2327,7 +2327,7 @@ input:checked+.tgl-t::before{left:19px}
            <b>
             Baixo
            </b>
-           — demais publicações que passaram no filtro de relevância mas não se enquadram nas categorias acima
+           — notícia institucional (eventos, prêmios, simulados), ato individual de outra empresa, tarifa de distribuidora de outro estado, assunto fora do setor
           </div>
          </div>
         </div>
@@ -3265,6 +3265,7 @@ function renderDbAlertas() {
           <span>${esc(p.data)}</span><span>·</span>
           <span>${esc(p.tema)}</span>
         </div>
+        ${p.motivo ? `<div class="a-meta" style="font-style:italic;opacity:.85">${esc(p.motivo)}</div>` : ''}
       </div>
       <span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>
     </div>`).join('');
@@ -3371,7 +3372,7 @@ document.addEventListener("DOMContentLoaded", carregarPublicacoes);
 
 
 const ALERTAS=[
-  {nome:'Publicações Críticas',desc:'E-mail na coleta em que uma publicação de impacto Crítico aparece pela primeira vez (consulta pública aberta, revisão tarifária, minuta com prazo ativo). Cada publicação é avisada uma vez.',tag:'Crítico',tagCls:'red',canal:'E-mail',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
+  {nome:'Publicações Críticas',desc:'E-mail na coleta em que uma publicação de impacto Crítico aparece pela primeira vez (consulta, regra nova ou tarifa do setor da CEA com prazo ativo). Cada publicação é avisada uma vez.',tag:'Crítico',tagCls:'red',canal:'E-mail',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
   {nome:'Prazos próximos (15 dias)',desc:'E-mail com todos os prazos reais encontrados nos textos oficiais que vencem em até 15 dias. Também aparecem no topo do Dashboard.',tag:'≤ 15 dias',tagCls:'green',canal:'E-mail + Plataforma',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
   {nome:'Fonte essencial fora do ar',desc:'Se DOU, DOE-AM, ANEEL, ANP, MME, CCEE, Cigás ou ARSEPAM ficarem 3 coletas seguidas sem leitura, o GitHub avisa o administrador por e-mail e o Dashboard mostra uma faixa vermelha.',tag:'Saúde',tagCls:'purple',canal:'E-mail ao administrador + Plataforma',ultima:'a cada coleta',ativo:true},
 ];
@@ -3523,7 +3524,7 @@ function openPubModal(idx){
     <span style="font-size:11px;color:var(--tm)">${esc(p.tema)}</span>
     ${p.prazo ? `<span class="kwd-deadline">Prazo: ${esc(p.prazo)}${p.prazo_estimado ? ' (calculado)' : ''}</span>` : ''}
     ${p.data_estimada ? '<span style="font-size:11px;color:var(--tm)">(data aproximada)</span>' : ''}`;
-  document.getElementById('pubModalDesc').textContent=(p.prazo_trecho?('Prazo no texto: “'+p.prazo_trecho+'”\n\n'):'')+(p.desc||'Consulte a fonte oficial para mais detalhes sobre esta publicação.');
+  document.getElementById('pubModalDesc').textContent=(p.motivo?('Por que '+lbl[p.impacto]+': '+p.motivo+'\n\n'):'')+(p.prazo_trecho?('Prazo no texto: “'+p.prazo_trecho+'”\n\n'):'')+(p.desc||'Consulte a fonte oficial para mais detalhes sobre esta publicação.');
   const linkEl=document.getElementById('pubModalLink');
   const urlSegura=safeUrl(p.url);
   const temUrl=urlSegura!=='';

@@ -40,7 +40,8 @@ dados = json.loads(ARQ.read_text(encoding="utf-8"))
 pubs = dados.get("publicacoes", [])
 novos_criticos = [p for p in pubs if p.get("impacto") == "critico" and not p.get("notificado")]
 prazos = sorted(
-    [p for p in pubs if p.get("prazo") and br(p["prazo"]) and 0 <= (br(p["prazo"]) - hoje).days <= 15],
+    [p for p in pubs if p.get("prazo") and br(p["prazo"]) and 0 <= (br(p["prazo"]) - hoje).days <= 15
+     and p.get("impacto") in ("critico", "alto")],  # prazo de assunto fora da CEA não gera e-mail
     key=lambda p: br(p["prazo"]),
 )
 prazos_novos = [p for p in prazos if p.get("notificado_prazo") != p["prazo"]]
@@ -58,7 +59,8 @@ def linha(p, com_prazo=False):
         extra = f" <b>— prazo {html.escape(p['prazo'])} ({dias} dia{'s' if dias != 1 else ''})</b>"
     url = p.get("url", "")
     link = f'<a href="{html.escape(url)}">{html.escape(p["titulo"])}</a>' if url.startswith("https://") else html.escape(p["titulo"])
-    return f"<li>[{html.escape(p['orgao'])}] {link}{extra}</li>"
+    motivo = f"<br><small>{html.escape(p['motivo'])}</small>" if p.get("motivo") else ""
+    return f"<li>[{html.escape(p['orgao'])}] {link}{extra}{motivo}</li>"
 
 
 partes = [f"<h2>CEA Radar — alertas de {hoje:%d/%m/%Y}</h2>"]

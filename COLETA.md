@@ -27,13 +27,21 @@
 
 O scraper só grava um prazo quando a data aparece no texto oficial ao lado de palavras como "prazo", "contribuições", "inscrições", "até", "período", "encerra", "audiência pública". Em intervalos ("07/12/2026 a 21/12/2026") vale a data final; em prorrogações vale a data nova. "Prazo de 45 dias" sem data vira prazo **calculado** (marcado assim no painel). O trecho do texto que originou o prazo aparece no painel.
 
-## Impacto (critérios do painel)
+## Impacto (critérios do painel, regras versão 4)
 
-- **Crítico**: título fala de consulta/audiência pública, minuta ou proposta de resolução, revisão ou reajuste tarifário, e o prazo está ativo (ou a publicação tem até 30 dias e não informa prazo).
-- **Alto**: tomada de subsídios, nota técnica, resolução, lei, decreto, leilão, outorga, autorização, auto de infração, multa; ou qualquer publicação com prazo ativo.
-- **Médio**: portaria, despacho, comunicado, decisão, edital, agenda regulatória.
-- **Baixo**: informativo.
-- Sobe um nível quando cita diretamente a CEA, Cigás, ARSEPAM, sistema isolado, Urucu/Coari, ou quando um órgão federal fala do Amazonas/Manaus.
+Cada publicação responde a três perguntas, e o motivo do nível é gravado no campo `motivo` (aparece no painel e no e-mail):
+
+1. **É da atuação da CEA?** Sim quando cita a CEA ou o entorno (Cigás, Urucu/Coari, sistema isolado, Amazonas Energia) ou quando bate palavras-chave das categorias Gás Natural, Energia Elétrica, Tributação, Licenciamento Ambiental ou Segurança. Revenda de combustíveis, upstream de petróleo (blocos, queima, conteúdo local, oferta permanente), biocombustíveis, GLP, transporte de passageiros e programas sociais ficam fora.
+2. **Qual a natureza?** Consulta/audiência pública, regra nova ou alterada (resolução, decreto, lei, portaria, "estabelece", "altera", "entra em vigor"), tarifa, leilão com inscrição aberta, notícia ou notícia institucional.
+3. **Tem prazo real?** Data no texto oficial (contribuições, adequação, período de transição, vigência).
+
+- **Crítico**: da atuação da CEA + consulta, regra, tarifa ou leilão + prazo ativo.
+- **Alto**: da atuação da CEA + regra, consulta ou tarifa sem prazo no texto (avaliar internamente; vale até 45 dias da publicação); ou publicação que cita a CEA/entorno com prazo ativo.
+- **Médio**: notícia do setor sem ação; consulta/regra com prazo encerrado; consulta ou regra de outro segmento que ainda tem prazo; agenda regulatória com prazo.
+- **Baixo**: notícia institucional (eventos, prêmios, simulados, visitas), ato individual de outra empresa (ex.: incentivo fiscal concedido a terceiro), tarifa de distribuidora de outro estado, assunto fora do setor.
+- O e-mail de prazos só inclui publicações Crítico ou Alto.
+
+Para ajustar: `classificar()` e as listas `R_*` em `scraper.py`. Ao mudar, suba `REGRAS_VERSAO` para o histórico ser refeito.
 
 ## O que o administrador precisa configurar (GitHub → Settings → Secrets and variables → Actions)
 
