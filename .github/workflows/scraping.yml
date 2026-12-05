@@ -1,17 +1,23 @@
-name: CEA Radar — Scraping Diário
+name: CEA Radar — Coleta
 
 on:
   schedule:
-    # Roda todo dia às 11:00 UTC = 08:00 horário de Manaus (UTC-3)
-    - cron: "0 11 * * 1-5"   # segunda a sexta
-  workflow_dispatch:           # permite rodar manualmente pelo GitHub
+    # 3 coletas por dia, todos os dias (horário de Manaus = UTC-4):
+    # 06:00, 11:00 e 17:00. O GitHub pode atrasar agendamentos; com 3 horários,
+    # um atraso ou pulo não deixa o painel um dia inteiro sem atualizar.
+    - cron: "0 10,15,21 * * *"
+  workflow_dispatch:           # rodar manualmente pelo GitHub ou pelo botão do site
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
 
 jobs:
-  scraping:
+  coleta:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 40
     permissions:
-      contents: write          # necessário para fazer commit do JSON
+      contents: write
 
     steps:
       - name: Baixar repositório
@@ -23,15 +29,33 @@ jobs:
           python-version: "3.11"
 
       - name: Instalar dependências
-        run: pip install requests beautifulsoup4
+        run: pip install -r requirements.txt
 
-      - name: Executar scraping
+      - name: Executar coleta
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
         run: python scraper.py
 
-      - name: Salvar JSON no repositório
+      - name: Enviar alertas por e-mail (se configurado)
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERTA_EMAILS: ${{ secrets.ALERTA_EMAILS }}
+          ALERTA_REMETENTE: ${{ secrets.ALERTA_REMETENTE }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python tools/alertas.py
+
+      - name: Salvar dados no repositório
         run: |
           git config user.name  "cea-radar-bot"
           git config user.email "bot@cea-radar.com"
           git add data/publicacoes.json
-          git diff --cached --quiet || git commit -m "📰 Atualização diária — $(date +'%d/%m/%Y %H:%M')"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "📰 Coleta — $(TZ=America/Manaus date +'%d/%m/%Y %H:%M')"
+          for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
+          exit 1
+
+      - name: Teste de saúde das fontes
+        # Falha (e o GitHub avisa por e-mail o dono do repositório) quando uma fonte
+        # crítica está fora há 3 coletas seguidas.
+        run: python tools/verificar_saude.py

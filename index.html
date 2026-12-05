@@ -2,6 +2,8 @@
 <html lang="pt-BR">
  <head>
   <meta charset="utf-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
   <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0" name="viewport"/>
   <title>
    CEA Radar Regulatório
@@ -344,6 +346,7 @@ input:checked+.tgl-t::before{left:19px}
 .kw-tag.ce{border-color:#fde68a}
 .kw-tag.ca{border-color:#a7f3d0}
 .kw-tag.ct{border-color:#ddd6fe}
+.kw-tag.cs{border-color:#fecaca}
 .kw-detail{display:none;background:var(--surf);border:1px solid var(--brd2);border-radius:var(--radius);padding:0;overflow:hidden;margin-top:16px;transition:background var(--transition)}
 .kw-detail.show{display:block;animation:fadeUp .2s ease}
 .kwd-head{padding:16px 20px 12px;border-bottom:1px solid var(--brd2);display:flex;justify-content:space-between;align-items:center}
@@ -602,13 +605,13 @@ input:checked+.tgl-t::before{left:19px}
       <label>
        E-mail corporativo
       </label>
-      <input id="loginEmail" placeholder="usuario@cea-termoeletrica.com.br" type="email" value="fernandomelo@cea-termoeletrica.com.br"/>
+      <input id="loginEmail" placeholder="usuario@cea-termoeletrica.com.br" type="email" autocomplete="username"/>
      </div>
      <div class="lc-field">
       <label>
        Senha
       </label>
-      <input id="loginPass" type="password" value="fernandomelo01"/>
+      <input id="loginPass" type="password" autocomplete="current-password"/>
       <div class="lc-err" id="loginErr">
        E-mail ou senha incorretos. Tente novamente.
       </div>
@@ -826,8 +829,8 @@ input:checked+.tgl-t::before{left:19px}
        </path>
       </svg>
       Alertas
-      <span class="nbadge">
-       3
+      <span class="nbadge" id="navPrazosBadge" style="display:none" title="Prazos que vencem em até 15 dias">
+       0
       </span>
      </div>
      <div class="s-section">
@@ -1014,7 +1017,7 @@ input:checked+.tgl-t::before{left:19px}
        Dashboard Regulatório
       </div>
       <div class="p-sub">
-       Monitoramento contínuo do setor energético da CEA — atualizado em 28/04/2026 às 08:00
+       Monitoramento contínuo do setor energético da CEA — atualizado em <span class="s-coleta">—</span>
       </div>
       <div class="status-bar">
        <span class="s-live">
@@ -1033,8 +1036,8 @@ input:checked+.tgl-t::before{left:19px}
         ·
        </span>
        <span>
-        <b>
-         17
+        <b id="sbFontes">
+         —
         </b>
         fontes monitoradas
        </span>
@@ -1042,8 +1045,8 @@ input:checked+.tgl-t::before{left:19px}
         ·
        </span>
        <span>
-        <b>
-         4
+        <b id="sbConsultas">
+         —
         </b>
         consultas públicas abertas
        </span>
@@ -1052,9 +1055,9 @@ input:checked+.tgl-t::before{left:19px}
        </span>
        <span>
         <b>
-         DOE-AM
+         Prazos em 15 dias:
         </b>
-        edição nº 36.112 disponível
+        <span id="sbPrazos15">—</span>
        </span>
        <button class="btn-refresh" id="btnScraping" onclick="dispararScraping()">
         <svg class="refresh-ico" fill="none" height="14" id="btnScrapingIcon" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24" width="14">
@@ -1074,7 +1077,7 @@ input:checked+.tgl-t::before{left:19px}
        <div class="kpi bl">
         <div class="kpi-top">
          <div class="kpi-label">
-          Publicações (30 dias)
+          Publicações (120 dias)
          </div>
          <div class="kpi-ico">
           📄
@@ -1112,11 +1115,11 @@ input:checked+.tgl-t::before{left:19px}
           💬
          </div>
         </div>
-        <div class="kpi-val">
-         4
+        <div class="kpi-val" id="kpiConsultas">
+         —
         </div>
-        <div class="kpi-foot">
-         2 com prazo em menos de 15 dias
+        <div class="kpi-foot" id="kpiConsultasFoot">
+         com prazo de contribuição ativo
         </div>
        </div>
        <div class="kpi am">
@@ -1128,11 +1131,11 @@ input:checked+.tgl-t::before{left:19px}
           🌐
          </div>
         </div>
-        <div class="kpi-val">
-         15
+        <div class="kpi-val" id="kpiFontes">
+         —
         </div>
-        <div class="kpi-foot">
-         10 federais · 7 estaduais/privadas
+        <div class="kpi-foot" id="kpiFontesFoot">
+         fontes com coleta funcionando
         </div>
        </div>
       </div>
@@ -1144,11 +1147,11 @@ input:checked+.tgl-t::before{left:19px}
            Publicações por órgão
           </div>
           <div class="c-sub">
-           Últimos 30 dias · clique em uma barra para ver publicações
+           Últimos 120 dias · clique em uma barra para ver publicações
           </div>
          </div>
-         <div class="c-meta">
-          Abr/2026
+         <div class="c-meta" id="chartMesAno">
+          —
          </div>
         </div>
         <div class="c-chart">
@@ -2997,10 +3000,25 @@ input:checked+.tgl-t::before{left:19px}
    </div>
   </div>
   <script>
-   const GH_TOKEN   = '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';
-const GH_OWNER   = 'heitor-moreis';
-const GH_REPO    = 'cea-radar';
-const GH_WORKFLOW = 'scraping.yml';
+   // ══ SEGURANÇA ══
+// Nenhum token, senha ou chave pode ficar neste arquivo: tudo aqui é público.
+// O botão "Atualizar dados" chama um backend (função do Cloudflare Pages em functions/api/disparar.js)
+// que guarda o token do GitHub como segredo. Deixe vazio para desativar o disparo manual.
+const SCRAPE_ENDPOINT = ''; // ex.: '/api/disparar' depois de publicar functions/api/disparar.js no Cloudflare Pages
+
+// Escapa texto antes de colocá-lo em innerHTML (títulos e textos vêm de sites externos).
+function esc(v){
+  return String(v ?? '').replace(/[&<>"'`]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','`':'&#96;'}[c]));
+}
+// Argumento seguro para atributos onclick="f(...)": string JS escapada e depois HTML-escapada.
+function jsArg(v){
+  return esc(JSON.stringify(String(v ?? '')).replace(/</g,'\u003c'));
+}
+// Só aceita links http(s); bloqueia javascript:, data: etc.
+function safeUrl(u){
+  try { const x = new URL(String(u ?? '').trim()); return (x.protocol === 'https:' || x.protocol === 'http:') ? x.href : ''; }
+  catch(e){ return ''; }
+}
 
 async function dispararScraping() {
   const btn      = document.getElementById('btnScraping');
@@ -3025,7 +3043,7 @@ async function dispararScraping() {
     : ['ANEEL — Agência Nacional de Energia Elétrica','ANP — Agência Nacional do Petróleo e Gás','CCEE — Câmara de Comercialização de Energia','ONS — Operador Nacional do Sistema Elétrico','DOE-AM — Diário Oficial do Amazonas','ARSEPAM — Legislação'];
 
   logEl.innerHTML = nomesFontes.map((n, i) =>
-    `<div class="scrape-log-item" id="scrapeLogItem${i}" style="animation-delay:${(i*0.04).toFixed(2)}s"><span class="scrape-log-check">✓</span><span>Verificando ${n}…</span></div>`
+    `<div class="scrape-log-item" id="scrapeLogItem${i}" style="animation-delay:${(i*0.04).toFixed(2)}s"><span class="scrape-log-check">✓</span><span>Verificando ${esc(n)}…</span></div>`
   ).join('');
   titleEl.textContent = 'Verificando fontes regulatórias…';
   subEl.textContent   = 'Revisando diários oficiais, portais e documentos PDF em busca de novas publicações e palavras-chave.';
@@ -3059,25 +3077,20 @@ async function dispararScraping() {
   }, 300);
 
   try {
-    const resp = await fetch(
-      `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`,
-      {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${GH_TOKEN}`,
-          'Accept': 'application/vnd.github+json',
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ ref: 'main' }),
-      }
-    );
-    if (resp.status !== 204) throw new Error(`Status ${resp.status}`);
+    if (!SCRAPE_ENDPOINT) throw new Error('Disparo manual não configurado (SCRAPE_ENDPOINT vazio).');
+    const resp = await fetch(SCRAPE_ENDPOINT, {
+      method: 'POST',
+      credentials: 'include', // cookie do Cloudflare Access identifica o usuário
+      headers: { 'Content-Type': 'application/json' },
+      body: '{}',
+    });
+    if (!resp.ok) throw new Error(`Status ${resp.status}`);
   } catch (e) {
     console.error('Erro ao disparar scraping:', e);
     apiFailed = true;
   }
 
-  const remaining = Math.max(0, MIN_MS - (Date.now() - startTs));
+  const remaining = apiFailed ? 0 : Math.max(0, MIN_MS - (Date.now() - startTs));
   await new Promise(res => setTimeout(res, remaining));
 
   clearInterval(stepTimer);
@@ -3089,7 +3102,7 @@ async function dispararScraping() {
 
   if (apiFailed) {
     titleEl.textContent = '❌ Não foi possível concluir a verificação';
-    subEl.textContent   = 'Tente novamente em instantes. Nenhum dado foi alterado.';
+    subEl.textContent   = SCRAPE_ENDPOINT ? 'Tente novamente em instantes. Nenhum dado foi alterado.' : 'O disparo manual está desativado. A coleta automática continua rodando de segunda a sexta.';
     label.textContent   = '🔄 Atualizar dados';
     btn.disabled = false;
     btn.style.opacity = '1';
@@ -3129,14 +3142,20 @@ async function dispararScraping() {
   setTimeout(() => modal.classList.remove('show'), 3000);
 }
   
-const USERS = [
-  {email:'fernandomelo@cea-termoeletrica.com.br', pass:'fernandomelo01', name:'Fernando Melo'},
-  {email:'analista@cea.com.br', pass:'password', name:'Analista Regulatório'}
-];
+// ATENÇÃO: esta tela NÃO protege o site. Tudo que roda no navegador pode ser burlado.
+// A proteção real deve vir de fora da página: Cloudflare Access (só e-mails da CEA)
+// ou Supabase Auth com RLS. Aqui só se exige um e-mail corporativo para exibir o nome.
+const DOMINIOS_PERMITIDOS = ['cea-termoeletrica.com.br'];
+function nomeDoEmail(email){
+  return email.split('@')[0].split(/[._-]+/).filter(Boolean)
+    .map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ') || 'Usuário';
+}
 function doLogin(){
   const email=document.getElementById('loginEmail').value.trim().toLowerCase();
   const pass=document.getElementById('loginPass').value;
-  const user=USERS.find(u=>u.email===email&&u.pass===pass);
+  const dominioOk=DOMINIOS_PERMITIDOS.some(d=>email.endsWith('@'+d));
+  const user=(dominioOk && pass.length>0) ? {email, name:nomeDoEmail(email)} : null;
+  document.getElementById('loginPass').value='';
   const err=document.getElementById('loginErr');
   if(user){
     err.style.display='none';
@@ -3172,45 +3191,57 @@ async function carregarPublicacoes() {
     const r = await fetch("data/publicacoes.json?v=" + Date.now());
     if (!r.ok) throw new Error("JSON não encontrado");
     const json = await r.json();
-
-    PUBLICACOES = json.publicacoes ?? json;
-    // Regenera ORGAO_PUBS com dados reais
-    window.ORGAO_PUBS = {
-      'ANEEL':   PUBLICACOES.filter(p=>p.orgao==='ANEEL'),
-      'ANP':     PUBLICACOES.filter(p=>p.orgao==='ANP'),
-      'MME':     PUBLICACOES.filter(p=>p.orgao==='MME'),
-      'CCEE':    PUBLICACOES.filter(p=>p.orgao==='CCEE'),
-      'ONS':     PUBLICACOES.filter(p=>p.orgao==='ONS'),
-      'IBAMA':   PUBLICACOES.filter(p=>p.orgao==='IBAMA'),
-      'ARSEPAM': PUBLICACOES.filter(p=>p.orgao==='ARSEPAM'),
-      'Gov. AM': [...PUBLICACOES.filter(p=>p.orgao==='DOE-AM'),...PUBLICACOES.filter(p=>p.orgao==='DOU')],
-    };
+    window.RADAR = json;
+    PUBLICACOES = (json.publicacoes ?? json).filter(p => p && p.titulo);
+    window.ORGAO_PUBS = {};
+    PUBLICACOES.forEach(p => { (ORGAO_PUBS[p.orgao] = ORGAO_PUBS[p.orgao] || []).push(p); });
     const ultimaColeta = json.ultima_coleta ?? null;
-
     if (ultimaColeta) {
       document.querySelectorAll(".s-coleta").forEach(el => el.textContent = ultimaColeta);
     }
-
+    avisoFontes(json);
     console.log(`✅ ${PUBLICACOES.length} publicações carregadas.`);
   } catch (e) {
-    console.warn("⚠️ JSON não encontrado, usando fallback.", e);
-    PUBLICACOES = [
-      {titulo:'CP 001/2026 — Critérios de despacho termelétrico no SIN',orgao:'ANEEL',tema:'Energia Elétrica',data:'24/04/2026',impacto:'critico',tags:['critico','energia'],url:'#',desc:'Fallback local.'},
-      {titulo:'Chamada Pública — Gasoduto Urucu-Coari-Manaus',orgao:'ANP',tema:'Gás Natural',data:'26/04/2026',impacto:'critico',tags:['critico','gas'],url:'#',desc:'Fallback local.'},
-      {titulo:'Tomada de Subsídios — Segurança energética AM',orgao:'MME',tema:'Política Energética',data:'23/04/2026',impacto:'alto',tags:['alto'],url:'#',desc:'Fallback local.'},
-      {titulo:'Alteração Regra RC-02 — agentes termelétricos',orgao:'CCEE',tema:'Comercialização',data:'22/04/2026',impacto:'critico',tags:['critico'],url:'#',desc:'Fallback local.'},
-      {titulo:'Consulta Pública — IN licenciamento termelétricas',orgao:'IBAMA',tema:'Meio Ambiente',data:'25/04/2026',impacto:'critico',tags:['critico'],url:'#',desc:'Fallback local.'},
-    ];
+    console.warn("⚠️ Não foi possível carregar data/publicacoes.json.", e);
+    PUBLICACOES = [];
+    window.RADAR = null;
+    window.ORGAO_PUBS = {};
+    avisoFontes(null);
   }
 
-  renderPub("todos");
-  renderCharts();
-  atualizarKpiPublicacoes();
-  renderDbAlertas();
-  renderRelatorios();
-  renderFontes();
-  renderPrazos();
-  renderNotificacoes();
+  // Cada bloco é independente: se um falhar (ex.: gráfico sem internet), os outros aparecem.
+  [() => renderPub("todos"), renderCharts, atualizarKpiPublicacoes, renderDbAlertas, renderRelatorios,
+   renderFontes, renderPrazos, renderNotificacoes].forEach(fn => {
+    try { fn(); } catch (e) { console.warn("Falha ao montar parte do painel:", e); }
+  });
+}
+
+// Faixa de aviso no topo do painel: dados fora do ar ou fontes críticas falhando
+function avisoFontes(json) {
+  let el = document.getElementById("avisoFontes");
+  const alvo = document.querySelector("#pg-db .kpi-grid");
+  if (!el && alvo) {
+    el = document.createElement("div");
+    el.id = "avisoFontes";
+    el.style.cssText = "display:none;margin:0 0 14px;padding:10px 14px;border-radius:10px;font-size:12.5px;line-height:1.45;border:1px solid #fecaca;background:#fef2f2;color:#991b1b";
+    alvo.parentNode.insertBefore(el, alvo);
+  }
+  if (!el) return;
+  if (!json) {
+    el.textContent = "Não foi possível carregar os dados da coleta. As informações abaixo podem estar desatualizadas. Avise o administrador.";
+    el.style.display = "block";
+    return;
+  }
+  const st = json.fontes_status || {};
+  const criticas = Object.entries(st).filter(([n, s]) => !s.ok && s.critica).map(([n]) => n);
+  const outras = Object.entries(st).filter(([n, s]) => !s.ok && !s.critica).map(([n]) => n);
+  if (!criticas.length && !outras.length) { el.style.display = "none"; return; }
+  el.textContent = (criticas.length
+      ? "Atenção: estas fontes importantes não foram lidas na última coleta: " + criticas.join(", ") + ". "
+      : "") + (outras.length ? "Outras fontes com falha: " + outras.join(", ") + ". " : "")
+    + "Veja detalhes em Fontes Monitoradas.";
+  el.style.display = "block";
+  if (!criticas.length) { el.style.background = "#fffbeb"; el.style.borderColor = "#fde68a"; el.style.color = "#92400e"; }
 }
 
 // Alertas recentes do dashboard — top 6 por impacto
@@ -3228,70 +3259,60 @@ function renderDbAlertas() {
     <div class="a-item">
       <div class="a-bar ${imp[p.impacto]}"></div>
       <div class="a-cnt">
-        <div class="a-title">${p.titulo}</div>
+        <div class="a-title">${esc(p.titulo)}</div>
         <div class="a-meta">
-          <span class="a-src">${p.orgao}</span>
-          <span>${p.data}</span><span>·</span>
-          <span>${p.tema}</span>
+          <span class="a-src">${esc(p.orgao)}</span>
+          <span>${esc(p.data)}</span><span>·</span>
+          <span>${esc(p.tema)}</span>
         </div>
       </div>
       <span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>
     </div>`).join('');
 }
 
-// Prazos — detecta publicações com prazo a partir da descrição
+// Prazos — só prazos reais extraídos do texto oficial pelo scraper (campo "prazo").
+// Nunca inventa prazo: sem data no texto, a publicação não entra nesta lista.
+function diasAte(br) {
+  const [d, m, a] = String(br || '').split('/').map(Number);
+  if (!d || !m || !a) return null;
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  return Math.round((new Date(a, m - 1, d) - hoje) / 86400000);
+}
+function prazosAtivos() {
+  const concluidos = prazosConcluidosIds();
+  return PUBLICACOES
+    .filter(p => p.prazo && !concluidos.has(p.id || p.titulo))
+    .map(p => ({ ...p, dias: diasAte(p.prazo) }))
+    .filter(p => p.dias !== null && p.dias >= 0)
+    .sort((a, b) => a.dias - b.dias);
+}
 function renderPrazos() {
   const listCrit = document.getElementById("deadlineList");
   const listFut  = document.getElementById("futureDeadlineList");
   if (!listCrit || !listFut) return;
 
-  const hoje = new Date();
-  hoje.setHours(0,0,0,0);
+  const todos = prazosAtivos();
+  const criticos = todos.filter(p => p.dias <= 15);
+  const futuros  = todos.filter(p => p.dias > 15);
 
-  // Filtra publicações que têm prazo mencionado na desc ou título
-  const comPrazo = PUBLICACOES
-    .filter(p => p.prazo || /prazo[:\s]+(\d{2}\/\d{2}\/\d{4})/i.test(p.desc + p.titulo))
-    .map(p => {
-      let prazoStr = p.prazo;
-      if (!prazoStr) {
-        const m = (p.desc + p.titulo).match(/prazo[:\s]+(\d{2}\/\d{2}\/\d{4})/i);
-        if (m) prazoStr = m[1];
-      }
-      const [d,mo,y] = (prazoStr||'').split('/').map(Number);
-      const prazoDate = prazoStr ? new Date(y, mo-1, d) : null;
-      const dias = prazoDate ? Math.round((prazoDate - hoje) / 86400000) : null;
-      return {...p, prazoStr, prazoDate, dias};
-    })
-    .filter(p => p.dias !== null && p.dias >= 0)
-    .sort((a,b) => a.dias - b.dias);
-
-  // Publicações sem prazo explícito — usa as críticas como prazos estimados
-  const semPrazo = PUBLICACOES
-    .filter(p => p.impacto === 'critico' && !comPrazo.find(c => c.titulo === p.titulo))
-    .slice(0, 3)
-    .map((p, i) => ({...p, prazoStr: '—', dias: 7 + i * 7}));
-
-  const todos = [...comPrazo, ...semPrazo].sort((a,b) => a.dias - b.dias);
-  const criticos = todos.filter(p => p.dias <= 20);
-  const futuros  = todos.filter(p => p.dias > 20);
-
-  const renderItem = (p, id) => `
-    <div class="d-item ${p.dias <= 14 ? 'urg' : ''}" data-id="${id}">
-      <div class="d-cnt"><div class="d-num">${p.dias}</div><div class="d-unit">dias</div></div>
-      <div class="d-info">
-        <div class="d-title">${p.titulo.substring(0,80)}</div>
-        <div class="d-meta">Prazo: ${p.prazoStr !== '—' ? p.prazoStr : 'estimado'} · ${p.orgao}</div>
+  const renderItem = (p) => `
+    <div class="d-item ${p.dias <= 7 ? 'urg' : ''}" data-id="${esc(p.id || '')}" title="${esc(p.prazo_trecho || '')}">
+      <div class="d-cnt"><div class="d-num">${esc(p.dias)}</div><div class="d-unit">${p.dias === 1 ? 'dia' : 'dias'}</div></div>
+      <div class="d-info" style="cursor:pointer" onclick="openPubModal(${PUBLICACOES.findIndex(x => x.id === p.id)})">
+        <div class="d-title">${esc(p.titulo.substring(0, 90))}</div>
+        <div class="d-meta">Prazo: ${esc(p.prazo)}${p.prazo_estimado ? ' (calculado pelo nº de dias do texto)' : ''} · ${esc(p.orgao)}</div>
+        ${p.prazo_trecho ? `<div class="d-meta" style="font-style:italic;opacity:.85">“${esc(p.prazo_trecho.substring(0, 150))}”</div>` : ''}
       </div>
-      <div class="d-arrow" onclick="askCompleteDeadline(${id},'${p.titulo.substring(0,60).replace(/'/g,"\\'")}')">→</div>
+      <div class="d-arrow" title="Marcar como concluído" onclick="askCompleteDeadline(${jsArg(p.id || p.titulo)},${jsArg(p.titulo.substring(0, 60))},${jsArg(p.prazo)})">✓</div>
     </div>`;
 
   listCrit.innerHTML = criticos.length
-    ? criticos.map((p,i) => renderItem(p, 100+i)).join('')
-    : '<div style="padding:16px;color:var(--tm);font-size:13px">Nenhum prazo crítico no momento.</div>';
+    ? criticos.map(renderItem).join('')
+    : '<div style="padding:16px;color:var(--tm);font-size:13px">Nenhum prazo vencendo nos próximos 15 dias.</div>';
 
   listFut.innerHTML = futuros.length
-    ? futuros.map((p,i) => renderItem(p, 200+i)).join('')
-    : '<div style="padding:16px;color:var(--tm);font-size:13px">Nenhum prazo futuro encontrado.</div>';
+    ? futuros.map(renderItem).join('')
+    : '<div style="padding:16px;color:var(--tm);font-size:13px">Nenhum outro prazo identificado nas publicações.</div>';
 }
 
 // Notificações do painel lateral — top 5 críticos/altos
@@ -3309,24 +3330,40 @@ function renderNotificacoes() {
       <div class="np-dot ${imp[p.impacto]}"></div>
       <div class="np-text">
         <div class="np-msg">
-          <span style="font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--navy);color:var(--cyanL);padding:1px 6px;border-radius:4px;margin-right:5px">${p.orgao}</span>
-          ${p.titulo.substring(0,90)}
+          <span style="font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--navy);color:var(--cyanL);padding:1px 6px;border-radius:4px;margin-right:5px">${esc(p.orgao)}</span>
+          ${esc(p.titulo.substring(0,90))}
         </div>
-        <div class="np-time">${p.data}</div>
+        <div class="np-time">${esc(p.data)}</div>
       </div>
     </div>`).join('');
   updatePip();
 }
 
 function atualizarKpiPublicacoes() {
-  // Atualiza o KPI de publicações críticas no dashboard
-  const criticas = PUBLICACOES.filter(p => p.impacto === "critico").length;
-  const elCrit = document.getElementById("kpiCriticas");
-  if (elCrit) elCrit.textContent = criticas;
-
-  // Atualiza total de publicações
-  const elTotal = document.getElementById("kpiPublicacoes");
-  if (elTotal) elTotal.textContent = PUBLICACOES.length;
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  set("kpiCriticas", PUBLICACOES.filter(p => p.impacto === "critico").length);
+  set("kpiPublicacoes", PUBLICACOES.length);
+  const ativos = prazosAtivos();
+  const consultas = ativos.filter(p => (p.tags || []).includes("consulta"));
+  set("kpiConsultas", consultas.length);
+  set("sbConsultas", consultas.length);
+  const n15 = ativos.filter(p => p.dias <= 15).length;
+  set("sbPrazos15", n15);
+  const badge = document.getElementById("navPrazosBadge");
+  if (badge) { badge.textContent = n15; badge.style.display = n15 ? "" : "none"; }
+  set("chartMesAno", (window.RADAR && RADAR.mes_ano) || "—");
+  const em15 = consultas.filter(p => p.dias <= 15).length;
+  set("kpiConsultasFoot", em15 ? `${em15} com prazo em até 15 dias` : "com prazo de contribuição ativo");
+  const st = (window.RADAR && RADAR.fontes_status) || {};
+  const nomes = Object.keys(st);
+  if (nomes.length) {
+    const ok = nomes.filter(n => st[n].ok).length;
+    set("kpiFontes", `${ok}/${nomes.length}`);
+    set("kpiFontesFoot", ok === nomes.length ? "todas com coleta funcionando" : `${nomes.length - ok} com falha na última coleta`);
+    set("sbFontes", nomes.length);
+  } else {
+    set("kpiFontes", "—");
+  }
 }
 
 // Inicia o carregamento assim que a página abre
@@ -3334,13 +3371,9 @@ document.addEventListener("DOMContentLoaded", carregarPublicacoes);
 
 
 const ALERTAS=[
-  {nome:'Publicações Críticas',desc:'Dispara imediatamente quando qualquer publicação com nível de impacto Crítico é detectada.',tag:'Crítico',tagCls:'red',canal:'E-mail + Plataforma',ultima:'26/04/2026 às 13:23',ativo:true},
-  {nome:'Gás Natural — ANP',desc:'Monitora diariamente todas as novas publicações do órgão ANP relacionadas ao setor de gás natural.',tag:'ANP',tagCls:'blue',canal:'E-mail',ultima:'25/04/2026 às 13:23',ativo:true},
-  {nome:'Prazos próximos (15 dias)',desc:'Alerta diário com todas as consultas públicas e audiências cujo prazo está a 15 dias ou menos.',tag:'≤ 15 dias',tagCls:'green',canal:'Plataforma',ultima:'27/04/2026 às 13:23',ativo:true},
-  {nome:'Segurança Energética',desc:'Resumo semanal de todas as publicações que mencionam segurança energética, sistema isolado ou despacho de usinas.',tag:'Segurança Energética',tagCls:'purple',canal:'E-mail',ultima:'—',ativo:false},
-  {nome:'ARSEPAM — Cigás',desc:'Monitoramento imediato de qualquer publicação da ARSEPAM relacionada à revisão tarifária ou regulação da Cigás.',tag:'Revisão Tarifária',tagCls:'amber',canal:'E-mail + Plataforma',ultima:'17/04/2026 às 09:14',ativo:true},
-  {nome:'ARSEPAM — Novas Legislações', desc:'Monitora publicações na página de legislação da ARSEPAM com palavras-chave do setor energético.', tag:'Estadual', tagCls:'low', canal:'E-mail diário', ativo:true, ultima:'28/04/2026 08:00'},
-  {nome:'DOE-AM — Atos relevantes para CEA', desc:'Varre cada nova edição do Diário Oficial do Amazonas e filtra atos que mencionam CEA, energia, gás, tarifas, concessão ou ARSEPAM. Notificação imediata para atos críticos.', tag:'Diário Oficial', tagCls:'crit', canal:'E-mail imediato + notificação', ativo:true, ultima:'01/05/2026 06:15'},
+  {nome:'Publicações Críticas',desc:'E-mail na coleta em que uma publicação de impacto Crítico aparece pela primeira vez (consulta pública aberta, revisão tarifária, minuta com prazo ativo). Cada publicação é avisada uma vez.',tag:'Crítico',tagCls:'red',canal:'E-mail',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
+  {nome:'Prazos próximos (15 dias)',desc:'E-mail com todos os prazos reais encontrados nos textos oficiais que vencem em até 15 dias. Também aparecem no topo do Dashboard.',tag:'≤ 15 dias',tagCls:'green',canal:'E-mail + Plataforma',ultima:'a cada coleta (06h, 11h, 17h)',ativo:true},
+  {nome:'Fonte essencial fora do ar',desc:'Se DOU, DOE-AM, ANEEL, ANP, MME, CCEE, Cigás ou ARSEPAM ficarem 3 coletas seguidas sem leitura, o GitHub avisa o administrador por e-mail e o Dashboard mostra uma faixa vermelha.',tag:'Saúde',tagCls:'purple',canal:'E-mail ao administrador + Plataforma',ultima:'a cada coleta',ativo:true},
 ];
 
 const FONTES=[
@@ -3371,37 +3404,6 @@ const KEYWORDS=[
   {t:'ICMS sobre gás natural',c:'ct',cat:'Tributação'},{t:'ICMS sobre energia elétrica',c:'ct',cat:'Tributação'},{t:'Tributação de gás natural',c:'ct',cat:'Tributação'},{t:'Incentivos fiscais energia',c:'ct',cat:'Tributação'},{t:'Benefício fiscal gás natural',c:'ct',cat:'Tributação'},
   {t:'Licenciamento ambiental',c:'ca',cat:'Licenciamento Ambiental'},{t:'Licença prévia',c:'ca',cat:'Licenciamento Ambiental'},{t:'Licença de instalação',c:'ca',cat:'Licenciamento Ambiental'},{t:'Licença de operação',c:'ca',cat:'Licenciamento Ambiental'},{t:'Renovação de licença ambiental',c:'ca',cat:'Licenciamento Ambiental'},{t:'EIA',c:'ca',cat:'Licenciamento Ambiental'},{t:'RIMA',c:'ca',cat:'Licenciamento Ambiental'},{t:'Autorização ambiental',c:'ca',cat:'Licenciamento Ambiental'},{t:'Condicionantes ambientais',c:'ca',cat:'Licenciamento Ambiental'},
 ];
-
-const KW_PUBS={
-  'Consulta pública':[
-    {titulo:'ANEEL — CP 001/2026: Despacho termelétrico SIN',orgao:'ANEEL',data:'24/04/2026',impacto:'critico',prazo:'09/05/2026'},
-    {titulo:'ANP — Chamada Pública: Gasoduto Urucu-Coari-Manaus',orgao:'ANP',data:'26/04/2026',impacto:'critico',prazo:'12/05/2026'},
-    {titulo:'IBAMA — CP: IN licenciamento termelétricas a gás',orgao:'IBAMA',data:'25/04/2026',impacto:'critico',prazo:'05/05/2026'},
-    {titulo:'ARSEPAM — CP: Revisão tarifária Cigás 2026',orgao:'ARSEPAM',data:'17/04/2026',impacto:'critico',prazo:'20/05/2026'},
-  ],
-  'Gasoduto':[
-    {titulo:'ANP — Chamada Pública: Capacidade escoamento Gasoduto Urucu-Coari-Manaus',orgao:'ANP',data:'26/04/2026',impacto:'critico',prazo:'12/05/2026'},
-    {titulo:'Portaria SEMIG-AM 034/2026 — Concessões no setor de gás',orgao:'DOE-AM',data:'14/04/2026',impacto:'alto',prazo:null},
-  ],
-  'Revisão tarifária':[
-    {titulo:'ARSEPAM — CP: Revisão tarifária Cigás 2026',orgao:'ARSEPAM',data:'17/04/2026',impacto:'critico',prazo:'20/05/2026'},
-    {titulo:'ANEEL — AP: Revisão tarifária Amazonas Energia 2026',orgao:'ANEEL',data:'10/04/2026',impacto:'alto',prazo:'05/06/2026'},
-  ],
-  'Revisão tarifária da Cigás':[{titulo:'ARSEPAM — Consulta Pública: Revisão tarifária Cigás 2026',orgao:'ARSEPAM',data:'17/04/2026',impacto:'critico',prazo:'20/05/2026'}],
-  'Tarifa da Cigás':[{titulo:'ARSEPAM — Consulta Pública: Revisão tarifária Cigás 2026',orgao:'ARSEPAM',data:'17/04/2026',impacto:'critico',prazo:'20/05/2026'}],
-  'Despacho termelétrico':[
-    {titulo:'ANEEL — CP 001/2026: Critérios de despacho termelétrico no SIN',orgao:'ANEEL',data:'24/04/2026',impacto:'critico',prazo:'09/05/2026'},
-    {titulo:'ANEEL — Nota Técnica: Revisão metodologia CVU termelétricas',orgao:'ANEEL',data:'21/04/2026',impacto:'critico',prazo:null},
-  ],
-  'Geração termelétrica':[
-    {titulo:'ANEEL — CP 001/2026: Critérios de despacho termelétrico SIN',orgao:'ANEEL',data:'24/04/2026',impacto:'critico',prazo:'09/05/2026'},
-    {titulo:'CCEE — Alteração Regra RC-02: agentes geradores termelétricos',orgao:'CCEE',data:'22/04/2026',impacto:'critico',prazo:null},
-    {titulo:'IBAMA — CP: IN licenciamento para termelétricas a gás',orgao:'IBAMA',data:'25/04/2026',impacto:'critico',prazo:'05/05/2026'},
-  ],
-  'Licenciamento ambiental':[{titulo:'IBAMA — CP: Nova IN licenciamento para termelétricas a gás',orgao:'IBAMA',data:'25/04/2026',impacto:'critico',prazo:'05/05/2026'}],
-  'Segurança energética':[{titulo:'MME — Tomada de Subsídios: Segurança energética sistema isolado AM',orgao:'MME',data:'23/04/2026',impacto:'alto',prazo:null}],
-  'Mercado livre de energia':[{titulo:'CCEE — Alteração Regra RC-02: agentes geradores termelétricos',orgao:'CCEE',data:'22/04/2026',impacto:'critico',prazo:null}],
-};
 
 // ══ NAVIGATION ══
 function navTo(id,el){
@@ -3449,49 +3451,40 @@ function closeImpactPopup(e){if(e.target===document.getElementById('impactPopup'
 function closeImpactPopupBtn(){document.getElementById('impactPopup').classList.remove('show');}
 
 // ══ DEADLINE COMPLETION ══
-let pendingDeadlineId=null;
-let pendingDeadlineTitle=null;
-let completedDeadlines=[];
+// Os prazos concluídos ficam salvos neste navegador (localStorage) por 30 dias.
+let pendingDeadline=null;
+const CHAVE_CONCLUIDOS='ceaRadarPrazosConcluidos';
+function lerConcluidos(){
+  try{
+    const lista=JSON.parse(localStorage.getItem(CHAVE_CONCLUIDOS)||'[]');
+    const agora=Date.now();
+    return lista.filter(d=>d && d.expira && d.expira>agora);
+  }catch(e){return [];}
+}
+function salvarConcluidos(lista){try{localStorage.setItem(CHAVE_CONCLUIDOS,JSON.stringify(lista));}catch(e){}}
+function prazosConcluidosIds(){return new Set(lerConcluidos().map(d=>d.id));}
 
-function askCompleteDeadline(id,title){
-  pendingDeadlineId=id;pendingDeadlineTitle=title;
+function askCompleteDeadline(id,title,prazo){
+  pendingDeadline={id,title,prazo};
   document.getElementById('confirmTitle').textContent='Marcar como concluído?';
   document.getElementById('confirmDesc').textContent='"'+title+'" será removido dos prazos ativos e ficará disponível na aba Prazos Concluídos por 30 dias.';
   document.getElementById('confirmModal').classList.add('show');
 }
-function closeConfirm(){document.getElementById('confirmModal').classList.remove('show');pendingDeadlineId=null;pendingDeadlineTitle=null;}
+function closeConfirm(){document.getElementById('confirmModal').classList.remove('show');pendingDeadline=null;}
 function confirmDeadline(){
-  if(!pendingDeadlineId)return;
-  const id=pendingDeadlineId;const title=pendingDeadlineTitle;
-  // remove from deadline lists
-  ['deadlineList','futureDeadlineList'].forEach(lid=>{
-    const el=document.querySelector('[data-id="'+id+'"]');
-    if(el)el.remove();
-  });
-  // add to completed
+  if(!pendingDeadline)return;
   const now=new Date();
-  const dateStr=now.toLocaleDateString('pt-BR')+' às '+now.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
-  const expiry=new Date(now.getTime()+30*24*60*60*1000).toLocaleDateString('pt-BR');
-  completedDeadlines.push({id,title,dateStr,expiry});
-  renderCompleted();
+  const usuario=(document.querySelector('.u-name')||{}).textContent||'—';
+  const lista=lerConcluidos().filter(d=>d.id!==pendingDeadline.id);
+  lista.push({
+    id:pendingDeadline.id,title:pendingDeadline.title,prazo:pendingDeadline.prazo||'—',
+    dateStr:now.toLocaleDateString('pt-BR')+' às '+now.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}),
+    usuario:usuario.trim(),expira:now.getTime()+30*24*60*60*1000
+  });
+  salvarConcluidos(lista);
   closeConfirm();
+  renderPrazos();renderCompleted();atualizarKpiPublicacoes();
 }
-function renderCompleted(){
-  const tbody=document.getElementById('completedTbody');
-  if(completedDeadlines.length===0){
-    tbody.innerHTML='<tr><td colspan="5" style="text-align:center;padding:40px;color:var(--tm);font-size:13px">Nenhum prazo concluído ainda.</td></tr>';
-    return;
-  }
-  tbody.innerHTML=completedDeadlines.map(d=>`
-    <tr>
-      <td class="td-title">${d.title}</td>
-      <td style="font-size:11.5px;color:var(--tm)">—</td>
-      <td class="td-date">${d.dateStr}</td>
-      <td style="font-size:11.5px;color:var(--navyL);font-weight:600">Fernando Melo</td>
-      <td><span class="completed-badge">${d.expiry}</span></td>
-    </tr>`).join('');
-}
-
 // ══ PUBLICATIONS TABLE ══
 function renderPub(filter){
   const tbody=document.getElementById('pubTbody');
@@ -3500,10 +3493,10 @@ function renderPub(filter){
   const filtered=filter==='todos'?PUBLICACOES:PUBLICACOES.filter(p=>p.tags.includes(filter));
   tbody.innerHTML=filtered.map((p,i)=>`
     <tr>
-      <td class="td-title">${p.titulo}</td>
-      <td class="td-src">${p.orgao}</td>
-      <td>${p.tema}</td>
-      <td class="td-date">${p.data}</td>
+      <td class="td-title">${esc(p.titulo)}</td>
+      <td class="td-src">${esc(p.orgao)}</td>
+      <td>${esc(p.tema)}</td>
+      <td class="td-date">${esc(p.data)}</td>
       <td><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span></td>
       <td class="td-act">
         <button class="row-btn" title="Ver detalhes e acessar fonte" onclick="openPubModal(${PUBLICACOES.indexOf(p)})">👁</button>
@@ -3524,15 +3517,19 @@ function openPubModal(idx){
   const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
   document.getElementById('pubModalTitle').textContent=p.titulo;
   document.getElementById('pubModalMeta').innerHTML=`
-    <span class="a-src">${p.orgao}</span>
+    <span class="a-src">${esc(p.orgao)}</span>
     <span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>
-    <span style="font-size:11px;color:var(--tm)">${p.data}</span>
-    <span style="font-size:11px;color:var(--tm)">${p.tema}</span>`;
-  document.getElementById('pubModalDesc').textContent=p.desc||'Consulte a fonte oficial para mais detalhes sobre esta publicação.';
+    <span style="font-size:11px;color:var(--tm)">${esc(p.data)}</span>
+    <span style="font-size:11px;color:var(--tm)">${esc(p.tema)}</span>
+    ${p.prazo ? `<span class="kwd-deadline">Prazo: ${esc(p.prazo)}${p.prazo_estimado ? ' (calculado)' : ''}</span>` : ''}
+    ${p.data_estimada ? '<span style="font-size:11px;color:var(--tm)">(data aproximada)</span>' : ''}`;
+  document.getElementById('pubModalDesc').textContent=(p.prazo_trecho?('Prazo no texto: “'+p.prazo_trecho+'”\n\n'):'')+(p.desc||'Consulte a fonte oficial para mais detalhes sobre esta publicação.');
   const linkEl=document.getElementById('pubModalLink');
-  const temUrl=p.url && p.url.trim()!=='' && p.url.trim()!=='#';
+  const urlSegura=safeUrl(p.url);
+  const temUrl=urlSegura!=='';
   if(temUrl){
-    linkEl.href=p.url;
+    linkEl.href=urlSegura;
+    linkEl.rel='noopener noreferrer';
     linkEl.target='_blank';
     linkEl.rel='noopener';
     linkEl.classList.remove('disabled');
@@ -3555,7 +3552,7 @@ function closePubModalBtn(){document.getElementById('pubModal').classList.remove
   const cont=document.getElementById('alertasList');
   ALERTAS.forEach(a=>{
     const d=document.createElement('div');d.className='alerta-card';
-    d.innerHTML=`<div class="alerta-row"><div class="alerta-left"><div class="alerta-name">🔔 ${a.nome}</div><div class="alerta-desc">${a.desc}</div></div><div class="alerta-actions"><span class="tag ${a.tagCls}">${a.tag}</span><span style="font-size:11px;color:var(--tm);white-space:nowrap">${a.canal}</span><label class="tgl"><input type="checkbox" ${a.ativo?'checked':''}/><div class="tgl-t"></div></label><button class="row-btn" title="Editar">✏</button></div></div><div style="padding:0 20px 12px;font-size:11px;color:var(--tm)">Última ativação: <b style="color:var(--th)">${a.ultima}</b></div>`;
+    d.innerHTML=`<div class="alerta-row"><div class="alerta-left"><div class="alerta-name">🔔 ${esc(a.nome)}</div><div class="alerta-desc">${esc(a.desc)}</div></div><div class="alerta-actions"><span class="tag ${a.tagCls}">${esc(a.tag)}</span><span style="font-size:11px;color:var(--tm);white-space:nowrap">${esc(a.canal)}</span><label class="tgl"><input type="checkbox" ${a.ativo?'checked':''}/><div class="tgl-t"></div></label><button class="row-btn" title="Editar">✏</button></div></div><div style="padding:0 20px 12px;font-size:11px;color:var(--tm)">Última ativação: <b style="color:var(--th)">${esc(a.ultima)}</b></div>`;
     cont.appendChild(d);
   });
 })();
@@ -3573,10 +3570,10 @@ function closePubModalBtn(){document.getElementById('pubModal').classList.remove
     if (!el) return;
     el.innerHTML = fontes.map(f => `
       <div class="fnt-row">
-        <div class="fnt-ico ${f.tipo}">🏛️</div>
+        <div class="fnt-ico ${esc(f.tipo)}">🏛️</div>
         <div class="fnt-info">
-          <div class="fnt-nome">${f.nome}</div>
-          <div class="fnt-url">${f.cat} · Frequência ${f.freq}</div>
+          <div class="fnt-nome">${esc(f.nome)}</div>
+          <div class="fnt-url">${esc(f.cat)} · Frequência ${esc(f.freq)}</div>
         </div>
         <div class="fnt-status">
           <span class="fnt-last">Ativa</span>
@@ -3587,14 +3584,17 @@ function closePubModalBtn(){document.getElementById('pubModal').classList.remove
   });
 })();
 // ══ KEYWORDS ══
-(function(){
+// A lista oficial vem de config/palavras_chave.json — a mesma que o scraper usa.
+function montarNuvemPalavras(){
   const cloud=document.getElementById('kwCloud');
+  if(!cloud)return;
+  cloud.innerHTML='';
   KEYWORDS.forEach(kw=>{
     const el=document.createElement('div');
-    el.className=`kw-tag ${kw.c}`;
+    el.className=`kw-tag ${esc(kw.c)}`;
     el.innerHTML=kw.custom
-      ? `${kw.t}<span class="kw-remove" onclick="removeKeyword(event,'${kw.t}',this.parentElement)">✕</span>`
-      : kw.t;
+      ? `${esc(kw.t)}<span class="kw-remove" onclick="removeKeyword(event,${jsArg(kw.t)},this.parentElement)">✕</span>`
+      : esc(kw.t);
     el.onclick=(e)=>{
       if(e.target.classList.contains('kw-remove'))return;
       showKwDetail(kw.t,el);
@@ -3602,16 +3602,25 @@ function closePubModalBtn(){document.getElementById('pubModal').classList.remove
     cloud.appendChild(el);
   });
   renderKwCats();
-})();
+}
+montarNuvemPalavras();
+fetch('config/palavras_chave.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(cfg=>{
+  if(!cfg||!Array.isArray(cfg.palavras))return;
+  const cats=cfg.categorias||{};
+  KEYWORDS.length=0;
+  cfg.palavras.forEach(p=>KEYWORDS.push({t:p.t,c:cats[p.cat]||'cq',cat:p.cat}));
+  montarNuvemPalavras();
+}).catch(()=>{});
 
 function showKwDetail(term,el){
   document.querySelectorAll('.kw-tag').forEach(k=>k.classList.remove('sel'));el.classList.add('sel');
   document.getElementById('kwDetailTitle').textContent=term;
   const termLower = term.toLowerCase();
   const pubs = PUBLICACOES.filter(p =>
+    (p.palavras || []).includes(term) ||
     p.titulo.toLowerCase().includes(termLower) ||
     p.tema.toLowerCase().includes(termLower) ||
-    p.desc.toLowerCase().includes(termLower) ||
+    (p.desc || '').toLowerCase().includes(termLower) ||
     (p.tags && p.tags.some(t => t.toLowerCase().includes(termLower)))
   );
   const crit=pubs.filter(p=>p.impacto==='critico').length;
@@ -3621,7 +3630,7 @@ function showKwDetail(term,el){
   if(pubs.length===0){pubsEl.innerHTML='<div class="kwd-no-pub">Nenhuma publicação recente para esta palavra-chave.</div>';}
   else{
     const imp={critico:'crit',alto:'alto',medio:'med',baixo:'low'};const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
-    pubsEl.innerHTML=pubs.map(p=>`<div class="kwd-pub-item"><div><div class="kwd-pub-title">${p.titulo}</div><div class="kwd-pub-meta"><span class="a-src">${p.orgao}</span><span>${p.data}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>${p.prazo?`<span class="kwd-deadline">Prazo: ${p.prazo}</span>`:''}</div></div></div>`).join('');
+    pubsEl.innerHTML=pubs.map(p=>`<div class="kwd-pub-item"><div><div class="kwd-pub-title">${esc(p.titulo)}</div><div class="kwd-pub-meta"><span class="a-src">${esc(p.orgao)}</span><span>${esc(p.data)}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>${p.prazo?`<span class="kwd-deadline">Prazo: ${esc(p.prazo)}</span>`:''}</div></div></div>`).join('');
   }
   document.getElementById('kwDetail').classList.add('show');
 }
@@ -3637,15 +3646,15 @@ function addKeyword(){
     setTimeout(()=>input.style.borderColor='',1500);
     return;
   }
-  const catMap={'cq':'Consultas e Audiências','cg':'Gás Natural','ce':'Energia Elétrica','ca':'Licenciamento Ambiental','ct':'Tributação'};
+  const catMap={'cq':'Consultas e Audiências','cg':'Gás Natural','ce':'Energia Elétrica','ca':'Licenciamento Ambiental','ct':'Tributação','cs':'Segurança'};
   const kw={t:term, c:sel.value, cat:catMap[sel.value], custom:true};
   KEYWORDS.push(kw);
 
   // adiciona tag na nuvem
   const cloud=document.getElementById('kwCloud');
   const el=document.createElement('div');
-  el.className=`kw-tag ${kw.c}`;
-  el.innerHTML=`${kw.t}<span class="kw-remove" onclick="removeKeyword(event,'${kw.t}',this.parentElement)">✕</span>`;
+  el.className=`kw-tag ${esc(kw.c)}`;
+  el.innerHTML=`${esc(kw.t)}<span class="kw-remove" onclick="removeKeyword(event,${jsArg(kw.t)},this.parentElement)">✕</span>`;
   el.onclick=(e)=>{if(!e.target.classList.contains('kw-remove'))showKwDetail(kw.t,el);};
   cloud.appendChild(el);
 
@@ -3674,7 +3683,7 @@ function renderKwCats(){
   Object.entries(cats).forEach(([name,count])=>{
     const d=document.createElement('div');
     d.style.cssText='display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--brd2)';
-    d.innerHTML=`<span style="font-size:12.5px;font-weight:500;color:var(--th)">${name}</span><span style="font-size:11px;font-weight:700;color:var(--tm)">${count} termos</span>`;
+    d.innerHTML=`<span style="font-size:12.5px;font-weight:500;color:var(--th)">${esc(name)}</span><span style="font-size:11px;font-weight:700;color:var(--tm)">${esc(count)} termos</span>`;
     catsEl.appendChild(d);
   });
 }
@@ -3691,7 +3700,7 @@ function renderRelatorios() {
   const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
   set('relTotalPubs', total);
   set('relCriticas',  criticas);
-  set('relFontes',    FONTES ? FONTES.length : 18);
+  set('relFontes',    (window.RADAR && RADAR.fontes) || Object.keys((window.RADAR && RADAR.fontes_status) || {}).length || '—');
   set('rsCrit',  criticas);
   set('rsAlto',  altas);
   set('rsMed',   medias);
@@ -3725,11 +3734,11 @@ function renderRelatorios() {
   if (toEl) {
     toEl.innerHTML = top5.map(([org, cnt]) => `
       <div class="rel-bar-row" style="margin-bottom:6px">
-        <span class="rel-bar-lbl" style="width:70px;font-size:10.5px">${org}</span>
+        <span class="rel-bar-lbl" style="width:70px;font-size:10.5px">${esc(org)}</span>
         <div class="rel-bar-track">
           <div class="rel-bar-fill crit" style="width:${Math.round(cnt/maxV*100)}%;background:var(--navyL)"></div>
         </div>
-        <span class="rel-bar-num">${cnt}</span>
+        <span class="rel-bar-num">${esc(cnt)}</span>
       </div>`).join('');
   }
 
@@ -3743,8 +3752,8 @@ function renderRelatorios() {
 
     ins.innerHTML = [
       `<div class="rel-insight">📌 <b>${total} publicações</b> foram coletadas no período. ${criticas > 0 ? `<b>${criticas} delas são críticas</b> e requerem atenção imediata da equipe regulatória.` : 'Nenhuma publicação crítica identificada no período.'}</div>`,
-      orgMaisCritico ? `<div class="rel-insight">⚠️ O órgão com mais publicações críticas é <b>${orgMaisCritico[0]}</b> (${orgMaisCritico[1]} publicações críticas). Recomenda-se acompanhamento prioritário.</div>` : '',
-      `<div class="rel-insight">🌐 O sistema monitorou <b>${FONTES ? FONTES.length : 18} fontes</b> neste ciclo, incluindo diários oficiais federais e estaduais, agências reguladoras, empresas do setor e órgãos municipais.</div>`,
+      orgMaisCritico ? `<div class="rel-insight">⚠️ O órgão com mais publicações críticas é <b>${esc(orgMaisCritico[0])}</b> (${esc(orgMaisCritico[1])} publicações críticas). Recomenda-se acompanhamento prioritário.</div>` : '',
+      `<div class="rel-insight">🌐 O sistema monitorou <b>${esc((window.RADAR && RADAR.fontes) || '—')} fontes</b> neste ciclo (${esc((window.RADAR && RADAR.fontes_ok) ?? '—')} lidas com sucesso na última coleta), incluindo diários oficiais federais e estaduais, agências reguladoras, empresas do setor e órgãos municipais.</div>`,
     ].join('');
   }
 
@@ -3753,63 +3762,45 @@ function renderRelatorios() {
   if (logTotal) logTotal.textContent = total;
 }
 
-// ── PRAZOS CONCLUÍDOS — atualiza contadores ──────────────────────────────────
+// ── PRAZOS CONCLUÍDOS — salvos neste navegador por 30 dias ──────────────────
 function renderCompleted() {
   const tbody = document.getElementById('completedTbody');
   if (!tbody) return;
-
-  // Atualiza KPIs de prazos concluídos
-  const total = completedDeadlines.length;
+  const lista = lerConcluidos();
   const setV  = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-  setV('prcTotal', total);
-  setV('prcMes',   completedDeadlines.filter(d => {
-    if (!d.dateStr) return false;
-    const mes = new Date().getMonth();
-    return true; // simplificado — conta todos como "este mês"
-  }).length);
+  const agora = new Date();
+  setV('prcTotal', lista.length);
+  setV('prcMes', lista.filter(d => { const x = new Date(d.expira - 30*86400000); return x.getMonth() === agora.getMonth() && x.getFullYear() === agora.getFullYear(); }).length);
+  setV('prcExp', lista.filter(d => (d.expira - agora.getTime()) / 86400000 <= 7).length);
 
-  // Prazos expirando em 7 dias
-  const hoje7 = new Date();
-  hoje7.setDate(hoje7.getDate() + 7);
-  const expSoon = completedDeadlines.filter(d => {
-    if (!d.expiry) return false;
-    const [dd, mm, yy] = d.expiry.split('/').map(Number);
-    return new Date(yy, mm-1, dd) <= hoje7;
-  }).length;
-  setV('prcExp', expSoon);
-
-  if (total === 0) {
+  if (!lista.length) {
     tbody.innerHTML = `
       <tr><td colspan="6">
         <div class="prc-empty">
           <div class="prc-empty-ico">✅</div>
           <div class="prc-empty-title">Nenhum prazo concluído ainda</div>
-          <div class="prc-empty-sub">Clique na seta → nos prazos do dashboard para marcar como concluído. Eles aparecerão aqui e ficarão disponíveis por 30 dias.</div>
+          <div class="prc-empty-sub">Clique no ✓ ao lado de um prazo do dashboard para marcar como concluído. Ele aparece aqui e fica disponível por 30 dias.</div>
         </div>
       </td></tr>`;
     return;
   }
-
-  tbody.innerHTML = completedDeadlines.map(d => {
-    const [dd, mm, yy] = (d.expiry||'').split('/').map(Number);
-    const expDate = d.expiry ? new Date(yy, mm-1, dd) : null;
-    const hoje    = new Date();
-    const expSoon = expDate && (expDate - hoje) / 86400000 <= 7;
+  tbody.innerHTML = lista.map(d => {
+    const expSoon = (d.expira - agora.getTime()) / 86400000 <= 7;
     return `
       <tr>
-        <td class="td-title">${d.title}</td>
-        <td class="td-src">${d.orgao || '—'}</td>
-        <td class="td-date">${d.dateStr}</td>
-        <td style="font-size:11.5px;color:var(--navyL);font-weight:600">${d.user || 'Fernando Melo'}</td>
-        <td><span class="${expSoon ? 'prc-exp-warn' : 'completed-badge'}">${d.expiry || '—'}</span></td>
-        <td class="td-act"><button class="row-btn" title="Remover do histórico" onclick="removerConcluido('${d.id}')">🗑</button></td>
+        <td class="td-title">${esc(d.title)}</td>
+        <td class="td-src">Prazo ${esc(d.prazo || '—')}</td>
+        <td class="td-date">${esc(d.dateStr)}</td>
+        <td style="font-size:11.5px;color:var(--navyL);font-weight:600">${esc(d.usuario || '—')}</td>
+        <td><span class="${expSoon ? 'prc-exp-warn' : 'completed-badge'}">${esc(new Date(d.expira).toLocaleDateString('pt-BR'))}</span></td>
+        <td class="td-act"><button class="row-btn" title="Voltar para prazos ativos" onclick="removerConcluido(${jsArg(d.id)})">↩</button></td>
       </tr>`;
   }).join('');
 }
 
 function removerConcluido(id) {
-  completedDeadlines = completedDeadlines.filter(d => String(d.id) !== String(id));
-  renderCompleted();
+  salvarConcluidos(lerConcluidos().filter(d => String(d.id) !== String(id)));
+  renderCompleted(); renderPrazos(); atualizarKpiPublicacoes();
 }
 
 // ── FONTES MONITORADAS — renderiza grupos de fontes ─────────────────────────
@@ -3819,48 +3810,44 @@ function renderFontes() {
     const coletaEl = document.querySelector('.s-coleta');
     ultima.textContent = coletaEl ? coletaEl.textContent : '—';
   }
-
-  const grupos = {
-    fntFederais: [
-      { nome:'ANEEL — Agência Nacional de Energia Elétrica', url:'https://www.gov.br/aneel', ico:'⚡', tipo:'fed' },
-      { nome:'ANP — Agência Nacional do Petróleo e Gás',     url:'https://www.gov.br/anp',   ico:'🛢️', tipo:'fed' },
-      { nome:'ANA — Agência Nacional de Águas',              url:'https://www.gov.br/ana',   ico:'💧', tipo:'fed' },
-      { nome:'CCEE — Câmara de Comercialização de Energia',  url:'https://www.ccee.org.br',  ico:'🔌', tipo:'fed' },
-      { nome:'ONS — Operador Nacional do Sistema Elétrico',  url:'https://www.ons.org.br',   ico:'🏗️', tipo:'fed' },
-    ],
-    fntSetor: [
-      { nome:'Petrobras',                                    url:'https://petrobras.com.br',              ico:'🏭', tipo:'set' },
-      { nome:'TAG — Transportadora Associada de Gás',        url:'https://www.tag.com.br',                ico:'🔧', tipo:'set' },
-      { nome:'AmE — Amazonas Energia',                       url:'https://www.amazonasenergia.com',       ico:'⚡', tipo:'set' },
-      { nome:'Cigás — Companhia de Gás do Amazonas',         url:'https://www.cigas-am.com.br',           ico:'🔥', tipo:'set' },
-    ],
-    fntEstadual: [
-      { nome:'ARSEPAM',                                      url:'https://www.arsepam.am.gov.br',         ico:'🏛️', tipo:'est' },
-      { nome:'SEMIG-AM — Secretaria de Energia e Mineração', url:'https://www.semig.am.gov.br',           ico:'⛏️', tipo:'est' },
-      { nome:'SEFAZ-AM — Secretaria da Fazenda do AM',       url:'https://www.sefaz.am.gov.br',           ico:'💰', tipo:'est' },
-      { nome:'Seinfra-AM — Secretaria de Infraestrutura',    url:'https://www.seinfra.am.gov.br',         ico:'🏗️', tipo:'est' },
-      { nome:'Prefeitura de Manaus',                         url:'https://www.manaus.am.gov.br',           ico:'🏙️', tipo:'mun' },
-      { nome:'IMMU — Instituto Municipal de Mobilidade',     url:'https://immu.manaus.am.gov.br',          ico:'🚌', tipo:'mun' },
-      { nome:'Implurb — Instituto de Planejamento Urbano',   url:'https://implurb.manaus.am.gov.br',       ico:'🗺️', tipo:'mun' },
-    ],
+  const st = (window.RADAR && RADAR.fontes_status) || {};
+  const grupo = nome => {
+    if (/^(DOU|DOE-AM)/.test(nome)) return 'fntFederais';
+    if (/^(ANEEL|ANP|MME|IBAMA|ANA|CCEE|ONS)/.test(nome)) return 'fntFederais';
+    if (/^(Petrobras|TAG|AmE|Cigás)/.test(nome)) return 'fntSetor';
+    return 'fntEstadual';
   };
+  const icone = nome => ({DOU:'📰','DOE-AM':'📰',ANEEL:'⚡',ANP:'🛢️',MME:'🏛️',IBAMA:'🌳',ANA:'💧',CCEE:'🔌',ONS:'🏗️',
+    Petrobras:'🏭',TAG:'🔧',AmE:'⚡','Cigás':'🔥',ARSEPAM:'🏛️',SEMIG:'⛏️','SEFAZ-AM':'💰','Seinfra-AM':'🏗️',
+    'Prefeitura Manaus':'🏙️'})[nome.split(' — ')[0]] || '🌐';
+  const grupos = {fntFederais: [], fntSetor: [], fntEstadual: []};
+  Object.entries(st).forEach(([nome, s]) => grupos[grupo(nome)].push([nome, s]));
 
   Object.entries(grupos).forEach(([id, fontes]) => {
     const el = document.getElementById(id);
     if (!el) return;
-    el.innerHTML = fontes.map(f => `
-      <div class="fnt-row">
-        <div class="fnt-ico ${f.tipo}">${f.ico}</div>
+    if (!fontes.length) {
+      el.innerHTML = '<div style="padding:14px;color:var(--tm);font-size:12.5px">Estado das fontes indisponível (aguardando a próxima coleta).</div>';
+      return;
+    }
+    el.innerHTML = fontes.map(([nome, s]) => {
+      const detalhe = s.ok
+        ? `${s.relevantes} relevantes de ${s.itens_lidos} lidos${s.via ? ' · via ' + s.via : ''}`
+        : `Falha: ${s.erro || 'sem resposta'}`;
+      const ultimaOk = s.ok ? 'OK' : (s.ultima_ok ? 'Último sucesso ' + s.ultima_ok : 'Sem sucesso registrado');
+      return `
+      <div class="fnt-row" title="${esc(detalhe)}">
+        <div class="fnt-ico">${esc(icone(nome))}</div>
         <div class="fnt-info">
-          <div class="fnt-nome">${f.nome}</div>
-          <div class="fnt-url">${f.url}</div>
+          <div class="fnt-nome">${esc(nome)}${s.critica ? ' <span style="font-size:10px;color:var(--tm)">(essencial)</span>' : ''}</div>
+          <div class="fnt-url" style="${s.ok ? '' : 'color:#b91c1c'}">${esc(detalhe.substring(0, 160))}</div>
         </div>
         <div class="fnt-status">
-          <span class="fnt-last">Hoje 08:00</span>
-          <div class="fnt-dot ok"></div>
-          <label class="tgl"><input type="checkbox" checked/><div class="tgl-t"></div></label>
+          <span class="fnt-last">${esc(ultimaOk)}</span>
+          <div class="fnt-dot ${s.ok ? 'ok' : 'err'}" style="${s.ok ? '' : 'background:#dc2626'}"></div>
         </div>
-      </div>`).join('');
+      </div>`;
+    }).join('');
   });
 }
 
@@ -3876,7 +3863,7 @@ function globalSearch(val){
 function renderPubData(data){
   const tbody=document.getElementById('pubTbody');
   const imp={critico:'crit',alto:'alto',medio:'med',baixo:'low'};const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
-  tbody.innerHTML=data.map(p=>`<tr><td class="td-title">${p.titulo}</td><td class="td-src">${p.orgao}</td><td>${p.tema}</td><td class="td-date">${p.data}</td><td><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span></td><td class="td-act"><button class="row-btn" onclick="openPubModal(${PUBLICACOES.indexOf(p)})">👁</button><button class="row-btn">⬇</button></td></tr>`).join('');
+  tbody.innerHTML=data.map(p=>`<tr><td class="td-title">${esc(p.titulo)}</td><td class="td-src">${esc(p.orgao)}</td><td>${esc(p.tema)}</td><td class="td-date">${esc(p.data)}</td><td><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span></td><td class="td-act"><button class="row-btn" onclick="openPubModal(${PUBLICACOES.indexOf(p)})">👁</button><button class="row-btn">⬇</button></td></tr>`).join('');
 }
 
 // ══ CHARTS ══
@@ -3956,12 +3943,12 @@ function popularOrgaoDropdown() {
   const orgaos = Object.entries(contagem).sort((a, b) => b[1] - a[1]);
 
   lista.innerHTML = orgaos.map(([orgao, cnt]) => `
-    <div class="orgao-dd-item" onclick="toggleOrgao('${orgao.replace(/'/g,"\\'")}',this)">
-      <input type="checkbox" id="chk_${orgao.replace(/\s/g,'_')}"
+    <div class="orgao-dd-item" onclick="toggleOrgao(${jsArg(orgao)},this)">
+      <input type="checkbox" id="chk_${esc(orgao.replace(/\W/g,'_'))}"
         ${orgaosSelecionados.has(orgao) ? 'checked' : ''}
-        onclick="event.stopPropagation();toggleOrgao('${orgao.replace(/'/g,"\\'")}',this.closest('.orgao-dd-item'))"/>
-      <label for="chk_${orgao.replace(/\s/g,'_')}">${orgao}</label>
-      <span class="orgao-dd-count">${cnt}</span>
+        onclick="event.stopPropagation();toggleOrgao(${jsArg(orgao)},this.closest('.orgao-dd-item'))"/>
+      <label for="chk_${esc(orgao.replace(/\W/g,'_'))}">${esc(orgao)}</label>
+      <span class="orgao-dd-count">${esc(cnt)}</span>
     </div>`).join('');
 }
 
@@ -4061,7 +4048,7 @@ function showBarPopup(evt,orgao){
   const imp={critico:'crit',alto:'alto',medio:'med',baixo:'low'};const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
   if(pubs.length===0){list.innerHTML='<div style="padding:20px;text-align:center;color:var(--tm);font-size:12px">Sem publicações detalhadas para este órgão.</div>';}
   else{
-    list.innerHTML=pubs.map(p=>`<div class="bp-item" onclick="openPubModal(${PUBLICACOES.indexOf(p)});closeBarPopup()"><div class="bp-item-title">${p.titulo}</div><div class="bp-item-meta"><span class="a-src">${p.orgao}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span><span>${p.data}</span></div></div>`).join('');
+    list.innerHTML=pubs.map(p=>`<div class="bp-item" onclick="openPubModal(${PUBLICACOES.indexOf(p)});closeBarPopup()"><div class="bp-item-title">${esc(p.titulo)}</div><div class="bp-item-meta"><span class="a-src">${esc(p.orgao)}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span><span>${esc(p.data)}</span></div></div>`).join('');
   }
   // position near click
   const chart=document.getElementById('barChart').getBoundingClientRect();

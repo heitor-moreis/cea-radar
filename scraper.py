@@ -1,736 +1,1037 @@
+"""
+CEA Radar — coleta diária de publicações regulatórias.
+
+O que este script faz:
+1. Visita cada fonte (feeds RSS, APIs dos portais e páginas HTML).
+2. Guarda só o que é relevante para a CEA, segundo config/palavras_chave.json.
+3. Grava a DATA REAL de cada publicação (não a data da coleta).
+4. Procura PRAZOS reais no texto ("até 11/12", "encerrando-se em 17/01/2027"...).
+5. Classifica o impacto pelos critérios do painel (Crítico, Alto, Médio, Baixo).
+6. Junta com o histórico anterior (data/publicacoes.json), sem duplicar.
+7. Registra o estado de cada fonte (ok/falha, itens, erro) para o painel e o teste de saúde.
+"""
+from __future__ import annotations
+
+import hashlib
+import io
 import json
+import os
 import re
 import time
-from datetime import datetime, timezone, timedelta
+import unicodedata
+import xml.etree.ElementTree as ET
+import zipfile
+from datetime import date, datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import quote, urljoin
 
 import requests
 from bs4 import BeautifulSoup
 
-# ── Headers para simular navegador real ─────────────────────────────────────
+RAIZ = Path(__file__).resolve().parent
+ARQ_SAIDA = RAIZ / "data" / "publicacoes.json"
+ARQ_PALAVRAS = RAIZ / "config" / "palavras_chave.json"
+
+MANAUS_TZ = timezone(timedelta(hours=-4))
+DIAS_HISTORICO = 120          # publicações mais antigas que isso saem do painel
+MAX_PUBLICACOES = 800
+REGRAS_VERSAO = 3             # suba este número ao mudar filtros/classificação: o histórico antigo é refeito
+IDADE_MAX_NOVA = 45           # na 1ª vez que vemos um item, ignorar se tiver mais de 45 dias
+
 HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
     ),
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7",
     "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8",
-    "Referer": "https://www.google.com",
 }
 
-# ── Fuso horário de Manaus ───────────────────────────────────────────────────
-MANAUS_TZ = timezone(timedelta(hours=-4))
+SESSAO = requests.Session()
+SESSAO.headers.update(HEADERS)
 
-def agora_manaus():
+
+def agora() -> datetime:
     return datetime.now(tz=MANAUS_TZ)
 
-def hoje() -> str:
-    return agora_manaus().strftime("%d/%m/%Y")
 
-def hoje_mes_ano() -> str:
-    meses = ["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"]
-    now = agora_manaus()
-    return f"{meses[now.month-1]}/{now.year}"
+def hoje() -> date:
+    return agora().date()
 
-# ── Classificação de impacto ─────────────────────────────────────────────────
-KW_CRITICO = [
-    "concessão", "decreto", "intervenção", "emergência", "suspensão",
-    "cancelamento", "cassação", "embargo", "interdição", "autuação",
-    "revogação", "penalidade", "multa", "infração",
-]
-KW_ALTO = [
-    "tarifa", "reajuste", "reajuste tarifário", "revisão tarifária",
-    "portaria", "resolução", "regulamentação", "fiscalização",
-    "chamada pública", "licitação", "contrato", "concessão de uso",
-    "autorização", "outorga",
-]
-KW_MEDIO = [
-    "consulta pública", "audiência pública", "instrução normativa",
-    "edital", "nota técnica", "despacho", "parecer", "tomada de subsídios",
-    "agenda regulatória", "relatório",
-]
-KW_RELEVANCIA = [
-    "energia", "elétrica", "distribuição", "geração", "transmissão",
-    "gás", "cigás", "arsepam", "aneel", "cea", "termelétrica",
-    "combustível", "petróleo", "biocombustível", "hidrelétrica",
-    "renovável", "solar", "eólica", "tarifa", "concessão",
-    "amazonas", "manaus", "semig", "anp", "ccee", "ons", "mme",
-    "gasoduto", "urucu", "coari", "sistema isolado", "subsistema",
-    "despacho", "cde", "lrcap", "pld", "acl", "acr",
-]
 
-def extrair_tags(texto: str, impacto: str) -> list[str]:
-    t = texto.lower()
-    tags = [impacto]
-    if any(k in t for k in ["energia", "elétrica", "termelétrica", "hidrelétrica", "geração", "distribuição"]):
-        tags.append("energia")
-    if any(k in t for k in ["gás", "gasoduto", "cigás", "urucu"]):
-        tags.append("gas")
-    if any(k in t for k in ["consulta pública", "audiência pública", "tomada de subsídios"]):
-        tags.append("consulta")
-    if any(k in t for k in ["tarifa", "reajuste", "revisão tarifária"]):
-        tags.append("tarifa")
-    if any(k in t for k in ["meio ambiente", "licenciamento", "ibama"]):
-        tags.append("ambiental")
-    return list(dict.fromkeys(tags))
+def fmt(d: date | None) -> str | None:
+    return d.strftime("%d/%m/%Y") if d else None
 
-def classificar_impacto(texto: str) -> str:
-    t = texto.lower()
-    if any(k in t for k in KW_CRITICO):
-        return "critico"
-    if any(k in t for k in KW_ALTO):
-        return "alto"
-    if any(k in t for k in KW_MEDIO):
-        return "medio"
-    return "baixo"
 
-def is_relevante(texto: str) -> bool:
-    t = texto.lower()
-    return any(k in t for k in KW_RELEVANCIA + KW_CRITICO + KW_ALTO + KW_MEDIO)
+def parse_br(s: str | None) -> date | None:
+    if not s:
+        return None
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s)
+    if not m:
+        return None
+    try:
+        return date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    except ValueError:
+        return None
 
-def normalizar_url(href: str, base_url: str) -> str:
-    if not href:
-        return base_url
-    href = href.strip()
-    if href.startswith("http"):
-        return href
-    if href.startswith("//"):
-        return "https:" + href
-    if href.startswith("/"):
-        base = re.match(r"https?://[^/]+", base_url)
-        resultado = (base.group(0) if base else base_url) + href
-        return resultado if resultado.startswith("http") else base_url
-    if href.startswith("#") or href == "":
-        return base_url
-    resultado = base_url.rstrip("/") + "/" + href
-    return resultado if resultado.startswith("http") else base_url
 
-def get(url: str, timeout: int = 25) -> requests.Response | None:
-    for tentativa in range(3):
+def sem_acento(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def limpa(s: str | None) -> str:
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+# ════════════════════════════════════════════════════════════════════════════
+# PALAVRAS-CHAVE E RELEVÂNCIA
+# ════════════════════════════════════════════════════════════════════════════
+
+def _compila(termo: str) -> re.Pattern:
+    """Siglas (todas maiúsculas) respeitam maiúsculas; o resto ignora maiúsculas e acentos."""
+    if re.fullmatch(r"[A-Z0-9\-/ ]+", termo) and any(c.isalpha() for c in termo):
+        return re.compile(r"(?<![\w-])" + re.escape(termo) + r"(?![\w-])")
+    return re.compile(r"(?<!\w)" + re.escape(sem_acento(termo.lower())) + r"(?!\w)")
+
+
+def carregar_palavras() -> list[dict]:
+    dados = json.loads(ARQ_PALAVRAS.read_text(encoding="utf-8"))
+    palavras = []
+    for p in dados["palavras"]:
+        pads = [(_compila(t), t.isupper() or bool(re.fullmatch(r"[A-Z0-9\-/ ]+", t))) for t in p["termos"]]
+        palavras.append({"t": p["t"], "cat": p["cat"], "pads": pads})
+    return palavras
+
+
+PALAVRAS = carregar_palavras()
+
+# Termos do setor: tornam relevante uma publicação de órgão do setor de energia/gás
+SETOR = [_compila(t) for t in [
+    "energia elétrica", "energia", "eletricidade", "gás natural", "gás", "combustível", "combustíveis",
+    "petróleo", "biocombustível", "biocombustíveis", "termelétrica", "termoelétrica", "geração", "transmissão",
+    "distribuição de energia", "distribuidora", "hidrelétrica", "usina", "leilão", "tarifa", "tarifas",
+    "regulação", "regulatório", "regulatória", "outorga", "concessão", "concessionária", "armazenamento",
+    "hidrogênio", "gnl", "glp", "amazonas", "manaus", "sistema elétrico", "consumidor livre",
+]]
+
+# Menção direta à CEA ou ao seu entorno imediato (sobe o impacto em um nível)
+DIRETO_CEA = [_compila(t) for t in [
+    "CEA", "termoelétrica do amazonas", "termelétrica do amazonas", "sistema isolado", "sistemas isolados",
+    "urucu", "coari", "cigás", "amazonas energia", "âmbar energia", "arsepam",
+]]
+
+
+def _texto_norm(texto: str) -> tuple[str, str]:
+    """(texto original para siglas, texto minúsculo sem acento para o resto)"""
+    return texto, sem_acento(texto.lower())
+
+
+def casa(pad_info, original: str, norm: str) -> bool:
+    pad, sigla = pad_info
+    return bool(pad.search(original if sigla else norm))
+
+
+def palavras_encontradas(texto: str) -> list[dict]:
+    original, norm = _texto_norm(texto)
+    achadas = []
+    for p in PALAVRAS:
+        if any(casa(pi, original, norm) for pi in p["pads"]):
+            achadas.append(p)
+    return achadas
+
+
+def tem_setor(texto: str) -> bool:
+    norm = sem_acento(texto.lower())
+    return any(p.search(norm) for p in SETOR)
+
+
+def menciona_cea(texto: str) -> bool:
+    original, norm = _texto_norm(texto)
+    for p in DIRETO_CEA:
+        alvo = original if p.pattern.startswith("(?<![\\w-])") else norm
+        if p.search(alvo):
+            return True
+    return False
+
+
+# ════════════════════════════════════════════════════════════════════════════
+# PRAZOS
+# ════════════════════════════════════════════════════════════════════════════
+
+MESES = {
+    "janeiro": 1, "fevereiro": 2, "marco": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7,
+    "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12,
+}
+_MES_RE = "|".join(MESES)
+
+# Palavras que indicam que a data ao lado é um prazo a cumprir
+CONTEXTO_PRAZO = re.compile(
+    r"prazo|contribuic|inscric|encerr|recebe|receber|envio|enviad|propostas|manifesta|"
+    r"sugest|ate o dia|ate as|ate a data|termina|vigora ate|periodo de|audiencia publica|"
+    r"sessao publica|data limite|limite para|prorrog|\bate\b|periodo|vigencia|vigor|a partir de",
+)
+
+DATA_NUM = re.compile(r"(\d{1,2})\s*(?:º|°|o)?\s*/\s*(\d{1,2})(?:\s*/\s*(\d{2,4}))?")
+DATA_EXT = re.compile(r"(\d{1,2})\s*(?:º|°|o)?\s+de\s+(" + _MES_RE + r")(?:\s+de\s+(\d{4}))?")
+PRAZO_DIAS = re.compile(r"prazo de (\d{1,3}) dias")
+
+
+def _monta_data(d: int, m: int, a: int | None, base: date) -> date | None:
+    ano = a if a else base.year
+    if ano < 100:
+        ano += 2000
+    try:
+        dt = date(ano, m, d)
+    except ValueError:
+        return None
+    if not a and dt < base - timedelta(days=15):
         try:
-            time.sleep(2 + tentativa * 2)
-            r = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
-            r.raise_for_status()
-            return r
-        except Exception as e:
-            print(f"  ↳ Tentativa {tentativa+1}/3 falhou: {e}")
+            dt = date(ano + 1, m, d)
+        except ValueError:
+            return None
+    return dt
+
+
+def extrair_prazo(texto: str, data_pub: date | None) -> dict | None:
+    """Procura um prazo real no texto. Retorna {'data','trecho','estimado'} ou None.
+
+    Regras:
+    - Só vale a data que tem, logo antes dela, palavras de prazo (prazo, contribuições,
+      inscrições, encerra, até, período, audiência...).
+    - Em intervalos ("07/12/2026 a 21/12/2026") vale a data final.
+    - Ignora datas anteriores à publicação (fatos passados) e datas a mais de 400 dias.
+    - Entre várias datas futuras, fica com a mais próxima (é a próxima ação a tomar).
+    - "prazo de 45 dias" sem data explícita vira prazo ESTIMADO a partir da publicação.
+    """
+    if not texto:
+        return None
+    texto = unicodedata.normalize("NFC", texto)
+    base = data_pub or hoje()
+    norm = sem_acento(texto.lower())
+    if len(norm) != len(texto):                      # garante índices alinhados
+        texto = norm
+    candidatos: list[tuple[date, str]] = []
+    achados = [(m, "num") for m in DATA_NUM.finditer(norm)] + [(m, "ext") for m in DATA_EXT.finditer(norm)]
+    for m, tipo in achados:
+        if tipo == "num":
+            d, mth = int(m.group(1)), int(m.group(2))
+            if not (1 <= d <= 31 and 1 <= mth <= 12):
+                continue
+            a = int(m.group(3)) if m.group(3) else None
+        else:
+            d, mth, a = int(m.group(1)), MESES[m.group(2)], (int(m.group(3)) if m.group(3) else None)
+        antes = norm[max(0, m.start() - 110):m.start()]
+        depois = norm[m.end():m.end() + 12]
+        if re.match(r"\s*(a|ate|-|–|e)\s+\d", depois):
+            continue                                 # início de intervalo: vale a data final
+        if not CONTEXTO_PRAZO.search(antes) and not re.search(r"\bate\s*(o dia\s*)?$", antes):
+            continue
+        dt = _monta_data(d, mth, a, base)
+        if dt:
+            trecho = texto[max(0, m.start() - 110):m.end() + 90]
+            candidatos.append((dt, trecho))
+    minimo = base + timedelta(days=1) if data_pub else base
+    futuros = sorted([c for c in candidatos if minimo <= c[0] <= base + timedelta(days=400)], key=lambda c: c[0])
+    if futuros:
+        # prazo prorrogado/estendido: o texto cita o prazo antigo e o novo; vale o novo (o maior)
+        prorrogado = re.search(r"prorrog|estend|ganhar|ganham|novo prazo|adiad", norm)
+        dt, trecho = futuros[-1] if prorrogado else futuros[0]
+        trecho = limpa(trecho)
+        trecho = trecho[trecho.find(" ") + 1:] if len(trecho) > 140 else trecho
+        trecho = trecho[: trecho.rfind(" ")] if len(trecho) > 180 else trecho
+        return {"data": fmt(dt), "trecho": trecho[:240], "estimado": False}
+    m = PRAZO_DIAS.search(norm)
+    if m and data_pub:
+        dias = int(m.group(1))
+        if 1 <= dias <= 180:
+            i = m.start()
+            return {
+                "data": fmt(data_pub + timedelta(days=dias)),
+                "trecho": limpa(texto[max(0, i - 80): i + 120])[:240],
+                "estimado": True,
+            }
     return None
 
-def extrair_conteudo_artigo(soup: BeautifulSoup) -> str:
-    """Extrai o texto principal de um artigo individual."""
-    # Tenta seletores comuns de conteúdo de artigo
-    for sel in [
-        "article", ".article-body", ".entry-content", ".content-body",
-        ".noticia-conteudo", ".post-content", ".materia-conteudo",
-        "main p", ".texto", "#conteudo", ".corpo-noticia",
-    ]:
-        el = soup.select_one(sel)
+
+# ════════════════════════════════════════════════════════════════════════════
+# CLASSIFICAÇÃO DE IMPACTO (critérios do painel "Como o impacto é calculado")
+#   Crítico: consultas públicas abertas, revisões tarifárias, minutas de resolução com prazo ativo
+#   Alto:    tomadas de subsídio, notas técnicas e resoluções que afetam operação ou contratos
+#   Médio:   portarias, comunicados e decisões com impacto indireto ou de médio prazo
+#   Baixo:   publicações informativas, atos sem efeito imediato na CEA
+# ════════════════════════════════════════════════════════════════════════════
+
+T_CRITICO = [_compila(t) for t in [
+    "consulta pública", "consultas públicas", "audiência pública", "audiências públicas",
+    "consulta e audiência públicas", "consulta e audiência pública", "minuta de resolução", "minuta de norma",
+    "proposta de resolução", "revisão tarifária", "reajuste tarifário", "prazo para contribuições",
+    "recebe contribuições",
+]]
+T_ALTO = [_compila(t) for t in [
+    "tomada de subsídios", "nota técnica", "resolução normativa", "resolução homologatória",
+    "resolução autorizativa", "resolução", "decreto", "lei", "medida provisória", "instrução normativa",
+    "leilão", "outorga", "autorização", "auto de infração", "multa", "penalidade", "interdição",
+    "suspensão", "revogação", "segurança operacional", "bandeira tarifária", "contrato de concessão",
+]]
+T_MEDIO = [_compila(t) for t in [
+    "portaria", "despacho", "comunicado", "deliberação", "decisão", "edital", "chamada pública",
+    "agenda regulatória", "aviso", "nota à imprensa", "regulamentação", "regras", "norma", "normas",
+]]
+ORDEM = ["baixo", "medio", "alto", "critico"]
+
+
+def _algum(pads, texto_norm: str) -> bool:
+    return any(p.search(texto_norm) for p in pads)
+
+
+def classificar(titulo: str, texto: str, prazo: dict | None, data_pub: date | None) -> str:
+    norm_t = sem_acento(titulo.lower())
+    norm = sem_acento((titulo + " " + texto).lower())
+    prazo_dt = parse_br(prazo["data"]) if prazo else None
+    prazo_ativo = bool(prazo_dt and prazo_dt >= hoje())
+    recente = bool(data_pub and (hoje() - data_pub).days <= 30)
+
+    if _algum(T_CRITICO, norm_t):
+        if prazo_ativo or (not prazo_dt and recente):
+            nivel = "critico"
+        else:
+            nivel = "medio"          # consulta já encerrada
+    elif _algum(T_ALTO, norm_t):
+        nivel = "alto"
+    elif _algum(T_MEDIO, norm_t) or _algum(T_ALTO, norm):
+        nivel = "medio"
+    else:
+        nivel = "baixo"
+
+    if prazo_ativo and nivel in ("baixo", "medio"):
+        nivel = "alto"               # tem data para agir: no mínimo Alto
+    if menciona_cea(titulo + " " + texto) and nivel != "critico":
+        nivel = ORDEM[min(ORDEM.index(nivel) + 1, 2)]
+    return nivel
+
+
+def gerar_tags(texto: str, impacto: str, achadas: list[dict]) -> list[str]:
+    norm = sem_acento(texto.lower())
+    tags = [impacto]
+    cats = {p["cat"] for p in achadas}
+    if "Energia Elétrica" in cats or re.search(r"energia|eletric|termeletric|geracao", norm):
+        tags.append("energia")
+    if "Gás Natural" in cats or re.search(r"\bgas\b|gasoduto|cigas|urucu", norm):
+        tags.append("gas")
+    if "Consultas e Audiências" in cats:
+        tags.append("consulta")
+    if "Tarifas e Regulação" in cats or re.search(r"tarifa|reajuste", norm):
+        tags.append("tarifa")
+    if "Licenciamento Ambiental" in cats or re.search(r"ambient|ibama|licenciamento", norm):
+        tags.append("ambiental")
+    if "Segurança" in cats:
+        tags.append("seguranca")
+    if "Tributação" in cats:
+        tags.append("tributacao")
+    return list(dict.fromkeys(tags))
+
+
+# ════════════════════════════════════════════════════════════════════════════
+# ACESSO HTTP
+# ════════════════════════════════════════════════════════════════════════════
+
+class FalhaFonte(Exception):
+    pass
+
+
+def get(url: str, timeout: int = 30, tentativas: int = 3, **kw) -> requests.Response:
+    ultimo = None
+    for t in range(tentativas):
+        try:
+            if t:
+                time.sleep(2 * t)
+            r = SESSAO.get(url, timeout=timeout, allow_redirects=True, **kw)
+            if r.status_code == 200:
+                return r
+            ultimo = f"HTTP {r.status_code}"
+            if r.status_code in (401, 403, 404):
+                break
+        except requests.RequestException as e:
+            ultimo = type(e).__name__
+    raise FalhaFonte(f"{ultimo} em {url}")
+
+
+def sopa(url: str, **kw) -> BeautifulSoup:
+    return BeautifulSoup(get(url, **kw).text, "html.parser")
+
+
+def texto_artigo(url: str) -> tuple[str, date | None]:
+    """Abre a página da notícia e devolve (texto principal, data de publicação se achar)."""
+    try:
+        s = sopa(url, tentativas=2)
+    except FalhaFonte:
+        return "", None
+    data = None
+    for meta in ("article:published_time", "og:published_time", "DC.date.issued", "dcterms.created"):
+        el = s.find("meta", attrs={"property": meta}) or s.find("meta", attrs={"name": meta})
+        if el and el.get("content"):
+            data = _data_iso(el["content"])
+            if data:
+                break
+    if not data:
+        el = s.find("time", attrs={"datetime": True})
         if el:
-            texto = el.get_text(" ", strip=True)
-            if len(texto) > 100:
-                return texto[:800]
-    # Fallback: pega todos os parágrafos
-    paragrafos = [p.get_text(" ", strip=True) for p in soup.find_all("p") if len(p.get_text(strip=True)) > 50]
-    return " ".join(paragrafos[:5])[:800]
+            data = _data_iso(el["datetime"]) or parse_br(el["datetime"])
+    if not data:
+        m = re.search(r"Publicado em\s*(\d{2}/\d{2}/\d{4})", s.get_text(" "))
+        if m:
+            data = parse_br(m.group(1))
+    for lixo in s(["script", "style", "nav", "header", "footer", "aside", "form"]):
+        lixo.decompose()
+    for sel in ["#parent-fieldname-text", ".entry-content", "article .content", "article", ".post-content",
+                ".noticia-conteudo", "main", "#content-core", "#content"]:
+        el = s.select_one(sel)
+        if el:
+            t = limpa(el.get_text(" "))
+            if len(t) > 150:
+                return t[:4000], data
+    return limpa(" ".join(p.get_text(" ") for p in s.find_all("p")))[:4000], data
 
-def scrape_com_artigos(
-    url_listagem: str,
-    orgao: str,
-    tema: str,
-    seletores_lista: list[str],
-    limite: int = 10,
-    seguir_links: bool = True,
-) -> list[dict]:
-    """
-    Scraper de dois níveis:
-    1. Acessa a página de listagem e coleta links de artigos relevantes
-    2. Entra em cada artigo e extrai título, descrição e URL específica
-    """
-    publicacoes = []
 
-    r = get(url_listagem)
-    if not r:
-        print(f"  [{orgao}] Inacessível.")
-        return registrar_falha(orgao, tema, url_listagem)
-
-    soup = BeautifulSoup(r.text, "html.parser")
-
-    # Coleta candidatos a artigos na listagem
-    candidatos = []
-    for sel in seletores_lista:
-        itens = soup.select(sel)
-        if itens:
-            for item in itens:
-                link_tag = item if item.name == "a" else item.find("a")
-                if not link_tag or not link_tag.get("href"):
-                    continue
-                href = normalizar_url(link_tag["href"], url_listagem)
-                titulo_bruto = link_tag.get_text(" ", strip=True) or item.get_text(" ", strip=True)
-                # Filtra por relevância já no título antes de entrar no artigo
-                if len(titulo_bruto) > 10 and is_relevante(titulo_bruto):
-                    candidatos.append((href, titulo_bruto[:200]))
-            if candidatos:
-                break
-
-    # Fallback: busca todos os links relevantes da página
-    if not candidatos:
-        for a in soup.find_all("a", href=True):
-            texto = a.get_text(" ", strip=True)
-            if len(texto) > 15 and is_relevante(texto):
-                href = normalizar_url(a["href"], url_listagem)
-                # Ignora links que são a própria página ou âncoras
-                if href != url_listagem and "#" not in href.split("?")[0][-5:]:
-                    candidatos.append((href, texto[:200]))
-
-    # Remove duplicatas de URL
-    vistos_url = set()
-    candidatos_unicos = []
-    for href, titulo in candidatos:
-        if href not in vistos_url:
-            vistos_url.add(href)
-            candidatos_unicos.append((href, titulo))
-
-    print(f"  [{orgao}] {len(candidatos_unicos)} candidatos encontrados na listagem.")
-
-    # Entra em cada artigo para extrair conteúdo e URL específica
-    for href, titulo_listagem in candidatos_unicos[:limite]:
-        if not seguir_links:
-            # Sem seguir link — usa o título da listagem diretamente
-            impacto = classificar_impacto(titulo_listagem)
-            publicacoes.append({
-                "titulo":  titulo_listagem,
-                "orgao":   orgao,
-                "tema":    tema,
-                "data":    hoje(),
-                "impacto": impacto,
-                "tags":    extrair_tags(titulo_listagem, impacto),
-                "url":     href,
-                "desc":    titulo_listagem,
-            })
-            continue
-
-        # Entra no artigo
-        r_art = get(href)
-        if not r_art:
-            # Se não conseguiu acessar, usa o que tem da listagem
-            impacto = classificar_impacto(titulo_listagem)
-            publicacoes.append({
-                "titulo":  titulo_listagem,
-                "orgao":   orgao,
-                "tema":    tema,
-                "data":    hoje(),
-                "impacto": impacto,
-                "tags":    extrair_tags(titulo_listagem, impacto),
-                "url":     href,
-                "desc":    titulo_listagem,
-            })
-            continue
-
-        soup_art = BeautifulSoup(r_art.text, "html.parser")
-
-        # Tenta pegar o título real do artigo
-        titulo_real = titulo_listagem
-        for sel_titulo in ["h1", ".article-title", ".entry-title", ".titulo-noticia", ".page-title"]:
-            el = soup_art.select_one(sel_titulo)
-            if el:
-                t = el.get_text(" ", strip=True)
-                if len(t) > 10:
-                    titulo_real = t[:200]
-                    break
-
-        # Extrai conteúdo do artigo
-        desc = extrair_conteudo_artigo(soup_art)
-        if not desc:
-            desc = titulo_real
-
-        # Usa o conteúdo completo para classificar impacto com mais precisão
-        texto_completo = titulo_real + " " + desc
-        impacto = classificar_impacto(texto_completo)
-
-        # Só salva se ainda for relevante após ver o artigo completo
-        if not is_relevante(texto_completo):
-            continue
-
-        publicacoes.append({
-            "titulo":  titulo_real,
-            "orgao":   orgao,
-            "tema":    tema,
-            "data":    hoje(),
-            "impacto": impacto,
-            "tags":    extrair_tags(texto_completo, impacto),
-            "url":     href,          # ← URL específica do artigo
-            "desc":    desc,
-        })
-
-        time.sleep(1)  # delay entre artigos
-
-    print(f"  [{orgao}] {len(publicacoes)} publicações relevantes após leitura dos artigos.")
-    if not publicacoes:
-        return registrar_falha(orgao, tema, url_listagem, sem_conteudo=True)
-    return publicacoes
-
-def registrar_falha(orgao: str, tema: str, url: str, sem_conteudo: bool = False) -> list[dict]:
-    msg = (
-        f"{orgao} — Página verificada sem atos relevantes hoje."
-        if sem_conteudo else
-        f"{orgao} — Falha temporária de acesso. Próxima tentativa amanhã."
-    )
-    return [{
-        "titulo":  msg,
-        "orgao":   orgao,
-        "tema":    tema,
-        "data":    hoje(),
-        "impacto": "baixo",
-        "tags":    ["baixo"],
-        "url":     url,
-        "desc":    msg,
-    }]
+def _data_iso(s: str) -> date | None:
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", s or "")
+    if not m:
+        return None
+    try:
+        return date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
 
 
 # ════════════════════════════════════════════════════════════════════════════
-# SCRAPERS ESPECÍFICOS
+# MONTAGEM DE PUBLICAÇÕES
 # ════════════════════════════════════════════════════════════════════════════
 
-def scrape_dou() -> list[dict]:
-    """Diário Oficial da União."""
-    print("\n[DOU] Iniciando...")
-    url_base = "https://www.in.gov.br"
-    publicacoes = []
+FEDERAIS = {"DOU", "ANEEL", "ANP", "ANP — Consultas", "MME", "IBAMA", "ANA", "CCEE", "ONS"}
 
-    orgaos_busca = ["ANEEL", "ANP", "MME", "CCEE", "ONS", "ANA", "IBAMA", "EPE", "ARSEPAM"]
-    for orgao in orgaos_busca:
-        api_url = (
-            f"https://www.in.gov.br/consulta/-/buscar/dou"
-            f"?q=%22{orgao}%22&s=todos&exactDate=dia&sortType=0"
-        )
-        r = get(api_url)
-        if not r:
-            continue
-        soup = BeautifulSoup(r.text, "html.parser")
-        resultados = (
-            soup.select(".resultado-item") or
-            soup.select("article") or
-            soup.select(".resultado") or
-            soup.find_all("li", class_=re.compile("resultado|item"))
-        )
-        for item in resultados:
-            texto = item.get_text(" ", strip=True)
-            if len(texto) < 20 or not is_relevante(texto):
+
+class Fonte:
+    """Uma fonte monitorada. `exige_palavra=True` quando o órgão não é do setor
+    (ex.: Prefeitura, SEFAZ): aí só entra o que casar com as palavras-chave."""
+
+    def __init__(self, nome: str, tema: str, url: str, coletor, exige_palavra: bool = False,
+                 critica: bool = False, ler_artigo: bool = True, limite: int = 15):
+        self.nome, self.tema, self.url = nome, tema, url
+        self.coletor, self.exige_palavra, self.critica = coletor, exige_palavra, critica
+        self.ler_artigo, self.limite = ler_artigo, limite
+
+
+def montar(fonte: Fonte, titulo: str, url: str, data_pub: date | None, resumo: str = "",
+           texto: str | None = None, tipo: str | None = None) -> dict | None:
+    titulo = limpa(titulo)
+    resumo = limpa(resumo)
+    if len(titulo) < 12:
+        return None
+    base = f"{titulo} {resumo}"
+    achadas = palavras_encontradas(base)
+    if fonte.exige_palavra and not achadas:
+        return None
+    if not fonte.exige_palavra and not achadas and not tem_setor(base):
+        return None
+    if data_pub and (hoje() - data_pub).days > IDADE_MAX_NOVA:
+        return None
+    if texto is None and fonte.ler_artigo and url:
+        texto, data_art = texto_artigo(url)
+        data_pub = data_pub or data_art
+        time.sleep(0.5)
+    texto = limpa(texto or "")
+    completo = f"{titulo}. {resumo}. {texto}"
+    achadas = palavras_encontradas(completo)
+    if fonte.exige_palavra and not achadas:
+        return None
+    prazo = extrair_prazo(f"{titulo}. {resumo}. {texto}", data_pub)
+    impacto = classificar(titulo, f"{resumo} {texto}", prazo, data_pub)
+    if fonte.nome in FEDERAIS and impacto in ("baixo", "medio") and re.search(r"\bAmazonas\b|\bManaus\b", f"{titulo} {resumo}"):
+        impacto = ORDEM[ORDEM.index(impacto) + 1]    # assunto federal que toca o Amazonas
+    desc = resumo or texto[:500]
+    pub = {
+        "id": hashlib.sha1(url.encode("utf-8")).hexdigest()[:12],
+        "titulo": titulo[:220],
+        "orgao": fonte.nome,
+        "tema": fonte.tema,
+        "data": fmt(data_pub) or fmt(hoje()),
+        "data_estimada": data_pub is None,
+        "impacto": impacto,
+        "tags": gerar_tags(completo, impacto, achadas),
+        "palavras": [p["t"] for p in achadas][:8],
+        "url": url,
+        "desc": desc[:600],
+        "prazo": prazo["data"] if prazo else None,
+        "prazo_trecho": prazo["trecho"] if prazo else None,
+        "prazo_estimado": prazo["estimado"] if prazo else False,
+        "coletado_em": agora().strftime("%d/%m/%Y %H:%M"),
+        "regras": REGRAS_VERSAO,
+    }
+    if tipo:
+        pub["tipo"] = tipo
+    return pub
+
+
+# ════════════════════════════════════════════════════════════════════════════
+# COLETORES GENÉRICOS
+# ════════════════════════════════════════════════════════════════════════════
+
+def coletor_rss(url_feed: str):
+    def coletar(f: Fonte) -> tuple[list[dict], int]:
+        r = get(url_feed)
+        raiz = ET.fromstring(r.content)
+        itens = raiz.findall(".//item")
+        pubs = []
+        for it in itens[: f.limite]:
+            titulo = it.findtext("title") or ""
+            link = (it.findtext("link") or "").strip()
+            data = None
+            if it.findtext("pubDate"):
+                try:
+                    data = parsedate_to_datetime(it.findtext("pubDate")).astimezone(MANAUS_TZ).date()
+                except (TypeError, ValueError):
+                    data = None
+            resumo = BeautifulSoup(it.findtext("description") or "", "html.parser").get_text(" ")
+            conteudo = it.find("{http://purl.org/rss/1.0/modules/content/}encoded")
+            texto = BeautifulSoup(conteudo.text, "html.parser").get_text(" ") if conteudo is not None and conteudo.text else None
+            p = montar(f, titulo, link, data, resumo[:600], texto)
+            if p:
+                pubs.append(p)
+        return pubs, len(itens)
+    return coletar
+
+
+def coletor_govbr_lista(url_lista: str):
+    """Portais gov.br clássicos (ANP, MME, ANA, IBAMA): <ul class="noticias"><li>…"""
+    def coletar(f: Fonte) -> tuple[list[dict], int]:
+        s = sopa(url_lista)
+        itens = s.select("ul.noticias > li")
+        if not itens:
+            raise FalhaFonte("estrutura da página mudou (lista de notícias não encontrada)")
+        pubs = []
+        for li in itens[: f.limite]:
+            a = li.select_one("h2.titulo a") or li.find("a", href=True)
+            if not a:
                 continue
-            link = item.find("a")
-            href = normalizar_url(link["href"] if link and link.get("href") else "", url_base)
-            # Para o DOU, o link já é direto para o ato oficial
-            impacto = classificar_impacto(texto)
-            publicacoes.append({
-                "titulo":  f"DOU — {orgao}: {texto[:140]}",
-                "orgao":   "DOU",
-                "tema":    "Publicações Oficiais Federais",
-                "data":    hoje(),
-                "impacto": impacto,
-                "tags":    extrair_tags(texto, impacto) + ["federal"],
-                "url":     href,
-                "desc":    texto[:500],
-            })
+            data = parse_br(li.select_one(".data").get_text() if li.select_one(".data") else "")
+            desc_el = li.select_one(".descricao")
+            resumo = desc_el.get_text(" ") if desc_el else ""
+            resumo = re.sub(r"^\s*\d{2}/\d{2}/\d{4}\s*-?\s*", "", limpa(resumo))
+            p = montar(f, a.get_text(" "), a["href"], data, resumo)
+            if p:
+                pubs.append(p)
+        return pubs, len(itens)
+    return coletar
+
+
+def coletor_google_news(consulta: str):
+    """Plano B para sites que bloqueiam o servidor de coleta: busca no Google Notícias
+    só as notícias do próprio site oficial (site:dominio)."""
+    def coletar(f: Fonte) -> tuple[list[dict], int]:
+        url = ("https://news.google.com/rss/search?q=" + quote(consulta + " when:14d")
+               + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
+        r = get(url)
+        raiz = ET.fromstring(r.content)
+        itens = raiz.findall(".//item")
+        pubs = []
+        for it in itens[: f.limite]:
+            titulo = it.findtext("title") or ""
+            for _ in range(3):
+                titulo = re.sub(r"\s+[-–|]\s+(ONS|CCEE|TAG|Seinfra|Operador Nacional do Sistema El[ée]trico)\s*$", "", titulo, flags=re.I)
+            if len(titulo) < 35 or re.search(r"Manual de Procedimentos|^Operador Nacional", titulo):
+                continue
+            data = None
+            try:
+                data = parsedate_to_datetime(it.findtext("pubDate")).astimezone(MANAUS_TZ).date()
+            except (TypeError, ValueError):
+                pass
+            resumo = BeautifulSoup(it.findtext("description") or "", "html.parser").get_text(" ")
+            p = montar(f, titulo, (it.findtext("link") or "").strip(), data, resumo, texto="")
+            if p:
+                p["via"] = "Google Notícias"
+                pubs.append(p)
+        return pubs, len(itens)
+    return coletar
+
+
+def com_plano_b(principal, reserva):
+    def coletar(f: Fonte):
+        try:
+            return principal(f)
+        except (FalhaFonte, ET.ParseError) as e:
+            pubs, n = reserva(f)
+            if not pubs and not n:
+                raise FalhaFonte(f"{e}; plano B também sem resultado")
+            return pubs, n
+    return coletar
+
+
+# ════════════════════════════════════════════════════════════════════════════
+# COLETORES ESPECÍFICOS
+# ════════════════════════════════════════════════════════════════════════════
+
+ORGAOS_DOU = [
+    "Agência Nacional de Energia Elétrica", "Agência Nacional do Petróleo", "Ministério de Minas e Energia",
+    "Instituto Brasileiro do Meio Ambiente", "Câmara de Comercialização de Energia Elétrica",
+    "Operador Nacional do Sistema Elétrico", "Empresa de Pesquisa Energética", "Ministério do Meio Ambiente",
+    "Ministério do Trabalho",
+]
+
+
+def _dou_relevante(orgao: str, texto: str) -> bool:
+    if any(o.lower() in orgao.lower() for o in ORGAOS_DOU):
+        return tem_setor(texto) or bool(palavras_encontradas(texto))
+    return bool(palavras_encontradas(texto)) and tem_setor(texto)
+
+
+def coletar_dou(f: Fonte) -> tuple[list[dict], int]:
+    """DOU, Seção 1. Usa o INLABS (XML oficial da Imprensa Nacional), que exige cadastro
+    gratuito em https://inlabs.in.gov.br. Credenciais em INLABS_EMAIL e INLABS_SENHA
+    (segredos do GitHub). Sem elas, tenta a busca pública do in.gov.br."""
+    email, senha = os.environ.get("INLABS_EMAIL"), os.environ.get("INLABS_SENHA")
+    if email and senha:
+        return _dou_inlabs(f, email, senha)
+    try:
+        return _dou_busca_publica(f)
+    except FalhaFonte as e:
+        raise FalhaFonte(
+            f"{e}. O portal in.gov.br bloqueia o servidor de coleta; configure INLABS_EMAIL e "
+            "INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br)"
+        )
+
+
+def _dou_inlabs(f: Fonte, email: str, senha: str) -> tuple[list[dict], int]:
+    s = requests.Session()
+    s.headers.update(HEADERS)
+    r = s.post("https://inlabs.in.gov.br/logar.php", data={"email": email, "password": senha}, timeout=30)
+    if not s.cookies.get("inlabs_session_cookie"):
+        raise FalhaFonte(f"login no INLABS recusado (HTTP {r.status_code})")
+    pubs, total, baixou = [], 0, False
+    for delta in range(0, 4):                      # hoje e os 3 dias anteriores (fim de semana)
+        dia = hoje() - timedelta(days=delta)
+        for secao in ("DO1", "DO1E"):
+            nome = f"{dia.isoformat()}-{secao}.zip"
+            url = f"https://inlabs.in.gov.br/index.php?p={dia.isoformat()}&dl={nome}"
+            resp = s.get(url, headers={"origem": "736372697074"}, timeout=90)
+            if resp.status_code != 200 or not resp.content.startswith(b"PK"):
+                continue
+            baixou = True
+            with zipfile.ZipFile(io.BytesIO(resp.content)) as z:
+                for arq in z.namelist():
+                    if not arq.endswith(".xml"):
+                        continue
+                    try:
+                        art = ET.fromstring(z.read(arq)).find(".//article")
+                    except ET.ParseError:
+                        continue
+                    if art is None:
+                        continue
+                    total += 1
+                    orgao = art.get("artCategory", "")
+                    corpo = art.find("body")
+                    ident = limpa(corpo.findtext("Identifica") or "") if corpo is not None else ""
+                    ementa = limpa(corpo.findtext("Ementa") or "") if corpo is not None else ""
+                    html_txt = corpo.findtext("Texto") or "" if corpo is not None else ""
+                    texto = limpa(BeautifulSoup(html_txt, "html.parser").get_text(" "))
+                    if not _dou_relevante(orgao, f"{ident} {ementa} {texto[:3000]}"):
+                        continue
+                    titulo = f"{ident or art.get('artType', 'Ato')} — {orgao.split('/')[-1]}"
+                    link = art.get("pdfPage") or f"https://www.in.gov.br/web/dou/-/{art.get('name', '')}"
+                    p = montar(f, titulo, link, parse_br(art.get("pubDate")), ementa or texto[:400],
+                               texto=texto[:4000], tipo=art.get("artType"))
+                    if p:
+                        p["orgao_origem"] = orgao
+                        pubs.append(p)
+        if baixou and delta >= 1:
+            break
+    if not baixou:
+        raise FalhaFonte("INLABS sem edição disponível nos últimos 4 dias")
+    return pubs, total
+
+
+def _dou_busca_publica(f: Fonte) -> tuple[list[dict], int]:
+    pubs, total = [], 0
+    for termo in ['"Agência Nacional de Energia Elétrica"', '"Agência Nacional do Petróleo"',
+                  '"Ministério de Minas e Energia"', '"Amazonas"']:
+        url = ("https://www.in.gov.br/consulta/-/buscar/dou?q=" + quote(termo)
+               + "&s=do1&exactDate=semana&sortType=0&delta=50")
+        s = sopa(url, tentativas=1)
+        el = s.find("script", id=re.compile("BuscaDouPortlet_params"))
+        if not el:
+            raise FalhaFonte("busca do DOU sem dados")
+        itens = json.loads(el.string).get("jsonArray", [])
+        total += len(itens)
+        for it in itens:
+            texto = f"{it.get('title', '')} {it.get('content', '')}"
+            orgao = it.get("hierarchyStr", "")
+            if not _dou_relevante(orgao, texto):
+                continue
+            link = "https://www.in.gov.br/web/dou/-/" + it.get("urlTitle", "")
+            p = montar(f, f"{it.get('title', '')} — {orgao.split('/')[-1]}", link,
+                       parse_br(it.get("pubDate")), it.get("content", ""), texto=it.get("content", ""),
+                       tipo=it.get("artType"))
+            if p:
+                pubs.append(p)
         time.sleep(1)
-
-    print(f"  [DOU] {len(publicacoes)} atos relevantes encontrados.")
-    if not publicacoes:
-        return registrar_falha("DOU", "Publicações Oficiais Federais",
-                               "https://www.in.gov.br/consulta", sem_conteudo=True)
-    return publicacoes[:20]
+    return pubs, total
 
 
-def scrape_doe_am() -> list[dict]:
-    """Diário Oficial do Estado do Amazonas."""
-    print("\n[DOE-AM] Iniciando...")
-    url = "https://diario.imprensaoficial.am.gov.br"
-    publicacoes = []
-
-    r = get(url)
-    if not r:
-        return registrar_falha("DOE-AM", "Atos Oficiais Estaduais", url)
-
-    soup = BeautifulSoup(r.text, "html.parser")
-    texto_pagina = soup.get_text(" ", strip=True)
-
-    edicao_num = ""
-    match = re.search(r"[Ee]di[çc][aã]o\s+n[º°.]?\s*([\d\.]+)", texto_pagina)
-    if match:
-        edicao_num = match.group(1)
-
-    link_edicao = url
-    for a in soup.find_all("a", href=True):
-        href_lower = a["href"].lower()
-        if any(x in href_lower for x in ["edicao", "diario", "download", "portal", "hoje", "view"]):
-            candidate = normalizar_url(a["href"], url)
-            if candidate != url:
-                link_edicao = candidate
-                break
-
-    r2 = get(link_edicao) if link_edicao != url else None
-    soup2 = BeautifulSoup(r2.text, "html.parser") if r2 else soup
-
+def coletar_doe_am(f: Fonte) -> tuple[list[dict], int]:
+    """DOE-AM: lista as últimas edições pela API do portal, baixa o PDF da edição e
+    procura, ato por ato, os que tratam dos temas da CEA."""
+    try:
+        from pypdf import PdfReader
+    except ImportError as e:
+        raise FalhaFonte("biblioteca pypdf não instalada") from e
+    base = "https://diario.imprensaoficial.am.gov.br"
+    lista = get(base + "/apifront/portal/edicoes/ultimas_edicoes.json").json().get("itens", [])
+    if not lista:
+        raise FalhaFonte("API de edições do DOE-AM sem itens")
+    pubs, total = [], 0
     vistos = set()
-    for bloco in soup2.find_all(["p", "div", "li", "article", "section"], limit=250):
-        texto = bloco.get_text(" ", strip=True)
-        if len(texto) < 30 or texto in vistos:
+    for ed in lista[:3]:                           # 3 edições mais recentes (inclui suplementos)
+        data_ed = parse_br(ed.get("data"))
+        if data_ed and (hoje() - data_ed).days > 7:
             continue
-        vistos.add(texto)
-        if not is_relevante(texto):
+        pdf = get(f"{base}/portal/edicoes/download/{ed['id']}", timeout=120).content
+        if not pdf.startswith(b"%PDF"):
+            raise FalhaFonte("download da edição do DOE-AM não retornou PDF")
+        leitor = PdfReader(io.BytesIO(pdf))
+        texto = "\n".join((pg.extract_text() or "") for pg in leitor.pages)
+        if os.environ.get("CEA_DEBUG"):
+            Path("debug").mkdir(exist_ok=True)
+            Path(f"debug/doeam_{ed['id']}.txt").write_text(texto, encoding="utf-8")
+        atos = _dividir_atos(texto)
+        total += len(atos)
+        link_ed = f"{base}/portal/visualizacoes/pdf/{ed['id']}/#e:{ed['id']}"
+        for cabecalho, corpo in atos:
+            alvo = f"{cabecalho} {corpo[:6000]}"
+            pals = [p for p in palavras_encontradas(alvo) if p["t"] != "Auto de infração"]
+            if not pals and not re.search(r"ARSEPAM|CIG[AÁ]S|SEMIG|Amazonas Energia", alvo, re.I):
+                continue
+            chave = cabecalho[:80]
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            titulo = f"DOE-AM nº {ed.get('numero', '')} — {cabecalho[:160]}"
+            p = montar(f, titulo, f"{link_ed}&ato={quote(chave[:40])}", data_ed, corpo[:500], texto=corpo[:4000])
+            if p:
+                pubs.append(p)
+    return pubs, total
+
+
+_CAB_ATO = re.compile(
+    r"^\s*((?:PORTARIA|RESOLU[ÇC][ÃA]O|DECRETO|LEI(?: COMPLEMENTAR| ORDIN[ÁA]RIA)?|INSTRU[ÇC][ÃA]O NORMATIVA|"
+    r"DELIBERA[ÇC][ÃA]O|EDITAL|AVISO|EXTRATO|DESPACHO|ATO|TERMO)[^\n]{0,140})$",
+    re.M,
+)
+
+
+def _dividir_atos(texto: str) -> list[tuple[str, str]]:
+    marcas = list(_CAB_ATO.finditer(texto))
+    atos = []
+    for i, m in enumerate(marcas):
+        fim = marcas[i + 1].start() if i + 1 < len(marcas) else len(texto)
+        cab = limpa(m.group(1))
+        if not re.match(r"[A-ZÇÃÁÉÍÓÚÂÊÔ ]{4,}", cab):
             continue
-
-        link = bloco.find("a")
-        href_raw = link["href"] if link and link.get("href") else ""
-        href = normalizar_url(href_raw, link_edicao)
-
-        # Rejeita links externos (GitHub, redes sociais, etc.)
-        dominios_validos = [
-            "imprensaoficial.am.gov.br",
-            "diario.imprensaoficial",
-            "am.gov.br",
-            "gov.br",
-            "in.gov.br",
-        ]
-        if href and not any(d in href for d in dominios_validos):
-            href = link_edicao  # usa URL da edição como fallback seguro
-
-        prefixo = f"DOE-AM Edição nº {edicao_num} — " if edicao_num else "DOE-AM — "
-        impacto = classificar_impacto(texto)
-        publicacoes.append({
-            "titulo":  (prefixo + texto[:130]).strip(),
-            "orgao":   "DOE-AM",
-            "tema":    "Atos Oficiais Estaduais",
-            "data":    hoje(),
-            "impacto": impacto,
-            "tags":    extrair_tags(texto, impacto) + ["estadual"],
-            "url":     href if href != link_edicao else link_edicao,
-            "desc":    texto[:500],
-        })
-
-    print(f"  [DOE-AM] {len(publicacoes)} atos relevantes encontrados.")
-    if not publicacoes:
-        publicacoes.append({
-            "titulo":  f"DOE-AM{' Edição nº ' + edicao_num if edicao_num else ''} — Verificado hoje sem atos relevantes",
-            "orgao":   "DOE-AM",
-            "tema":    "Atos Oficiais Estaduais",
-            "data":    hoje(),
-            "impacto": "baixo",
-            "tags":    ["baixo", "estadual"],
-            "url":     link_edicao,
-            "desc":    "Edição do dia verificada. Nenhum ato relevante encontrado.",
-        })
-    return publicacoes[:25]
+        atos.append((cab, limpa(texto[m.end():fim])))
+    if not atos:                                    # PDF sem cabeçalhos reconhecíveis: blocos fixos
+        for i in range(0, len(texto), 3000):
+            bloco = limpa(texto[i:i + 3000])
+            atos.append((bloco[:120], bloco))
+    return atos
 
 
-def scrape_aneel() -> list[dict]:
-    """ANEEL — Notícias e consultas públicas com links diretos."""
-    print("\n[ANEEL] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.gov.br/aneel/pt-br/assuntos/noticias",
-        orgao="ANEEL",
-        tema="Energia Elétrica",
-        seletores_lista=[".tileItem a", "article a", "h2 a", "h3 a", ".summary a"],
-        limite=8,
-    )
+def coletar_aneel(f: Fonte) -> tuple[list[dict], int]:
+    """ANEEL: o portal novo (Volto) carrega as notícias por JavaScript; a API ++api++ entrega em JSON."""
+    url = ("https://www.gov.br/aneel/++api++/pt-br/@search?portal_type=News%20Item&sort_on=effective"
+           "&sort_order=descending&b_size=25&metadata_fields=effective&metadata_fields=description")
+    dados = get(url).json()
+    itens = dados.get("items", [])
+    if not itens:
+        raise FalhaFonte("API da ANEEL sem itens")
+    pubs = []
+    for it in itens[: f.limite]:
+        link = it.get("@id", "")
+        data = _data_iso(it.get("effective") or "")
+        titulo, resumo = it.get("title", ""), it.get("description", "") or ""
+        texto = ""
+        if tem_setor(f"{titulo} {resumo}") or palavras_encontradas(f"{titulo} {resumo}"):
+            try:
+                det = get(link.replace("/aneel/pt-br/", "/aneel/++api++/pt-br/", 1), tentativas=2).json()
+                texto = " ".join(b.get("plaintext", "") for b in det.get("blocks", {}).values()
+                                 if isinstance(b, dict))
+            except (FalhaFonte, ValueError):
+                texto = ""
+        p = montar(f, titulo, link, data, resumo, texto=texto)
+        if p:
+            pubs.append(p)
+    return pubs, len(itens)
 
 
-def scrape_anp() -> list[dict]:
-    """ANP — Notícias e comunicados com links diretos."""
-    print("\n[ANP] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados",
-        orgao="ANP",
-        tema="Gás Natural / Petróleo",
-        seletores_lista=[".tileItem a", "article a", "h2 a", "h3 a", ".summary a"],
-        limite=8,
-    )
+def coletar_anp_consultas(f: Fonte) -> tuple[list[dict], int]:
+    """ANP: página oficial de Consultas e Audiências Públicas do ano corrente (com prazos)."""
+    ano = hoje().year
+    url = f"https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/{ano}"
+    s = sopa(url)
+    core = s.select_one("#content-core") or s.select_one("#content")
+    if not core:
+        raise FalhaFonte("estrutura da página de consultas da ANP mudou")
+    links = [a for a in core.find_all("a", href=True) if re.search(r"consulta|audi[eê]ncia", a.get_text(), re.I)]
+    pubs = []
+    for a in links[:6]:                             # as mais recentes
+        texto, data = texto_artigo(a["href"])
+        m = re.search(r"Objetivos?:\s*(.{20,220}?)(?:\.\s|Programa[çc][ãa]o|$)", texto)
+        assunto = m.group(1) if m else ""
+        titulo = f"{a.get_text(' ', strip=True)} — {assunto}" if assunto else a.get_text(" ")
+        p = montar(f, titulo, a["href"], data, texto[:500], texto=texto)
+        if p:
+            pubs.append(p)
+        time.sleep(0.5)
+    return pubs, len(links)
 
 
-def scrape_ana() -> list[dict]:
-    """ANA — Notícias com links diretos."""
-    print("\n[ANA] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias",
-        orgao="ANA",
-        tema="Recursos Hídricos",
-        seletores_lista=[".tileItem a", "article a", "h2 a", "h3 a"],
-        limite=6,
-    )
+def coletar_arsepam_legislacao(f: Fonte) -> tuple[list[dict], int]:
+    """ARSEPAM: resoluções e leis publicadas na página de Legislação (PDFs).
+    A data vem da pasta de upload do WordPress (/uploads/AAAA/MM/)."""
+    s = sopa("https://www.arsepam.am.gov.br/legislacao/")
+    links = s.find_all("a", href=re.compile(r"\.pdf$", re.I))
+    pubs = []
+    for a in links:
+        m = re.search(r"/uploads/(\d{4})/(\d{2})/", a["href"])
+        if not m:
+            continue
+        data = date(int(m.group(1)), int(m.group(2)), 1)
+        if (hoje() - data).days > 75:
+            continue
+        titulo = limpa(a.get_text(" ")) or a["href"].rsplit("/", 1)[-1]
+        contexto = limpa(a.parent.get_text(" ")) if a.parent else titulo
+        fonte_tmp = Fonte(f.nome, f.tema, f.url, None, exige_palavra=True, ler_artigo=False)
+        p = montar(fonte_tmp, f"ARSEPAM — {contexto[:200]}", a["href"], data, contexto, texto=contexto,
+                   tipo="Legislação")
+        if p:
+            p["data_estimada"] = True               # só sabemos o mês de publicação
+            pubs.append(p)
+    return pubs, len(links)
 
 
-def scrape_ccee() -> list[dict]:
-    """CCEE — Notícias com links diretos."""
-    print("\n[CCEE] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.ccee.org.br/busca-ccee?q=&dtIni=&dtFim=&structure=ccee-noticias&ordenacao=Mais%20recentes",
-        orgao="CCEE",
-        tema="Comercialização de Energia",
-        seletores_lista=[".asset-title a", "h2 a", "h3 a", "article a", ".portlet-body a"],
-        limite=8,
-    )
-
-
-def scrape_ons() -> list[dict]:
-    """ONS — Notícias com links diretos."""
-    print("\n[ONS] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.ons.org.br/paginas/imprensa/noticias",
-        orgao="ONS",
-        tema="Operação do Sistema",
-        seletores_lista=["article a", "h2 a", "h3 a", ".listagem a", "li a"],
-        limite=6,
-    )
-
-
-def scrape_tag() -> list[dict]:
-    """TAG — Notícias com links diretos."""
-    print("\n[TAG] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.tag.com.br/noticias",
-        orgao="TAG",
-        tema="Transporte de Gás",
-        seletores_lista=["article a", "h2 a", "h3 a", ".news-item a", ".card a"],
-        limite=5,
-    )
-
-
-def scrape_petrobras() -> list[dict]:
-    """Petrobras — Notícias com links diretos."""
-    print("\n[Petrobras] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://petrobras.com.br/noticias",
-        orgao="Petrobras",
-        tema="Petróleo e Gás",
-        seletores_lista=["article a", "h2 a", "h3 a", ".news-card a", ".card a"],
-        limite=5,
-    )
-
-
-def scrape_ame() -> list[dict]:
-    """Amazonas Energia — Notícias com links diretos."""
-    print("\n[AmE] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://website.ambarenergia-am.com.br/informacoes/destaques/",
-        orgao="AmE",
-        tema="Energia Elétrica / AM",
-        seletores_lista=["article a", "h2 a", "h3 a", ".post a", ".card a"],
-        limite=5,
-    )
-
-
-def scrape_cigas() -> list[dict]:
-    """Cigás — Notícias com links diretos."""
-    print("\n[Cigás] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.cigas-am.com.br",
-        orgao="Cigás",
-        tema="Gás Natural / AM",
-        seletores_lista=["article a", "h2 a", "h3 a", ".noticia a", ".post a"],
-        limite=5,
-    )
-
-
-def scrape_arsepam() -> list[dict]:
-    """ARSEPAM — Notícias e legislação com links diretos."""
-    print("\n[ARSEPAM] Iniciando...")
-    time.sleep(3)
-    return scrape_com_artigos(
-        url_listagem="https://www.arsepam.am.gov.br/category/noticias/",
-        orgao="ARSEPAM",
-        tema="Regulação Estadual / AM",
-        seletores_lista=["article a", "h2 a", "h3 a", ".entry-title a", "li a"],
-        limite=8,
-    )
-
-
-def scrape_semig() -> list[dict]:
-    """SEMIG — Notícias com links diretos."""
-    print("\n[SEMIG] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.semig.am.gov.br/category/noticias/",
-        orgao="SEMIG",
-        tema="Política Energética / AM",
-        seletores_lista=["article a", "h2 a", "h3 a", ".post a"],
-        limite=5,
-    )
-
-
-def scrape_prefeitura_manaus() -> list[dict]:
-    """Prefeitura de Manaus — Notícias com links diretos."""
-    print("\n[Prefeitura Manaus] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.manaus.am.gov.br/noticias/",
-        orgao="Prefeitura Manaus",
-        tema="Gestão Municipal",
-        seletores_lista=["article a", "h2 a", "h3 a", ".noticia a", ".card a"],
-        limite=4,
-    )
-
-
-def scrape_immu() -> list[dict]:
-    """IMMU — Notícias com links diretos."""
-    print("\n[IMMU] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.manaus.am.gov.br/immu/noticias/",
-        orgao="IMMU",
-        tema="Mobilidade Urbana",
-        seletores_lista=["article a", "h2 a", "h3 a", ".post a"],
-        limite=3,
-    )
-
-
-def scrape_implurb() -> list[dict]:
-    """Implurb — Notícias com links diretos."""
-    print("\n[Implurb] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.manaus.am.gov.br/implurb/noticias/",
-        orgao="Implurb",
-        tema="Planejamento Urbano",
-        seletores_lista=["article a", "h2 a", "h3 a", ".post a"],
-        limite=3,
-    )
-
-
-def scrape_sefaz_am() -> list[dict]:
-    """SEFAZ-AM — Notícias com links diretos."""
-    print("\n[SEFAZ-AM] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.sefaz.am.gov.br/noticias",
-        orgao="SEFAZ-AM",
-        tema="Tributação / AM",
-        seletores_lista=["article a", "h2 a", "h3 a", "li a", "table tr td a"],
-        limite=4,
-    )
-
-
-def scrape_seinfra_am() -> list[dict]:
-    """Seinfra-AM — Notícias com links diretos."""
-    print("\n[Seinfra-AM] Iniciando...")
-    return scrape_com_artigos(
-        url_listagem="https://www.seinfra.am.gov.br/category/noticias/",
-        orgao="Seinfra-AM",
-        tema="Infraestrutura / AM",
-        seletores_lista=["article a", "h2 a", "h3 a", ".post a"],
-        limite=3,
-    )
+def coletor_lista_html(url: str, seletor_item: str, seletor_data: str | None = None):
+    """Páginas HTML simples (SEFAZ-AM, Agência Petrobras, ntag...)."""
+    def coletar(f: Fonte) -> tuple[list[dict], int]:
+        s = sopa(url)
+        itens = s.select(seletor_item)
+        if not itens:
+            raise FalhaFonte("estrutura da página mudou (itens não encontrados)")
+        pubs, vistos = [], set()
+        for it in itens[: f.limite * 2]:
+            a = it if it.name == "a" else it.find("a", href=True)
+            if not a or not a.get("href"):
+                continue
+            link = urljoin(url, a["href"])
+            if link in vistos:
+                continue
+            vistos.add(link)
+            data = None
+            if seletor_data:
+                el = it.select_one(seletor_data)
+                if el:
+                    data = parse_br(el.get("datetime") or el.get_text()) or _data_iso(el.get("datetime") or "")
+            resumo_el = it.find("p")
+            p = montar(f, a.get_text(" "), link, data, resumo_el.get_text(" ") if resumo_el else "")
+            if p:
+                pubs.append(p)
+            if len(pubs) >= f.limite:
+                break
+        return pubs, len(itens)
+    return coletar
 
 
 # ════════════════════════════════════════════════════════════════════════════
-# MAIN
+# LISTA DE FONTES
 # ════════════════════════════════════════════════════════════════════════════
+
+def gn(dominio: str) -> str:
+    return f"site:{dominio}"
+
+
+FONTES = [
+    Fonte("DOU", "Publicações Oficiais Federais", "https://www.in.gov.br", coletar_dou,
+          critica=True, ler_artigo=False, limite=60),
+    Fonte("DOE-AM", "Atos Oficiais Estaduais", "https://diario.imprensaoficial.am.gov.br", coletar_doe_am,
+          exige_palavra=True, critica=True, ler_artigo=False, limite=40),
+    Fonte("ANEEL", "Energia Elétrica", "https://www.gov.br/aneel/pt-br/assuntos/noticias", coletar_aneel,
+          critica=True, ler_artigo=False, limite=20),
+    Fonte("ANP", "Gás Natural / Petróleo",
+          "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados",
+          coletor_govbr_lista("https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados"),
+          critica=True, limite=15),
+    Fonte("ANP — Consultas", "Consultas e Audiências Públicas",
+          "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas", coletar_anp_consultas,
+          ler_artigo=False),
+    Fonte("MME", "Política Energética", "https://www.gov.br/mme/pt-br/assuntos/noticias",
+          coletor_govbr_lista("https://www.gov.br/mme/pt-br/assuntos/noticias"), critica=True, limite=15),
+    Fonte("IBAMA", "Licenciamento Ambiental", "https://www.gov.br/ibama/pt-br/assuntos/noticias",
+          coletor_govbr_lista(f"https://www.gov.br/ibama/pt-br/assuntos/noticias/{date.today().year}"),
+          exige_palavra=True, limite=20),
+    Fonte("ANA", "Recursos Hídricos", "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias",
+          coletor_govbr_lista("https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias"),
+          exige_palavra=True, limite=10),
+    Fonte("CCEE", "Comercialização de Energia", "https://www.ccee.org.br",
+          com_plano_b(coletor_lista_html(
+              "https://www.ccee.org.br/busca-ccee?q=&dtIni=&dtFim=&structure=ccee-noticias&ordenacao=Mais%20recentes",
+              "a[href*='/-/']"), coletor_google_news(gn("ccee.org.br"))),
+          critica=True, limite=10),
+    Fonte("ONS", "Operação do Sistema", "https://www.ons.org.br/paginas/imprensa/noticias",
+          coletor_google_news(gn("ons.org.br")), ler_artigo=False, limite=10),
+    Fonte("Petrobras", "Petróleo e Gás", "https://agencia.petrobras.com.br",
+          coletor_lista_html("https://agencia.petrobras.com.br/", "a[href*='/w/']"), exige_palavra=True, limite=8),
+    Fonte("TAG", "Transporte de Gás", "https://ntag.com.br",
+          com_plano_b(coletor_lista_html("https://ntag.com.br/noticias/", "article"),
+                      coletor_google_news(gn("ntag.com.br"))), limite=5),
+    Fonte("AmE", "Energia Elétrica / AM", "https://website.ambarenergia-am.com.br",
+          coletor_rss("https://website.ambarenergia-am.com.br/feed/"), limite=10),
+    Fonte("Cigás", "Gás Natural / AM", "https://www.cigas.com.br",
+          coletor_rss("https://www.cigas.com.br/blog-feed.xml"), critica=True, limite=10),
+    Fonte("ARSEPAM", "Regulação Estadual / AM", "https://www.arsepam.am.gov.br",
+          coletor_rss("https://www.arsepam.am.gov.br/feed/"), exige_palavra=True, critica=True, limite=10),
+    Fonte("ARSEPAM — Legislação", "Regulação Estadual / AM", "https://www.arsepam.am.gov.br/legislacao/",
+          coletar_arsepam_legislacao, exige_palavra=True, critica=True, ler_artigo=False),
+    Fonte("SEMIG", "Política Energética / AM", "https://www.semig.am.gov.br",
+          coletor_rss("https://www.semig.am.gov.br/feed/"), limite=10),
+    Fonte("SEFAZ-AM", "Tributação / AM", "https://www.sefaz.am.gov.br/noticias",
+          coletor_lista_html("https://www.sefaz.am.gov.br/noticias", "article", "time"),
+          exige_palavra=True, limite=10),
+    Fonte("Seinfra-AM", "Infraestrutura / AM", "https://www.seinfra.am.gov.br",
+          com_plano_b(coletor_rss("https://www.seinfra.am.gov.br/feed/"), coletor_google_news(gn("seinfra.am.gov.br"))),
+          exige_palavra=True, limite=8),
+    Fonte("Prefeitura Manaus", "Gestão Municipal", "https://www.manaus.am.gov.br",
+          coletor_rss("https://www.manaus.am.gov.br/feed/"), exige_palavra=True, limite=15),
+]
+
+
+# ════════════════════════════════════════════════════════════════════════════
+# HISTÓRICO, ESTADO DAS FONTES E SAÍDA
+# ════════════════════════════════════════════════════════════════════════════
+
+def carregar_anterior() -> dict:
+    if ARQ_SAIDA.exists():
+        try:
+            return json.loads(ARQ_SAIDA.read_text(encoding="utf-8"))
+        except ValueError:
+            pass
+    return {}
+
+
+def eh_registro_antigo_de_falha(p: dict) -> bool:
+    t = (p.get("titulo") or "").lower()
+    return "falha temporária" in t or "sem atos relevantes" in t or "verificado hoje" in t
+
 
 def main():
-    inicio = agora_manaus()
-    print(f"\n{'='*55}")
-    print(f"  CEA Radar — Scraping iniciado: {inicio:%d/%m/%Y %H:%M}")
-    print(f"{'='*55}")
+    inicio = agora()
+    print(f"\n{'=' * 60}\n  CEA Radar — coleta iniciada {inicio:%d/%m/%Y %H:%M} (Manaus)\n{'=' * 60}")
+    anterior = carregar_anterior()
+    estado_ant = anterior.get("fontes_status", {})
 
-    scrapers = [
-        scrape_dou,
-        scrape_doe_am,
-        scrape_aneel,
-        scrape_anp,
-        scrape_ana,
-        scrape_ccee,
-        scrape_ons,
-        scrape_petrobras,
-        scrape_tag,
-        scrape_ame,
-        scrape_cigas,
-        scrape_arsepam,
-        scrape_semig,
-        scrape_sefaz_am,
-        scrape_seinfra_am,
-        scrape_prefeitura_manaus,
-        scrape_immu,
-        scrape_implurb,
-    ]
-
-    todas = []
-    falhas = []
-    for fn in scrapers:
+    novas: list[dict] = []
+    status: dict[str, dict] = {}
+    for f in FONTES:
+        print(f"\n[{f.nome}]")
+        ant = estado_ant.get(f.nome, {})
         try:
-            resultado = fn()
-            if resultado:
-                todas.extend(resultado)
-        except Exception as e:
-            nome = fn.__name__.replace("scrape_", "").upper()
-            print(f"  ⚠️  Erro inesperado em {fn.__name__}: {e}")
-            falhas.append(nome)
+            pubs, vistos = f.coletor(f)
+            pubs = pubs[: f.limite]
+            novas.extend(pubs)
+            status[f.nome] = {
+                "ok": True, "url": f.url, "tema": f.tema, "critica": f.critica,
+                "itens_lidos": vistos, "relevantes": len(pubs), "erro": None,
+                "ultima_ok": inicio.strftime("%d/%m/%Y %H:%M"), "falhas_seguidas": 0,
+                "via": "Google Notícias" if any(p.get("via") for p in pubs) else None,
+            }
+            print(f"  ok — {vistos} itens lidos, {len(pubs)} relevantes")
+        except Exception as e:                       # noqa: BLE001 — uma fonte não derruba as outras
+            msg = str(e)[:300] or type(e).__name__
+            status[f.nome] = {
+                "ok": False, "url": f.url, "tema": f.tema, "critica": f.critica,
+                "itens_lidos": 0, "relevantes": 0, "erro": msg,
+                "ultima_ok": ant.get("ultima_ok"), "falhas_seguidas": int(ant.get("falhas_seguidas", 0)) + 1,
+                "via": None,
+            }
+            print(f"  FALHA — {msg}")
 
-    # Ordena por impacto
+    # junta com o histórico (mesma URL = mesma publicação; mantém a 1ª coleta)
+    por_id: dict[str, dict] = {}
+    for p in anterior.get("publicacoes", []):
+        if eh_registro_antigo_de_falha(p) or "id" not in p or p.get("regras") != REGRAS_VERSAO:
+            continue
+        por_id[p["id"]] = p
+    for p in novas:
+        if p["id"] in por_id:
+            antigo = por_id[p["id"]]
+            p["coletado_em"] = antigo.get("coletado_em", p["coletado_em"])
+            p["notificado"] = antigo.get("notificado", False)
+            if antigo.get("notificado_prazo"):
+                p["notificado_prazo"] = antigo["notificado_prazo"]
+        por_id[p["id"]] = p
+
+    limite_data = hoje() - timedelta(days=DIAS_HISTORICO)
+    vistos_titulo, finais = set(), []
+    for p in sorted(por_id.values(), key=lambda x: (parse_br(x["data"]) or hoje()), reverse=True):
+        d = parse_br(p["data"])
+        if d and d < limite_data:
+            continue
+        chave = sem_acento(p["titulo"].lower())[:90]
+        if chave in vistos_titulo:
+            continue
+        vistos_titulo.add(chave)
+        finais.append(p)
+    finais = finais[:MAX_PUBLICACOES]
+
     ordem = {"critico": 0, "alto": 1, "medio": 2, "baixo": 3}
-    todas.sort(key=lambda p: (ordem.get(p["impacto"], 9), p["data"]))
+    finais.sort(key=lambda p: (ordem.get(p["impacto"], 9), -(parse_br(p["data"]) or hoje()).toordinal()))
 
-    # Remove duplicatas por URL e por título
-    vistos_url   = set()
-    vistos_titulo = set()
-    unicas = []
-    for p in todas:
-        chave_url    = p["url"].strip().lower()
-        chave_titulo = p["titulo"][:80].lower().strip()
-        if chave_url not in vistos_url and chave_titulo not in vistos_titulo:
-            vistos_url.add(chave_url)
-            vistos_titulo.add(chave_titulo)
-            unicas.append(p)
-
-    # Remove entradas de falha se houver dados reais do mesmo órgão
-    orgaos_com_dados = {
-        p["orgao"] for p in unicas
-        if "falha" not in p["titulo"].lower() and "verificado" not in p["titulo"].lower()
-    }
-    unicas_filtradas = [
-        p for p in unicas
-        if not (
-            ("falha" in p["titulo"].lower() or "verificado" in p["titulo"].lower())
-            and p["orgao"] in orgaos_com_dados
-        )
-    ]
-
-    fim = agora_manaus()
-
-    total     = len(unicas_filtradas)
-    criticas  = sum(1 for p in unicas_filtradas if p["impacto"] == "critico")
-    altas     = sum(1 for p in unicas_filtradas if p["impacto"] == "alto")
-    medias    = sum(1 for p in unicas_filtradas if p["impacto"] == "medio")
-    baixas    = sum(1 for p in unicas_filtradas if p["impacto"] == "baixo")
-    consultas = sum(1 for p in unicas_filtradas if "consulta" in p["tags"])
-
-    por_orgao = {}
-    for p in unicas_filtradas:
+    hj = hoje()
+    prazos_ativos = [p for p in finais if p.get("prazo") and parse_br(p["prazo"]) and parse_br(p["prazo"]) >= hj]
+    consultas_abertas = [p for p in prazos_ativos if "consulta" in p["tags"]]
+    falhas = [n for n, s in status.items() if not s["ok"]]
+    por_orgao: dict[str, int] = {}
+    for p in finais:
         por_orgao[p["orgao"]] = por_orgao.get(p["orgao"], 0) + 1
 
+    fim = agora()
     saida = {
-        "ultima_coleta":    fim.strftime("%d/%m/%Y %H:%M"),
-        "mes_ano":          hoje_mes_ano(),
-        "total":            total,
-        "fontes":           len(scrapers),
+        "versao": 2,
+        "ultima_coleta": fim.strftime("%d/%m/%Y %H:%M"),
+        "mes_ano": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"][fim.month - 1]
+        + f"/{fim.year}",
+        "total": len(finais),
+        "fontes": len(FONTES),
+        "fontes_ok": len(FONTES) - len(falhas),
         "fontes_com_falha": falhas,
+        "fontes_status": status,
         "stats": {
-            "critico":           criticas,
-            "alto":              altas,
-            "medio":             medias,
-            "baixo":             baixas,
-            "consultas_abertas": consultas,
+            "critico": sum(p["impacto"] == "critico" for p in finais),
+            "alto": sum(p["impacto"] == "alto" for p in finais),
+            "medio": sum(p["impacto"] == "medio" for p in finais),
+            "baixo": sum(p["impacto"] == "baixo" for p in finais),
+            "consultas_abertas": len(consultas_abertas),
+            "prazos_ativos": len(prazos_ativos),
+            "prazos_15_dias": sum((parse_br(p["prazo"]) - hj).days <= 15 for p in prazos_ativos),
+            "novas_hoje": sum(1 for p in finais if (p.get("coletado_em") or "").startswith(fim.strftime("%d/%m/%Y"))),
         },
-        "por_orgao":    dict(sorted(por_orgao.items(), key=lambda x: x[1], reverse=True)),
-        "publicacoes":  unicas_filtradas,
+        "por_orgao": dict(sorted(por_orgao.items(), key=lambda x: x[1], reverse=True)),
+        "publicacoes": finais,
     }
+    ARQ_SAIDA.parent.mkdir(exist_ok=True)
+    ARQ_SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    out = Path("data/publicacoes.json")
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps(saida, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    print(f"\n{'='*55}")
-    print(f"  ✅ {total} publicações únicas salvas.")
-    print(f"  ⚠️  Críticas: {criticas} | 🔶 Altas: {altas} | 🟡 Médias: {medias}")
-    print(f"  💬 Consultas abertas: {consultas}")
-    if falhas:
-        print(f"  ❌ Fontes com falha: {', '.join(falhas)}")
-    print(f"  🕐 Duração: {(fim - inicio).seconds}s")
-    print(f"  📁 Arquivo: {out}")
-    print(f"{'='*55}\n")
+    print(f"\n{'=' * 60}")
+    print(f"  {len(novas)} publicações relevantes nesta coleta; {len(finais)} no histórico")
+    print(f"  Prazos ativos: {len(prazos_ativos)} | Consultas abertas: {len(consultas_abertas)}")
+    print(f"  Fontes ok: {len(FONTES) - len(falhas)}/{len(FONTES)}" + (f" | Falhas: {', '.join(falhas)}" if falhas else ""))
+    print(f"  Duração: {(fim - inicio).seconds}s\n{'=' * 60}\n")
 
 
 if __name__ == "__main__":
