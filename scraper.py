@@ -36,6 +36,7 @@ ARQ_PALAVRAS = RAIZ / "config" / "palavras_chave.json"
 MANAUS_TZ = timezone(timedelta(hours=-4))
 DIAS_HISTORICO = 120          # publicações mais antigas que isso saem do painel
 MAX_PUBLICACOES = 800
+REGRAS_VERSAO = 3             # suba este número ao mudar filtros/classificação: o histórico antigo é refeito
 IDADE_MAX_NOVA = 45           # na 1ª vez que vemos um item, ignorar se tiver mais de 45 dias
 
 HEADERS = {
@@ -230,7 +231,8 @@ def extrair_prazo(texto: str, data_pub: date | None) -> dict | None:
         if dt:
             trecho = texto[max(0, m.start() - 110):m.end() + 40]
             candidatos.append((dt, trecho))
-    futuros = sorted([c for c in candidatos if base <= c[0] <= base + timedelta(days=400)], key=lambda c: c[0])
+    minimo = base + timedelta(days=1) if data_pub else base
+    futuros = sorted([c for c in candidatos if minimo <= c[0] <= base + timedelta(days=400)], key=lambda c: c[0])
     if futuros:
         dt, trecho = futuros[0]
         trecho = limpa(trecho)
@@ -286,7 +288,7 @@ def classificar(titulo: str, texto: str, prazo: dict | None, data_pub: date | No
     prazo_ativo = bool(prazo_dt and prazo_dt >= hoje())
     recente = bool(data_pub and (hoje() - data_pub).days <= 30)
 
-    if _algum(T_CRITICO, norm_t) or (_algum(T_CRITICO, norm) and prazo_ativo):
+    if _algum(T_CRITICO, norm_t):
         if prazo_ativo or (not prazo_dt and recente):
             nivel = "critico"
         else:
@@ -402,6 +404,9 @@ def _data_iso(s: str) -> date | None:
 # MONTAGEM DE PUBLICAÇÕES
 # ════════════════════════════════════════════════════════════════════════════
 
+FEDERAIS = {"DOU", "ANEEL", "ANP", "ANP — Consultas", "MME", "IBAMA", "ANA", "CCEE", "ONS"}
+
+
 class Fonte:
     """Uma fonte monitorada. `exige_palavra=True` quando o órgão não é do setor
     (ex.: Prefeitura, SEFAZ): aí só entra o que casar com as palavras-chave."""
@@ -438,6 +443,8 @@ def montar(fonte: Fonte, titulo: str, url: str, data_pub: date | None, resumo: s
         return None
     prazo = extrair_prazo(f"{titulo}. {resumo}. {texto}", data_pub)
     impacto = classificar(titulo, f"{resumo} {texto}", prazo, data_pub)
+    if fonte.nome in FEDERAIS and impacto in ("baixo", "medio") and re.search(r"\bAmazonas\b|\bManaus\b", completo):
+        impacto = ORDEM[ORDEM.index(impacto) + 1]    # assunto federal que toca o Amazonas
     desc = resumo or texto[:500]
     pub = {
         "id": hashlib.sha1(url.encode("utf-8")).hexdigest()[:12],
@@ -455,6 +462,7 @@ def montar(fonte: Fonte, titulo: str, url: str, data_pub: date | None, resumo: s
         "prazo_trecho": prazo["trecho"] if prazo else None,
         "prazo_estimado": prazo["estimado"] if prazo else False,
         "coletado_em": agora().strftime("%d/%m/%Y %H:%M"),
+        "regras": REGRAS_VERSAO,
     }
     if tipo:
         pub["tipo"] = tipo
@@ -524,7 +532,11 @@ def coletor_google_news(consulta: str):
         itens = raiz.findall(".//item")
         pubs = []
         for it in itens[: f.limite]:
-            titulo = re.sub(r"\s+-\s+[^-]+$", "", it.findtext("title") or "")
+            titulo = it.findtext("title") or ""
+            for _ in range(3):
+                titulo = re.sub(r"\s+[-–|]\s+(ONS|CCEE|TAG|Seinfra|Operador Nacional do Sistema El[ée]trico)\s*$", "", titulo, flags=re.I)
+            if len(titulo) < 35 or re.search(r"Manual de Procedimentos|^Operador Nacional", titulo):
+                continue
             data = None
             try:
                 data = parsedate_to_datetime(it.findtext("pubDate")).astimezone(MANAUS_TZ).date()
@@ -690,8 +702,9 @@ def coletar_doe_am(f: Fonte) -> tuple[list[dict], int]:
         total += len(atos)
         link_ed = f"{base}/portal/visualizacoes/pdf/{ed['id']}/#e:{ed['id']}"
         for cabecalho, corpo in atos:
-            alvo = f"{cabecalho} {corpo[:2500]}"
-            if not palavras_encontradas(alvo) and not re.search(r"ARSEPAM|CIG[AÁ]S|SEMIG|Amazonas Energia", alvo, re.I):
+            alvo = f"{cabecalho} {corpo[:6000]}"
+            pals = [p for p in palavras_encontradas(alvo) if p["t"] != "Auto de infração"]
+            if not pals and not re.search(r"ARSEPAM|CIG[AÁ]S|SEMIG|Amazonas Energia", alvo, re.I):
                 continue
             chave = cabecalho[:80]
             if chave in vistos:
@@ -766,7 +779,9 @@ def coletar_anp_consultas(f: Fonte) -> tuple[list[dict], int]:
     pubs = []
     for a in links[:6]:                             # as mais recentes
         texto, data = texto_artigo(a["href"])
-        titulo = f"ANP — {a.get_text(' ', strip=True)}: {texto[:140]}" if texto else a.get_text(" ")
+        m = re.search(r"Objetivos?:\s*(.{20,220}?)(?:\.\s|Programa[çc][ãa]o|$)", texto)
+        assunto = m.group(1) if m else ""
+        titulo = f"{a.get_text(' ', strip=True)} — {assunto}" if assunto else a.get_text(" ")
         p = montar(f, titulo, a["href"], data, texto[:500], texto=texto)
         if p:
             pubs.append(p)
@@ -789,7 +804,7 @@ def coletar_arsepam_legislacao(f: Fonte) -> tuple[list[dict], int]:
             continue
         titulo = limpa(a.get_text(" ")) or a["href"].rsplit("/", 1)[-1]
         contexto = limpa(a.parent.get_text(" ")) if a.parent else titulo
-        fonte_tmp = Fonte(f.nome, f.tema, f.url, None, exige_palavra=False, ler_artigo=False)
+        fonte_tmp = Fonte(f.nome, f.tema, f.url, None, exige_palavra=True, ler_artigo=False)
         p = montar(fonte_tmp, f"ARSEPAM — {contexto[:200]}", a["href"], data, contexto, texto=contexto,
                    tipo="Legislação")
         if p:
@@ -876,9 +891,9 @@ FONTES = [
     Fonte("Cigás", "Gás Natural / AM", "https://www.cigas.com.br",
           coletor_rss("https://www.cigas.com.br/blog-feed.xml"), critica=True, limite=10),
     Fonte("ARSEPAM", "Regulação Estadual / AM", "https://www.arsepam.am.gov.br",
-          coletor_rss("https://www.arsepam.am.gov.br/feed/"), critica=True, limite=10),
+          coletor_rss("https://www.arsepam.am.gov.br/feed/"), exige_palavra=True, critica=True, limite=10),
     Fonte("ARSEPAM — Legislação", "Regulação Estadual / AM", "https://www.arsepam.am.gov.br/legislacao/",
-          coletar_arsepam_legislacao, critica=True, ler_artigo=False),
+          coletar_arsepam_legislacao, exige_palavra=True, critica=True, ler_artigo=False),
     Fonte("SEMIG", "Política Energética / AM", "https://www.semig.am.gov.br",
           coletor_rss("https://www.semig.am.gov.br/feed/"), limite=10),
     Fonte("SEFAZ-AM", "Tributação / AM", "https://www.sefaz.am.gov.br/noticias",
@@ -945,7 +960,7 @@ def main():
     # junta com o histórico (mesma URL = mesma publicação; mantém a 1ª coleta)
     por_id: dict[str, dict] = {}
     for p in anterior.get("publicacoes", []):
-        if eh_registro_antigo_de_falha(p) or "id" not in p:
+        if eh_registro_antigo_de_falha(p) or "id" not in p or p.get("regras") != REGRAS_VERSAO:
             continue
         por_id[p["id"]] = p
     for p in novas:
