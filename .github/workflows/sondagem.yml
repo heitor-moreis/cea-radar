@@ -1,0 +1,19 @@
+name: Sondagem das fontes (depuração)
+on:
+  push:
+    branches: [claude/novas-secoes-fontes]
+    paths: [tools/sondagem_urls.txt, tools/sondagem.py]
+jobs:
+  sondagem:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install requests
+      - run: python tools/sondagem.py tools/sondagem_urls.txt
+      - run: |
+          git config user.name "cea-radar-bot"; git config user.email "bot@cea-radar.com"
+          git add -f debug/ && git commit -m "debug: sondagem" && git push
