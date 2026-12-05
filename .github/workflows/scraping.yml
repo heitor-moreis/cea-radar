@@ -5,7 +5,7 @@ on:
     # 3 coletas por dia, todos os dias (horário de Manaus = UTC-4):
     # 06:00, 11:00 e 17:00. O GitHub pode atrasar agendamentos; com 3 horários,
     # um atraso ou pulo não deixa o painel um dia inteiro sem atualizar.
-    - cron: "0 10,15,21 * * *"
+    - cron: "17 11 * * 1-5"      # 07h17 de Manaus, seg a sex: dados prontos antes das 8h (o GitHub pode atrasar)
   workflow_dispatch:           # rodar manualmente pelo GitHub ou pelo botão do site
 
 concurrency:

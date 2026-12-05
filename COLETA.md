@@ -2,7 +2,7 @@
 
 ## Resumo
 
-- `scraper.py` roda no GitHub Actions 3 vezes por dia, todos os dias (06h, 11h e 17h de Manaus) e grava `data/publicacoes.json`.
+- `scraper.py` roda no GitHub Actions uma vez por dia, de segunda a sexta (07h17 de Manaus, para os dados estarem prontos às 8h) e grava `data/publicacoes.json`.
 - O painel (`index.html`) lê esse arquivo. Nada no painel é inventado: prazos, KPIs e o estado das fontes vêm do arquivo.
 - As palavras-chave ficam em `config/palavras_chave.json` (69 termos em 7 categorias, incluindo **Segurança**). O scraper e a tela "Temas & Palavras-chave" usam a mesma lista.
 
