@@ -2,6 +2,8 @@
 <html lang="pt-BR">
  <head>
   <meta charset="utf-8"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
   <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0" name="viewport"/>
   <title>
    CEA Radar Regulatório
@@ -602,13 +604,13 @@ input:checked+.tgl-t::before{left:19px}
       <label>
        E-mail corporativo
       </label>
-      <input id="loginEmail" placeholder="usuario@cea-termoeletrica.com.br" type="email" value="fernandomelo@cea-termoeletrica.com.br"/>
+      <input id="loginEmail" placeholder="usuario@cea-termoeletrica.com.br" type="email" autocomplete="username"/>
      </div>
      <div class="lc-field">
       <label>
        Senha
       </label>
-      <input id="loginPass" type="password" value="fernandomelo01"/>
+      <input id="loginPass" type="password" autocomplete="current-password"/>
       <div class="lc-err" id="loginErr">
        E-mail ou senha incorretos. Tente novamente.
       </div>
@@ -2997,10 +2999,25 @@ input:checked+.tgl-t::before{left:19px}
    </div>
   </div>
   <script>
-   const GH_TOKEN   = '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';
-const GH_OWNER   = 'heitor-moreis';
-const GH_REPO    = 'cea-radar';
-const GH_WORKFLOW = 'scraping.yml';
+   // ══ SEGURANÇA ══
+// Nenhum token, senha ou chave pode ficar neste arquivo: tudo aqui é público.
+// O botão "Atualizar dados" chama um backend (função do Cloudflare Pages em functions/api/disparar.js)
+// que guarda o token do GitHub como segredo. Deixe vazio para desativar o disparo manual.
+const SCRAPE_ENDPOINT = ''; // ex.: '/api/disparar' depois de publicar functions/api/disparar.js no Cloudflare Pages
+
+// Escapa texto antes de colocá-lo em innerHTML (títulos e textos vêm de sites externos).
+function esc(v){
+  return String(v ?? '').replace(/[&<>"'`]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','`':'&#96;'}[c]));
+}
+// Argumento seguro para atributos onclick="f(...)": string JS escapada e depois HTML-escapada.
+function jsArg(v){
+  return esc(JSON.stringify(String(v ?? '')).replace(/</g,'\u003c'));
+}
+// Só aceita links http(s); bloqueia javascript:, data: etc.
+function safeUrl(u){
+  try { const x = new URL(String(u ?? '').trim()); return (x.protocol === 'https:' || x.protocol === 'http:') ? x.href : ''; }
+  catch(e){ return ''; }
+}
 
 async function dispararScraping() {
   const btn      = document.getElementById('btnScraping');
@@ -3025,7 +3042,7 @@ async function dispararScraping() {
     : ['ANEEL — Agência Nacional de Energia Elétrica','ANP — Agência Nacional do Petróleo e Gás','CCEE — Câmara de Comercialização de Energia','ONS — Operador Nacional do Sistema Elétrico','DOE-AM — Diário Oficial do Amazonas','ARSEPAM — Legislação'];
 
   logEl.innerHTML = nomesFontes.map((n, i) =>
-    `<div class="scrape-log-item" id="scrapeLogItem${i}" style="animation-delay:${(i*0.04).toFixed(2)}s"><span class="scrape-log-check">✓</span><span>Verificando ${n}…</span></div>`
+    `<div class="scrape-log-item" id="scrapeLogItem${i}" style="animation-delay:${(i*0.04).toFixed(2)}s"><span class="scrape-log-check">✓</span><span>Verificando ${esc(n)}…</span></div>`
   ).join('');
   titleEl.textContent = 'Verificando fontes regulatórias…';
   subEl.textContent   = 'Revisando diários oficiais, portais e documentos PDF em busca de novas publicações e palavras-chave.';
@@ -3059,25 +3076,20 @@ async function dispararScraping() {
   }, 300);
 
   try {
-    const resp = await fetch(
-      `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`,
-      {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${GH_TOKEN}`,
-          'Accept': 'application/vnd.github+json',
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ ref: 'main' }),
-      }
-    );
-    if (resp.status !== 204) throw new Error(`Status ${resp.status}`);
+    if (!SCRAPE_ENDPOINT) throw new Error('Disparo manual não configurado (SCRAPE_ENDPOINT vazio).');
+    const resp = await fetch(SCRAPE_ENDPOINT, {
+      method: 'POST',
+      credentials: 'include', // cookie do Cloudflare Access identifica o usuário
+      headers: { 'Content-Type': 'application/json' },
+      body: '{}',
+    });
+    if (!resp.ok) throw new Error(`Status ${resp.status}`);
   } catch (e) {
     console.error('Erro ao disparar scraping:', e);
     apiFailed = true;
   }
 
-  const remaining = Math.max(0, MIN_MS - (Date.now() - startTs));
+  const remaining = apiFailed ? 0 : Math.max(0, MIN_MS - (Date.now() - startTs));
   await new Promise(res => setTimeout(res, remaining));
 
   clearInterval(stepTimer);
@@ -3089,7 +3101,7 @@ async function dispararScraping() {
 
   if (apiFailed) {
     titleEl.textContent = '❌ Não foi possível concluir a verificação';
-    subEl.textContent   = 'Tente novamente em instantes. Nenhum dado foi alterado.';
+    subEl.textContent   = SCRAPE_ENDPOINT ? 'Tente novamente em instantes. Nenhum dado foi alterado.' : 'O disparo manual está desativado. A coleta automática continua rodando de segunda a sexta.';
     label.textContent   = '🔄 Atualizar dados';
     btn.disabled = false;
     btn.style.opacity = '1';
@@ -3129,14 +3141,20 @@ async function dispararScraping() {
   setTimeout(() => modal.classList.remove('show'), 3000);
 }
   
-const USERS = [
-  {email:'fernandomelo@cea-termoeletrica.com.br', pass:'fernandomelo01', name:'Fernando Melo'},
-  {email:'analista@cea.com.br', pass:'password', name:'Analista Regulatório'}
-];
+// ATENÇÃO: esta tela NÃO protege o site. Tudo que roda no navegador pode ser burlado.
+// A proteção real deve vir de fora da página: Cloudflare Access (só e-mails da CEA)
+// ou Supabase Auth com RLS. Aqui só se exige um e-mail corporativo para exibir o nome.
+const DOMINIOS_PERMITIDOS = ['cea-termoeletrica.com.br'];
+function nomeDoEmail(email){
+  return email.split('@')[0].split(/[._-]+/).filter(Boolean)
+    .map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ') || 'Usuário';
+}
 function doLogin(){
   const email=document.getElementById('loginEmail').value.trim().toLowerCase();
   const pass=document.getElementById('loginPass').value;
-  const user=USERS.find(u=>u.email===email&&u.pass===pass);
+  const dominioOk=DOMINIOS_PERMITIDOS.some(d=>email.endsWith('@'+d));
+  const user=(dominioOk && pass.length>0) ? {email, name:nomeDoEmail(email)} : null;
+  document.getElementById('loginPass').value='';
   const err=document.getElementById('loginErr');
   if(user){
     err.style.display='none';
@@ -3228,11 +3246,11 @@ function renderDbAlertas() {
     <div class="a-item">
       <div class="a-bar ${imp[p.impacto]}"></div>
       <div class="a-cnt">
-        <div class="a-title">${p.titulo}</div>
+        <div class="a-title">${esc(p.titulo)}</div>
         <div class="a-meta">
-          <span class="a-src">${p.orgao}</span>
-          <span>${p.data}</span><span>·</span>
-          <span>${p.tema}</span>
+          <span class="a-src">${esc(p.orgao)}</span>
+          <span>${esc(p.data)}</span><span>·</span>
+          <span>${esc(p.tema)}</span>
         </div>
       </div>
       <span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>
@@ -3277,12 +3295,12 @@ function renderPrazos() {
 
   const renderItem = (p, id) => `
     <div class="d-item ${p.dias <= 14 ? 'urg' : ''}" data-id="${id}">
-      <div class="d-cnt"><div class="d-num">${p.dias}</div><div class="d-unit">dias</div></div>
+      <div class="d-cnt"><div class="d-num">${esc(p.dias)}</div><div class="d-unit">dias</div></div>
       <div class="d-info">
-        <div class="d-title">${p.titulo.substring(0,80)}</div>
-        <div class="d-meta">Prazo: ${p.prazoStr !== '—' ? p.prazoStr : 'estimado'} · ${p.orgao}</div>
+        <div class="d-title">${esc(p.titulo.substring(0,80))}</div>
+        <div class="d-meta">Prazo: ${esc(p.prazoStr !== '—' ? p.prazoStr : 'estimado')} · ${esc(p.orgao)}</div>
       </div>
-      <div class="d-arrow" onclick="askCompleteDeadline(${id},'${p.titulo.substring(0,60).replace(/'/g,"\\'")}')">→</div>
+      <div class="d-arrow" onclick="askCompleteDeadline(${id},${jsArg(p.titulo.substring(0,60))})">→</div>
     </div>`;
 
   listCrit.innerHTML = criticos.length
@@ -3309,10 +3327,10 @@ function renderNotificacoes() {
       <div class="np-dot ${imp[p.impacto]}"></div>
       <div class="np-text">
         <div class="np-msg">
-          <span style="font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--navy);color:var(--cyanL);padding:1px 6px;border-radius:4px;margin-right:5px">${p.orgao}</span>
-          ${p.titulo.substring(0,90)}
+          <span style="font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--navy);color:var(--cyanL);padding:1px 6px;border-radius:4px;margin-right:5px">${esc(p.orgao)}</span>
+          ${esc(p.titulo.substring(0,90))}
         </div>
-        <div class="np-time">${p.data}</div>
+        <div class="np-time">${esc(p.data)}</div>
       </div>
     </div>`).join('');
   updatePip();
@@ -3484,11 +3502,11 @@ function renderCompleted(){
   }
   tbody.innerHTML=completedDeadlines.map(d=>`
     <tr>
-      <td class="td-title">${d.title}</td>
+      <td class="td-title">${esc(d.title)}</td>
       <td style="font-size:11.5px;color:var(--tm)">—</td>
-      <td class="td-date">${d.dateStr}</td>
+      <td class="td-date">${esc(d.dateStr)}</td>
       <td style="font-size:11.5px;color:var(--navyL);font-weight:600">Fernando Melo</td>
-      <td><span class="completed-badge">${d.expiry}</span></td>
+      <td><span class="completed-badge">${esc(d.expiry)}</span></td>
     </tr>`).join('');
 }
 
@@ -3500,10 +3518,10 @@ function renderPub(filter){
   const filtered=filter==='todos'?PUBLICACOES:PUBLICACOES.filter(p=>p.tags.includes(filter));
   tbody.innerHTML=filtered.map((p,i)=>`
     <tr>
-      <td class="td-title">${p.titulo}</td>
-      <td class="td-src">${p.orgao}</td>
-      <td>${p.tema}</td>
-      <td class="td-date">${p.data}</td>
+      <td class="td-title">${esc(p.titulo)}</td>
+      <td class="td-src">${esc(p.orgao)}</td>
+      <td>${esc(p.tema)}</td>
+      <td class="td-date">${esc(p.data)}</td>
       <td><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span></td>
       <td class="td-act">
         <button class="row-btn" title="Ver detalhes e acessar fonte" onclick="openPubModal(${PUBLICACOES.indexOf(p)})">👁</button>
@@ -3524,15 +3542,17 @@ function openPubModal(idx){
   const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
   document.getElementById('pubModalTitle').textContent=p.titulo;
   document.getElementById('pubModalMeta').innerHTML=`
-    <span class="a-src">${p.orgao}</span>
+    <span class="a-src">${esc(p.orgao)}</span>
     <span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>
-    <span style="font-size:11px;color:var(--tm)">${p.data}</span>
-    <span style="font-size:11px;color:var(--tm)">${p.tema}</span>`;
+    <span style="font-size:11px;color:var(--tm)">${esc(p.data)}</span>
+    <span style="font-size:11px;color:var(--tm)">${esc(p.tema)}</span>`;
   document.getElementById('pubModalDesc').textContent=p.desc||'Consulte a fonte oficial para mais detalhes sobre esta publicação.';
   const linkEl=document.getElementById('pubModalLink');
-  const temUrl=p.url && p.url.trim()!=='' && p.url.trim()!=='#';
+  const urlSegura=safeUrl(p.url);
+  const temUrl=urlSegura!=='';
   if(temUrl){
-    linkEl.href=p.url;
+    linkEl.href=urlSegura;
+    linkEl.rel='noopener noreferrer';
     linkEl.target='_blank';
     linkEl.rel='noopener';
     linkEl.classList.remove('disabled');
@@ -3555,7 +3575,7 @@ function closePubModalBtn(){document.getElementById('pubModal').classList.remove
   const cont=document.getElementById('alertasList');
   ALERTAS.forEach(a=>{
     const d=document.createElement('div');d.className='alerta-card';
-    d.innerHTML=`<div class="alerta-row"><div class="alerta-left"><div class="alerta-name">🔔 ${a.nome}</div><div class="alerta-desc">${a.desc}</div></div><div class="alerta-actions"><span class="tag ${a.tagCls}">${a.tag}</span><span style="font-size:11px;color:var(--tm);white-space:nowrap">${a.canal}</span><label class="tgl"><input type="checkbox" ${a.ativo?'checked':''}/><div class="tgl-t"></div></label><button class="row-btn" title="Editar">✏</button></div></div><div style="padding:0 20px 12px;font-size:11px;color:var(--tm)">Última ativação: <b style="color:var(--th)">${a.ultima}</b></div>`;
+    d.innerHTML=`<div class="alerta-row"><div class="alerta-left"><div class="alerta-name">🔔 ${esc(a.nome)}</div><div class="alerta-desc">${esc(a.desc)}</div></div><div class="alerta-actions"><span class="tag ${a.tagCls}">${esc(a.tag)}</span><span style="font-size:11px;color:var(--tm);white-space:nowrap">${esc(a.canal)}</span><label class="tgl"><input type="checkbox" ${a.ativo?'checked':''}/><div class="tgl-t"></div></label><button class="row-btn" title="Editar">✏</button></div></div><div style="padding:0 20px 12px;font-size:11px;color:var(--tm)">Última ativação: <b style="color:var(--th)">${esc(a.ultima)}</b></div>`;
     cont.appendChild(d);
   });
 })();
@@ -3573,10 +3593,10 @@ function closePubModalBtn(){document.getElementById('pubModal').classList.remove
     if (!el) return;
     el.innerHTML = fontes.map(f => `
       <div class="fnt-row">
-        <div class="fnt-ico ${f.tipo}">🏛️</div>
+        <div class="fnt-ico ${esc(f.tipo)}">🏛️</div>
         <div class="fnt-info">
-          <div class="fnt-nome">${f.nome}</div>
-          <div class="fnt-url">${f.cat} · Frequência ${f.freq}</div>
+          <div class="fnt-nome">${esc(f.nome)}</div>
+          <div class="fnt-url">${esc(f.cat)} · Frequência ${esc(f.freq)}</div>
         </div>
         <div class="fnt-status">
           <span class="fnt-last">Ativa</span>
@@ -3591,9 +3611,9 @@ function closePubModalBtn(){document.getElementById('pubModal').classList.remove
   const cloud=document.getElementById('kwCloud');
   KEYWORDS.forEach(kw=>{
     const el=document.createElement('div');
-    el.className=`kw-tag ${kw.c}`;
+    el.className=`kw-tag ${esc(kw.c)}`;
     el.innerHTML=kw.custom
-      ? `${kw.t}<span class="kw-remove" onclick="removeKeyword(event,'${kw.t}',this.parentElement)">✕</span>`
+      ? `${esc(kw.t)}<span class="kw-remove" onclick="removeKeyword(event,${jsArg(kw.t)},this.parentElement)">✕</span>`
       : kw.t;
     el.onclick=(e)=>{
       if(e.target.classList.contains('kw-remove'))return;
@@ -3621,7 +3641,7 @@ function showKwDetail(term,el){
   if(pubs.length===0){pubsEl.innerHTML='<div class="kwd-no-pub">Nenhuma publicação recente para esta palavra-chave.</div>';}
   else{
     const imp={critico:'crit',alto:'alto',medio:'med',baixo:'low'};const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
-    pubsEl.innerHTML=pubs.map(p=>`<div class="kwd-pub-item"><div><div class="kwd-pub-title">${p.titulo}</div><div class="kwd-pub-meta"><span class="a-src">${p.orgao}</span><span>${p.data}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>${p.prazo?`<span class="kwd-deadline">Prazo: ${p.prazo}</span>`:''}</div></div></div>`).join('');
+    pubsEl.innerHTML=pubs.map(p=>`<div class="kwd-pub-item"><div><div class="kwd-pub-title">${esc(p.titulo)}</div><div class="kwd-pub-meta"><span class="a-src">${esc(p.orgao)}</span><span>${esc(p.data)}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span>${p.prazo?`<span class="kwd-deadline">Prazo: ${esc(p.prazo)}</span>`:''}</div></div></div>`).join('');
   }
   document.getElementById('kwDetail').classList.add('show');
 }
@@ -3644,8 +3664,8 @@ function addKeyword(){
   // adiciona tag na nuvem
   const cloud=document.getElementById('kwCloud');
   const el=document.createElement('div');
-  el.className=`kw-tag ${kw.c}`;
-  el.innerHTML=`${kw.t}<span class="kw-remove" onclick="removeKeyword(event,'${kw.t}',this.parentElement)">✕</span>`;
+  el.className=`kw-tag ${esc(kw.c)}`;
+  el.innerHTML=`${esc(kw.t)}<span class="kw-remove" onclick="removeKeyword(event,${jsArg(kw.t)},this.parentElement)">✕</span>`;
   el.onclick=(e)=>{if(!e.target.classList.contains('kw-remove'))showKwDetail(kw.t,el);};
   cloud.appendChild(el);
 
@@ -3674,7 +3694,7 @@ function renderKwCats(){
   Object.entries(cats).forEach(([name,count])=>{
     const d=document.createElement('div');
     d.style.cssText='display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--brd2)';
-    d.innerHTML=`<span style="font-size:12.5px;font-weight:500;color:var(--th)">${name}</span><span style="font-size:11px;font-weight:700;color:var(--tm)">${count} termos</span>`;
+    d.innerHTML=`<span style="font-size:12.5px;font-weight:500;color:var(--th)">${esc(name)}</span><span style="font-size:11px;font-weight:700;color:var(--tm)">${esc(count)} termos</span>`;
     catsEl.appendChild(d);
   });
 }
@@ -3725,11 +3745,11 @@ function renderRelatorios() {
   if (toEl) {
     toEl.innerHTML = top5.map(([org, cnt]) => `
       <div class="rel-bar-row" style="margin-bottom:6px">
-        <span class="rel-bar-lbl" style="width:70px;font-size:10.5px">${org}</span>
+        <span class="rel-bar-lbl" style="width:70px;font-size:10.5px">${esc(org)}</span>
         <div class="rel-bar-track">
           <div class="rel-bar-fill crit" style="width:${Math.round(cnt/maxV*100)}%;background:var(--navyL)"></div>
         </div>
-        <span class="rel-bar-num">${cnt}</span>
+        <span class="rel-bar-num">${esc(cnt)}</span>
       </div>`).join('');
   }
 
@@ -3743,7 +3763,7 @@ function renderRelatorios() {
 
     ins.innerHTML = [
       `<div class="rel-insight">📌 <b>${total} publicações</b> foram coletadas no período. ${criticas > 0 ? `<b>${criticas} delas são críticas</b> e requerem atenção imediata da equipe regulatória.` : 'Nenhuma publicação crítica identificada no período.'}</div>`,
-      orgMaisCritico ? `<div class="rel-insight">⚠️ O órgão com mais publicações críticas é <b>${orgMaisCritico[0]}</b> (${orgMaisCritico[1]} publicações críticas). Recomenda-se acompanhamento prioritário.</div>` : '',
+      orgMaisCritico ? `<div class="rel-insight">⚠️ O órgão com mais publicações críticas é <b>${esc(orgMaisCritico[0])}</b> (${esc(orgMaisCritico[1])} publicações críticas). Recomenda-se acompanhamento prioritário.</div>` : '',
       `<div class="rel-insight">🌐 O sistema monitorou <b>${FONTES ? FONTES.length : 18} fontes</b> neste ciclo, incluindo diários oficiais federais e estaduais, agências reguladoras, empresas do setor e órgãos municipais.</div>`,
     ].join('');
   }
@@ -3797,12 +3817,12 @@ function renderCompleted() {
     const expSoon = expDate && (expDate - hoje) / 86400000 <= 7;
     return `
       <tr>
-        <td class="td-title">${d.title}</td>
-        <td class="td-src">${d.orgao || '—'}</td>
-        <td class="td-date">${d.dateStr}</td>
-        <td style="font-size:11.5px;color:var(--navyL);font-weight:600">${d.user || 'Fernando Melo'}</td>
-        <td><span class="${expSoon ? 'prc-exp-warn' : 'completed-badge'}">${d.expiry || '—'}</span></td>
-        <td class="td-act"><button class="row-btn" title="Remover do histórico" onclick="removerConcluido('${d.id}')">🗑</button></td>
+        <td class="td-title">${esc(d.title)}</td>
+        <td class="td-src">${esc(d.orgao || '—')}</td>
+        <td class="td-date">${esc(d.dateStr)}</td>
+        <td style="font-size:11.5px;color:var(--navyL);font-weight:600">${esc(d.user || 'Fernando Melo')}</td>
+        <td><span class="${expSoon ? 'prc-exp-warn' : 'completed-badge'}">${esc(d.expiry || '—')}</span></td>
+        <td class="td-act"><button class="row-btn" title="Remover do histórico" onclick="removerConcluido(${jsArg(d.id)})">🗑</button></td>
       </tr>`;
   }).join('');
 }
@@ -3850,10 +3870,10 @@ function renderFontes() {
     if (!el) return;
     el.innerHTML = fontes.map(f => `
       <div class="fnt-row">
-        <div class="fnt-ico ${f.tipo}">${f.ico}</div>
+        <div class="fnt-ico ${esc(f.tipo)}">${esc(f.ico)}</div>
         <div class="fnt-info">
-          <div class="fnt-nome">${f.nome}</div>
-          <div class="fnt-url">${f.url}</div>
+          <div class="fnt-nome">${esc(f.nome)}</div>
+          <div class="fnt-url">${esc(f.url)}</div>
         </div>
         <div class="fnt-status">
           <span class="fnt-last">Hoje 08:00</span>
@@ -3876,7 +3896,7 @@ function globalSearch(val){
 function renderPubData(data){
   const tbody=document.getElementById('pubTbody');
   const imp={critico:'crit',alto:'alto',medio:'med',baixo:'low'};const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
-  tbody.innerHTML=data.map(p=>`<tr><td class="td-title">${p.titulo}</td><td class="td-src">${p.orgao}</td><td>${p.tema}</td><td class="td-date">${p.data}</td><td><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span></td><td class="td-act"><button class="row-btn" onclick="openPubModal(${PUBLICACOES.indexOf(p)})">👁</button><button class="row-btn">⬇</button></td></tr>`).join('');
+  tbody.innerHTML=data.map(p=>`<tr><td class="td-title">${esc(p.titulo)}</td><td class="td-src">${esc(p.orgao)}</td><td>${esc(p.tema)}</td><td class="td-date">${esc(p.data)}</td><td><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span></td><td class="td-act"><button class="row-btn" onclick="openPubModal(${PUBLICACOES.indexOf(p)})">👁</button><button class="row-btn">⬇</button></td></tr>`).join('');
 }
 
 // ══ CHARTS ══
@@ -3956,12 +3976,12 @@ function popularOrgaoDropdown() {
   const orgaos = Object.entries(contagem).sort((a, b) => b[1] - a[1]);
 
   lista.innerHTML = orgaos.map(([orgao, cnt]) => `
-    <div class="orgao-dd-item" onclick="toggleOrgao('${orgao.replace(/'/g,"\\'")}',this)">
-      <input type="checkbox" id="chk_${orgao.replace(/\s/g,'_')}"
+    <div class="orgao-dd-item" onclick="toggleOrgao(${jsArg(orgao)},this)">
+      <input type="checkbox" id="chk_${esc(orgao.replace(/\W/g,'_'))}"
         ${orgaosSelecionados.has(orgao) ? 'checked' : ''}
-        onclick="event.stopPropagation();toggleOrgao('${orgao.replace(/'/g,"\\'")}',this.closest('.orgao-dd-item'))"/>
-      <label for="chk_${orgao.replace(/\s/g,'_')}">${orgao}</label>
-      <span class="orgao-dd-count">${cnt}</span>
+        onclick="event.stopPropagation();toggleOrgao(${jsArg(orgao)},this.closest('.orgao-dd-item'))"/>
+      <label for="chk_${esc(orgao.replace(/\W/g,'_'))}">${esc(orgao)}</label>
+      <span class="orgao-dd-count">${esc(cnt)}</span>
     </div>`).join('');
 }
 
@@ -4061,7 +4081,7 @@ function showBarPopup(evt,orgao){
   const imp={critico:'crit',alto:'alto',medio:'med',baixo:'low'};const lbl={critico:'Crítico',alto:'Alto',medio:'Médio',baixo:'Baixo'};
   if(pubs.length===0){list.innerHTML='<div style="padding:20px;text-align:center;color:var(--tm);font-size:12px">Sem publicações detalhadas para este órgão.</div>';}
   else{
-    list.innerHTML=pubs.map(p=>`<div class="bp-item" onclick="openPubModal(${PUBLICACOES.indexOf(p)});closeBarPopup()"><div class="bp-item-title">${p.titulo}</div><div class="bp-item-meta"><span class="a-src">${p.orgao}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span><span>${p.data}</span></div></div>`).join('');
+    list.innerHTML=pubs.map(p=>`<div class="bp-item" onclick="openPubModal(${PUBLICACOES.indexOf(p)});closeBarPopup()"><div class="bp-item-title">${esc(p.titulo)}</div><div class="bp-item-meta"><span class="a-src">${esc(p.orgao)}</span><span class="bdg ${imp[p.impacto]}">${lbl[p.impacto]}</span><span>${esc(p.data)}</span></div></div>`).join('');
   }
   // position near click
   const chart=document.getElementById('barChart').getBoundingClientRect();
