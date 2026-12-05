@@ -1,0 +1,369 @@
+//BKP - 07/02/2023
+// var busy = false;
+// var noticiasLoad = function (clientID, idioma, dataInicio, dataFim, titulo, paginacao) {
+//   if (spCtx == null) {
+//     setTimeout(function () {
+//       noticiasLoad(clientID, idioma, dataInicio, dataFim, titulo, paginacao);
+//     }, 10);
+//     return false;
+//   }
+
+//   var oWeb = spCtx.get_web();
+//   var oList = oWeb.get_lists().getByTitle('Páginas');
+//   var query = '' + "<View Scope='Recursive'>" + '   <Query>' + noticiasLoadFilter(dataInicio, dataFim, titulo) + '       <OrderBy>' + "           <FieldRef Name='PublicarEm' Ascending='desc' />" + '       </OrderBy>' + '   </Query>' + '   <RowLimit>10</RowLimit>' + '</View>';
+
+//   var oQuery = new SP.CamlQuery();
+//   if (paginacao) {
+//     oQuery.set_listItemCollectionPosition(paginacao);
+//   }
+//   oQuery.set_viewXml(query);
+//   oQuery.set_folderServerRelativeUrl(site + '/Paginas/Noticias');
+//   var oItemsCollection = oList.getItems(oQuery);
+
+//   var spCtxProp = {};
+//   spCtxProp.Variable = oItemsCollection;
+//   spCtxProp.Callback = noticiasCallback;
+//   spCtxProp.Parameters = {
+//     clientID: clientID,
+//     idioma: idioma,
+//     dataInicio: dataInicio,
+//     dataFim: dataFim,
+//     titulo: titulo,
+//     pagination: paginacao,
+//   };
+//   spCtxProps.push(spCtxProp);
+
+//   if (isReady) sharePointReady();
+
+//   $('#s4-workspace').on('scroll', function () {
+//     if (!busy && $('#noticias_' + clientID + ' div.vermais').offset().top > 0 && $('#noticias_' + clientID + ' div.vermais').offset().top < $(window).height()) {
+//       $('#noticias_' + clientID + ' div.vermais').trigger('click');
+//     }
+//   });
+
+//   $(document).on('scroll', function () {
+//     if (!busy && $('#noticias_' + clientID + ' div.vermais').offset().top > 0 && $('#noticias_' + clientID + ' div.vermais').offset().top < $(document).scrollTop() + $(window).height()) {
+//       $('#noticias_' + clientID + ' div.vermais').trigger('click');
+//     }
+//   });
+// };
+
+// var noticiasCallback = function (oItemsCollection, parameters) {
+//   if (oItemsCollection != null && oItemsCollection.get_count() > 0) {
+//     var nextPagingInfo = '';
+//     var lstObj = new Array();
+//     var listItemEnumerator = oItemsCollection.getEnumerator();
+//     while (listItemEnumerator.moveNext()) {
+//       var oItem = listItemEnumerator.get_current();
+//       lstObj.push(populate(oItem));
+//     }
+
+//     if (oItemsCollection.get_listItemCollectionPosition()) {
+//       nextPagingInfo = oItemsCollection.get_listItemCollectionPosition();
+//       $('#noticias_' + parameters.clientID + ' div.vermais').show();
+//     } else {
+//       $('#noticias_' + parameters.clientID + ' div.vermais').hide();
+//     }
+
+//     var obj = $('#noticias_' + parameters.clientID + ' .list-noticias');
+
+//     if (lstHtml[parameters.clientID] == undefined) {
+//       lstHtml[parameters.clientID] = obj.html();
+//     }
+
+//     var html = lstHtml[parameters.clientID];
+
+//     var content = '';
+//     for (var i = 0; i < lstObj.length; i++) {
+//       var part = html;
+//       var d = convertDate(lstObj[i].PublicarEm);
+//       part = part.split('{{title}}').join(lstObj[i].Title);
+//       part = part.split('{{resumo}}').join(lstObj[i].Resumo || '');
+//       part = part.split('{{dia}}').join(d.dd);
+//       part = part.split('{{mes}}').join(d.AM);
+//       part = part.split('{{link}}').join(lstObj[i].FileRef);
+//       content += part;
+//     }
+
+//     if (parameters.pagination) {
+//       obj.append(content);
+//     } else {
+//       obj.html(content);
+//     }
+//     $('#noticias_' + parameters.clientID + ' span.nenhum').hide();
+//   } else {
+//     $('#noticias_' + parameters.clientID + ' .list-noticias .noticia').remove();
+//     $('#noticias_' + parameters.clientID + ' span.nenhum').show();
+//     $('#noticias_' + parameters.clientID + ' div.vermais').hide();
+//   }
+//   $('#noticias_' + parameters.clientID + '').show();
+
+//   $('#noticias_' + parameters.clientID + ' div.buscar').unbind();
+//   $('#noticias_' + parameters.clientID + ' div.buscar').on('click', function () {
+//     var titulo = $('#noticias_' + parameters.clientID + " input[name='termo']").val();
+//     var dataInicio = $('#noticias_' + parameters.clientID + " input[name='dataInicio']")
+//       .datepicker()
+//       .data('datepicker');
+//     dataInicio = dataInicio.selectedDates != null && dataInicio.selectedDates.length ? dataInicio.selectedDates[0] : '';
+//     var dataFim = $('#noticias_' + parameters.clientID + " input[name='dataFim']")
+//       .datepicker()
+//       .data('datepicker');
+//     dataFim = dataFim.selectedDates != null && dataFim.selectedDates.length ? addDays(dataFim.selectedDates[0], 1) : '';
+
+//     noticiasLoad(parameters.clientID, parameters.idioma, dataInicio, dataFim, titulo, false);
+//   });
+
+//   $('#noticias_' + parameters.clientID + ' div.vermais').unbind();
+//   $('#noticias_' + parameters.clientID + ' div.vermais').on('click', function () {
+//     busy = true;
+//     noticiasLoad(parameters.clientID, parameters.idioma, parameters.dataInicio, parameters.dataFim, parameters.titulo, nextPagingInfo);
+//   });
+
+//   $('#noticias_' + parameters.clientID + ' input.data').datepicker({
+//     language: parameters.idioma,
+//     maxDate: new Date(),
+//   });
+
+//   busy = false;
+// };
+
+// var addDays = function (date, days) {
+//   var result = new Date(date);
+//   result.setDate(result.getDate() + days);
+//   return result;
+// };
+
+// var noticiasLoadFilter = function (dataInicio, dataFim, titulo) {
+//   var filtros = [];
+
+//   filtros.push('<Eq>' + "	<FieldRef Name='ContentType' />" + "	<Value Type='Computed'>Página de Notícia</Value>" + '</Eq>');
+
+//   if (dataInicio != '') {
+//     filtros.push('<Geq>' + "	<FieldRef Name='PublicarEm' />" + "	<Value IncludeTimeValue='TRUE' Type='DateTime'>" + convertDate(dataInicio).CAML + '</Value>' + '</Geq>');
+//   }
+
+//   if (dataFim != '') {
+//     filtros.push('<Leq>' + "	<FieldRef Name='PublicarEm' />" + "	<Value IncludeTimeValue='TRUE' Type='DateTime'>" + convertDate(dataFim).CAML + '</Value>' + '</Leq>');
+//   }
+
+//   if (titulo != '') {
+//     filtros.push('<Contains> ' + "   <FieldRef Name='Title' />" + "   <Value Type='Text'>" + titulo + '</Value>' + '</Contains>');
+//   }
+
+//   filtros.push('<Leq>' + "	<FieldRef Name='PublicarEm' />" + "	<Value IncludeTimeValue='TRUE' Type='DateTime'>" + convertDate().CAML + '</Value>' + '</Leq>');
+
+//   filtros.push('<Or>' + '	<Geq>' + "		<FieldRef Name='ExpirarEm' />" + "	    <Value IncludeTimeValue='TRUE' Type='DateTime'>" + convertDate().CAML + '</Value>' + '	</Geq>' + '   <IsNull>' + "   	<FieldRef Name='ExpirarEm' />" + '   </IsNull>' + '</Or>');
+
+//   var where = '';
+//   if (filtros.length) {
+//     where += '<Where>';
+//   }
+
+//   for (var i = 0; i < filtros.length; i++) {
+//     if (i != filtros.length - 1) {
+//       where += '<And>';
+//     }
+
+//     where += filtros[i];
+//   }
+
+//   for (var i = 1; i < filtros.length; i++) {
+//     where += '</And>';
+//   }
+
+//   if (filtros.length) {
+//     where += '</Where>';
+//   }
+
+//   return where;
+// };
+
+//Publicacao Multicanais - 07/02/2023
+let l_isBusy = false;
+let l_domLoaded = false;
+let l_eventsCalled = false;
+let l_template = null;
+let l_skiptoken = null;
+
+document.addEventListener('DOMContentLoaded', async (event) => {
+  l_domLoaded = true;
+});
+
+const m_events = (clientID, idioma) => {
+  const m_getFiltersValues = (filters, values) => {
+    values.dataInicio = (filters.dataInicio.val() && filters.dataInicio.datepicker().data('datepicker').selectedDates[0]) || null;
+    values.dataFim = (filters.dataFim.val() && filters.dataFim.datepicker().data('datepicker').selectedDates) || null;
+    values.busca = filters.busca.val() || null;
+  };
+
+  if (l_eventsCalled) return;
+  l_eventsCalled = true;
+
+  const c_container = $(`div#noticias_${clientID}`);
+  const c_paginationOffset = 0;
+
+  l_template = c_container.find(`.list-noticias`).html();
+  c_container.find(`.list-noticias`).html(``);
+
+  c_container.find(`.nenhum`).hide();
+  c_container.find(`.vermais`).hide();
+
+  const c_filters = {
+    dataInicio: $(`#noticias_${clientID} input[name='dataInicio']`),
+    dataFim: $(`#noticias_${clientID} input[name='dataFim']`),
+    busca: $(`#noticias_${clientID} input[name='termo']`),
+    btnSearch: $(`#noticias_${clientID} div.buscar`),
+    paginationTrigger: (() => {
+      const c_workspace = $(`#s4-workspace`);
+
+      if (c_workspace && c_workspace.length) return c_workspace;
+    })(),
+    paginationTriggerDocument: $(document),
+  };
+
+  const c_values = {
+    dataInicio: null,
+    dataFim: null,
+    busca: null,
+  };
+
+  c_filters.dataInicio.datepicker({
+    language: idioma,
+    maxDate: new Date(),
+  });
+  c_filters.dataFim.datepicker({
+    language: idioma,
+    maxDate: new Date(),
+  });
+
+  c_filters.btnSearch.off(`click`);
+  c_filters.btnSearch.on(`click`, (event) => {
+    event.preventDefault();
+    l_skiptoken = null;
+    c_container.find(`.list-noticias`).html(``);
+    m_getFiltersValues(c_filters, c_values);
+    noticiasLoad(clientID, idioma, c_values);
+  });
+
+  c_filters.paginationTrigger.off(`scroll.pagination`);
+  c_filters.paginationTrigger.on(`scroll.pagination`, (event) => {
+    if (l_isBusy || !l_skiptoken) return;
+
+    if (event.target.scrollTop + event.target.clientHeight >= event.target.scrollHeight - c_paginationOffset) {
+      m_getFiltersValues(c_filters, c_values);
+      noticiasLoad(clientID, idioma, c_values);
+    }
+  });
+
+  c_filters.paginationTriggerDocument.off(`scroll.pagination`);
+  c_filters.paginationTriggerDocument.on(`scroll.pagination`, (event) => {
+    if (l_isBusy || !l_skiptoken) return;
+
+    //if ($(event.target).scrollTop + $(event.target).clientHeight >= $(event.target).scrollHeight - c_paginationOffset) {
+    if ($('#noticias_' + clientID + ' div.vermais').offset().top > 0 && $('#noticias_' + clientID + ' div.vermais').offset().top < $(document).scrollTop() + $(window).height()) {
+      m_getFiltersValues(c_filters, c_values);
+      noticiasLoad(clientID, idioma, c_values);
+    }
+  });
+};
+
+const m_setFilters = (filters) => {
+  const c_now = convertDate().CAML_NO_TIMEZONE;
+
+  const c_filters = [`PublishStatus eq 'Aprovado'`, `(PublishDate le datetime'${c_now}' and (ExpirationDate eq null or ExpirationDate ge datetime'${c_now}'))`, `TaxCatchAll/IdForTerm eq '${c_globals.taxonomy.portals.siteONS}'`];
+
+  if (filters) {
+    if (filters.dataInicio) {
+      c_filters.push(`PublishDate ge datetime'${convertDate(filters.dataInicio).CAML_NO_TIMEZONE_START}'`);
+    }
+    if (filters.dataFim) {
+      c_filters.push(`PublishDate le datetime'${convertDate(filters.dataFim).CAML_NO_TIMEZONE_END}'`);
+    }
+    if (filters.busca) {
+      c_filters.push(`substringof(\'${filters.busca.trim()}\',Title)`);
+    }
+  }
+
+  return c_filters.join(` and `);
+};
+
+const m_getSkipTokenString = (next) => {
+  l_skiptoken =
+    (next &&
+      next
+        .split(`?`)[1]
+        .split(`&`)
+        .filter((k) => {
+          return k.indexOf(`skiptoken=`);
+        })[0]
+        .split(`skiptoken=`)[1]) ||
+    null;
+};
+
+var noticiasLoad = async (clientID, idioma, filters) => {
+  if (!l_domLoaded) {
+    //Baca para forçar esperar doc.ready() por causa da estrutura que foi feita em JSOM e não em REST
+    setTimeout(async () => {
+      m_events(clientID, idioma);
+      await noticiasLoad(clientID, idioma, filters);
+    }, 1);
+  } else {
+    if (l_isBusy) return;
+
+    l_isBusy = true;
+
+    const c_container = document.querySelector(`#noticias_${clientID} .list-noticias`);
+
+    if (!c_container) return;
+
+    c_container.closest(`div#noticias_${clientID}`).querySelector(`.nenhum`).setAttribute(`style`, `display: none;`);
+
+    const c_response = await c_fecth(c_globals.rest.method.get, c_globals.rest.endpoints.items, c_globals.lists.noticias, {
+      skiptoken: l_skiptoken,
+      select: `Id,Title,Subtitle,PublishDate`,
+      filter: m_setFilters(filters),
+      orderby: `PublishDate desc,Title asc`,
+      top: `10`,
+    });
+
+    if (!c_response.ok || !c_response.results || !c_response.results.length) {
+      c_container.closest(`div#noticias_${clientID}`).querySelector(`.nenhum`).setAttribute(`style`, `display: block;`);
+      c_container.closest(`div#noticias_${clientID}`).setAttribute(`style`, `display: block;`);
+      l_isBusy = false;
+      return;
+    }
+
+    m_getSkipTokenString(c_response.next);
+
+    c_container
+      .closest(`div#noticias_${clientID}`)
+      .querySelector(`.vermais`)
+      .setAttribute(`style`, (!l_skiptoken && `display: none;`) || `display: block;`);
+
+    const c_html = [];
+
+    for (let i of c_response.results) {
+      const c_copy = l_template;
+      const c_date = convertDate(i.PublishDate);
+
+      c_html.push(
+        c_copy
+          .split('{{dia}}')
+          .join(c_date.dd)
+          .split('{{mes}}')
+          .join(c_date.AM)
+          .split('{{title}}')
+          .join(i.Title)
+          .split('{{resumo}}')
+          .join(i.Subtitle || ``)
+          .split('{{link}}')
+          .join(`${c_globals.pages.noticias.detail}${i.Id}`)
+      );
+    }
+
+    c_container.insertAdjacentHTML('beforeend', c_html.join(``));
+    c_container.closest(`div#noticias_${clientID}`).setAttribute(`style`, `display: block;`);
+    l_isBusy = false;
+  }
+};
+//END OF Publicacao Multicanais - 07/02/2023

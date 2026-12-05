@@ -1,0 +1,44 @@
+{
+ "doeam_dl": {
+  "url": "https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/18294",
+  "status": 200,
+  "final": "https://diario.imprensaoficial.am.gov.br/portal/edicoes/download/18294",
+  "ct": "application/pdf",
+  "len": 9750169
+ },
+ "doeam_html": {
+  "url": "https://diario.imprensaoficial.am.gov.br/portal/visualizacoes/html/18294",
+  "status": 200,
+  "final": "https://diario.imprensaoficial.am.gov.br/portal/visualizacoes/html/18294",
+  "ct": "text/html; charset=UTF-8",
+  "len": 7369
+ },
+ "ons_js": {
+  "url": "https://www.ons.org.br/Style%20Library/custom/js/wp_noticias.js",
+  "status": 200,
+  "final": "https://www.ons.org.br/Style%20Library/custom/js/wp_noticias.js",
+  "ct": "application/javascript",
+  "len": 13698
+ },
+ "anp_cp31": {
+  "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-31-2026",
+  "status": 200,
+  "final": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-e-audiencia-publicas-no-31-2026",
+  "ct": "text/html;charset=utf-8",
+  "len": 298663
+ },
+ "anp_art": {
+  "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento",
+  "status": 200,
+  "final": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/anp-inicia-consulta-publica-sobre-acesso-a-documentos-fiscais-eletronicos-de-agentes-do-abastecimento",
+  "ct": "text/html;charset=utf-8",
+  "len": 303187
+ },
+ "gnews_ccee": {
+  "url": "https://news.google.com/rss/search?q=site:ccee.org.br+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+  "status": 200,
+  "final": "https://news.google.com/rss/search?q=site:ccee.org.br+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+  "ct": "application/xml; charset=utf-8",
+  "len": 49744
+ }
+}

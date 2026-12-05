@@ -1,0 +1,150 @@
+
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+  <head>
+    <script type="text/javascript">
+        var CDN_URL     = '';
+        var BASE_URL    = '';
+        var PLUGIN_URL  = BASE_URL + '/portal';
+        var CURRENT_URL = '/portal/visualizacoes/html';
+        var ACTION = 'html';
+            </script>
+
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+
+    <title>Diário Oficial / Visualizacoes</title>
+
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, user-scalable=1.0,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,300italic,700' rel='stylesheet' type='text/css'>
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="IOANEWS" />
+    <meta property="og:description" content="Visualização da página  do Diário Oficial do Estado do Amazonas - IOANEWS" />
+    <meta property="og:image" content="/theme/AM/img/fb.png" />
+
+    <!--[if lt IE 9]>
+    <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+    <link href="/theme/AM/favicon.ico" type="image/x-icon" rel="icon"/><link href="/theme/AM/favicon.ico" type="image/x-icon" rel="shortcut icon"/>
+	<link rel="stylesheet" type="text/css" href="/theme/a_m/css/bootstrap-grid.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/theme/a_m/css/bootstrap-reboot.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/theme/a_m/css/bootstrap.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/assets/bootstrap-datepicker/css/datepicker.css"/>
+	<link rel="stylesheet" type="text/css" href="/theme/AM/css/visualizacoes/styles-viewer.css"/>
+	<link rel="stylesheet" type="text/css" href="/css/fontawesomeIcon.css"/>
+	<link rel="stylesheet" type="text/css" href="/theme/a_m/css/open-iconic-bootstrap.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/theme/a_m/css/icomoon.css"/>
+	<link rel="stylesheet" type="text/css" href="/theme/AM/css/style.css"/>
+
+	<script type="text/javascript" src="/js/jquery.min.js"></script>
+	<script type="text/javascript" src="/js/bootstrap.min.js"></script>
+	<script type="text/javascript" src="/assets/bootstrap-datepicker/js/bootstrap-datepicker.js"></script>
+	<script type="text/javascript" src="/assets/bootstrap-datepicker/js/locales/bootstrap-datepicker.pt-BR.js"></script>
+	<script type="text/javascript" src="/theme/AM/js/visualizacoes/visualizacoes.js"></script>
+
+    <script type="text/javascript">
+                    $(function () {
+                $('[data-toggle="tooltip"]').tooltip();
+                var SUBTEMA = false;
+            });
+                </script>
+</head>
+
+
+<body>
+    <header class="header bg-grey-am pt-2" id="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12">
+                    <img src="/theme/a_m/img/logo_imprensa.svg" alt="slogan" class="logo-imprensa" id="logo-interna" style=""/>                    <div class="visualiza-pdf">
+                        <ul>
+                            <li class="span1 " id="pdf-interna">
+                                <a href="/portal/visualizacoes/pdf/18294/#e:18294" class="pdf" title="Visualizar em PDF" data-placement="bottom" ignoreAcl="1"><img src="/img/pdfin.png" alt=""/></a>                            </li>
+
+                            <li class="span1 selected-html" id="html-interna">
+                                <a href="/portal/visualizacoes/html/18294/#e:18294" class="html" title="Visualizar em HTML" data-placement="bottom" ignoreAcl="1"><img src="/img/htmlin.png" alt=""/></a>                            </li>
+
+                            <li class="span1 " id="jornal-interna">
+                                <a href="/portal/visualizacoes/jornal/18294/#e:18294" class="jornal" title="Visualizar em JORNAL" data-placement="bottom" ignoreAcl="1"><img src="/img/jornalin.png" alt=""/></a>                            </li>
+                        </ul>
+                    </div>
+
+                                            <div class="zoom">
+                            <label class="" for="">Zoom</label>
+                            <select class="select-zoom">
+                                <option value="100%">100%</option>
+                                <option value="200%">200%</option>
+                                <option value="300%">300%</option>
+                                <option value="400%">400%</option>
+                            </select>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container-fluid" style="padding-top: 0">
+                
+	<script type="text/javascript" src="/theme/AM/js/visualizacoes/html.js"></script>
+	<script type="text/javascript" src="/assets/treeview/jquery.treeview.js"></script>
+
+	<link rel="stylesheet" type="text/css" href="/theme/AM/css/visualizacoes/html.css"/>
+	<link rel="stylesheet" type="text/css" href="/assets/treeview/jquery.treeview.css"/>
+
+
+<div class="row">
+    <div class="col-sm-12">
+        <div class="dist-interna">
+            <div class="navbar navbar-menu ">
+                <div class="navbar-inner">
+                    <h2 class="first">Sumário</h2>
+                    <h2 class="first">Diário Oficial do Estado do Amazonas</h2>
+                                    </div>
+            </div>
+            <div class="container-fluid">
+                <div class="row-fluid">
+                    <aside class="fixed">
+                        <div class="sumario"></div>
+                    </aside>
+                    <article id="html">
+                        <div class="help2">Clique nas categorias para expandir/recolher e no título da matéria para visualizá-la.</div>
+                        <div id="materia" style="width: 350px; display: none"><iframe src="" style="border:0px; width:100%;" id="view_materia"></iframe></div>
+                    </article>
+                </div>
+            </div>
+            <div class="navbar navbar-fixed-bottom rod">
+                <div class="navbar-inner">
+                    <ul class="options-menu">
+                        <li id="tbs-btn">
+                            <a href="javascript:void(0)"> <i class="icon icon-arrow-right" aria-hidden="true"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="modalMateria" class="modal" tabindex="-1">
+    <div class="modal-dialog " role="document">
+        <div class="modal-content">
+            <div class="modal-header" style="border:none">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+            </div>
+            <div class="modal-body">
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+</body>
+
+</html>
