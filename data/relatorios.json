@@ -1,0 +1,137 @@
+{
+ "gerado_em": "05/12/2026 13:25",
+ "relatorios": [
+  {
+   "id": "aneel_reunioes",
+   "fonte": "ANEEL",
+   "titulo": "Calendário das Reuniões Públicas da Diretoria",
+   "periodicidade": "Quinzenal",
+   "url": "https://www.gov.br/aneel/pt-br/reunioes-publicas/calendario",
+   "descricao": "Datas em que a Diretoria vota regras e processos. A pauta de cada reunião antecipa decisões.",
+   "atualizado_em": null,
+   "destaque": "Próxima reunião pública da Diretoria: 08/12/2026. A pauta sai alguns dias antes e mostra o que será votado.",
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "aneel_agenda",
+   "fonte": "ANEEL",
+   "titulo": "Agenda Regulatória",
+   "periodicidade": "Bienal, com revisões",
+   "url": "https://portalrelatorios.aneel.gov.br/agendaRegulatoria/CronogramaReferencialRealizacaoAtividadesRegulatorias",
+   "descricao": "Temas que a ANEEL vai regulamentar e o cronograma previsto de cada um.",
+   "atualizado_em": null,
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "ons_cmo",
+   "fonte": "ONS",
+   "titulo": "Custo Marginal de Operação (CMO) semanal",
+   "periodicidade": "Semanal",
+   "url": "https://dados.ons.org.br/dataset/cmo-semanal",
+   "descricao": "Referência do custo de operação por subsistema; sinaliza despacho térmico.",
+   "atualizado_em": "05/12/2026",
+   "destaque": "CMO médio do Norte: R$ 289,25/MWh (semana de 04/12/2026)",
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "ons_cvu",
+   "fonte": "ONS",
+   "titulo": "CVU das usinas térmicas",
+   "periodicidade": "Mensal",
+   "url": "https://dados.ons.org.br/dataset/cvu-usitermica",
+   "descricao": "Custo Variável Unitário declarado de cada térmica, usado na ordem de mérito do despacho.",
+   "atualizado_em": "05/12/2026",
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "ons_ger_termica",
+   "fonte": "ONS",
+   "titulo": "Geração térmica por motivo de despacho",
+   "periodicidade": "Diária",
+   "url": "https://dados.ons.org.br/dataset/geracao-termica-despacho-2",
+   "descricao": "Quanto cada térmica gerou e por quê (mérito, segurança, inflexibilidade).",
+   "atualizado_em": "05/12/2026",
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "mme_gas",
+   "fonte": "MME",
+   "titulo": "Boletim Mensal de Acompanhamento da Indústria de Gás Natural",
+   "periodicidade": "Mensal",
+   "url": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1/boletim-mensal-de-acompanhamento-da-industria-de-gas-natural/2025/09-boletim-de-acompanhamento-da-industria-de-gas-natural-setembro-em-elaboracao-de-2025-pdf.pdf",
+   "descricao": "Oferta, demanda, preços e infraestrutura do gás natural no Brasil.",
+   "atualizado_em": null,
+   "destaque": "Última edição: 09 - Boletim de Acompanhamento da Indústria de Gás Natural - Setembro de 2025.pdf.pdf",
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "anp_gas",
+   "fonte": "ANP",
+   "titulo": "Acompanhamento do mercado de gás natural",
+   "periodicidade": "Periódica",
+   "url": "https://www.gov.br/anp/pt-br/assuntos/movimentacao-estocagem-e-comercializacao-de-gas-natural/acompanhamento-do-mercado-de-gas-natural",
+   "descricao": "Preços médios regionais sem tributos e contratos de compra e venda registrados.",
+   "atualizado_em": "09/04/2024",
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "anp_agenda",
+   "fonte": "ANP",
+   "titulo": "Agenda Regulatória da ANP",
+   "periodicidade": "Bienal, com revisões",
+   "url": "https://www.gov.br/anp/pt-br/acesso-a-informacao/agenda-regulatoria",
+   "descricao": "Temas de gás natural e combustíveis que a ANP vai regulamentar.",
+   "atualizado_em": "27/03/2026",
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "epe_pde",
+   "fonte": "EPE",
+   "titulo": "Plano Decenal de Expansão de Energia (PDE)",
+   "periodicidade": "Anual",
+   "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/plano-decenal-de-expansao-de-energia-pde",
+   "descricao": "Planejamento de 10 anos: espaço para térmicas a gás e expansão no Norte.",
+   "atualizado_em": null,
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "epe_mercado",
+   "fonte": "EPE",
+   "titulo": "Resenha e Boletim do Mercado de Energia Elétrica",
+   "periodicidade": "Mensal",
+   "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/resenha-e-boletim-do-mercado-de-energia-eletrica",
+   "descricao": "Consumo de energia por região e classe.",
+   "atualizado_em": null,
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "id": "ccee_pld",
+   "fonte": "CCEE",
+   "titulo": "Preço de Liquidação das Diferenças (PLD)",
+   "periodicidade": "Diária/semanal",
+   "url": "https://www.ccee.org.br/precos/painel-precos",
+   "descricao": "Preço da energia no mercado de curto prazo. O site da CCEE bloqueia leitura automática; abra o painel.",
+   "atualizado_em": null,
+   "destaque": null,
+   "ok": true,
+   "erro": null
+  }
+ ]
+}
