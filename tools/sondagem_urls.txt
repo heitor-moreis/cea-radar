@@ -1,7 +1,0 @@
-mme_cp_mainjs https://consultas-publicas.mme.gov.br/main.819ebb11601a0bdb.js
-mme_portarias_last https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026?b_start:int=380
-mme_boletim_gas_root_html https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1/boletim-mensal-de-acompanhamento-da-industria-de-gas-natural
-mme_pgn_publicacoes https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/publicacoes-1
-ons_ckan_cmo https://dados.ons.org.br/api/3/action/package_show?id=cmo-semanal
-ons_ckan_cvu https://dados.ons.org.br/api/3/action/package_show?id=cvu-usitermica
-gnews_aneel_cp https://news.google.com/rss/search?q=ANEEL+%22consulta+p%C3%BAblica%22+when:14d&hl=pt-BR&gl=BR&ceid=BR:pt-419

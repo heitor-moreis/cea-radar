@@ -520,7 +520,8 @@ def _data_iso(s: str) -> date | None:
 # MONTAGEM DE PUBLICAÇÕES
 # ════════════════════════════════════════════════════════════════════════════
 
-FEDERAIS = {"DOU", "ANEEL", "ANP", "ANP — Consultas", "MME", "IBAMA", "ANA", "CCEE", "ONS"}
+FEDERAIS = {"DOU", "ANEEL", "ANP", "ANP — Consultas", "MME", "MME — Portarias", "EPE", "IBAMA", "ANA", "CCEE",
+            "ONS", "ONS — Consultas"}
 
 
 class Fonte:
@@ -928,6 +929,73 @@ def coletar_arsepam_legislacao(f: Fonte) -> tuple[list[dict], int]:
     return pubs, len(links)
 
 
+def coletar_mme_portarias(f: Fonte) -> tuple[list[dict], int]:
+    """MME: portarias do ano (pasta do gov.br, ordem crescente e paginada de 20 em 20).
+    Lê as duas últimas páginas (as ~40 mais recentes); entra só o que casar com as palavras-chave,
+    o que descarta designações e dispensas de servidores."""
+    ano = hoje().year
+    base = f"https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/{ano}"
+    s = sopa(base)
+    inicios = [int(m) for m in re.findall(r"b_start:int=(\d+)", str(s))]
+    ultimo = max(inicios, default=0)
+    vistos_pag = set()
+    for _ in range(8):                                # a paginação mostra só algumas páginas por vez
+        if ultimo in vistos_pag:
+            break
+        vistos_pag.add(ultimo)
+        s_ult = sopa(f"{base}?b_start:int={ultimo}") if ultimo else s
+        mais = [int(m) for m in re.findall(r"b_start:int=(\d+)", str(s_ult))]
+        if max(mais, default=0) <= ultimo:
+            break
+        ultimo = max(mais)
+    paginas = [s_ult] + ([sopa(f"{base}?b_start:int={ultimo - 20}")] if ultimo >= 20 else [])
+    entradas = [e for pg in paginas for e in pg.select("article.entry")]
+    if not entradas:
+        raise FalhaFonte("estrutura da lista de portarias do MME mudou")
+    pubs = []
+    for e in entradas:
+        a = e.select_one("a.url") or e.find("a", href=True)
+        if not a:
+            continue
+        nome = limpa(a.get_text(" ")).replace("_", " ")
+        desc_el = e.select_one(".description")
+        desc = limpa(desc_el.get_text(" ")) if desc_el else ""
+        if re.match(r"(designa|dispensa|nomeia|exonera|autoriza o afastamento|concede (licen|afast))", desc, re.I):
+            continue                                  # atos de pessoal
+        m = re.search(r"(\d{2}/\d{2}/\d{4})", e.get_text(" "))
+        data = parse_br(m.group(1)) if m else None
+        link = a["href"].removesuffix("/view")
+        p = montar(f, f"MME — {nome} — {desc[:180]}", link, data, desc, texto=desc, tipo="Portaria")
+        if p:
+            pubs.append(p)
+    return pubs, len(entradas)
+
+
+def coletar_arsepam_consultas(f: Fonte) -> tuple[list[dict], int]:
+    """ARSEPAM: página de Consultas Públicas Vigentes (lista de avisos/PDFs no corpo da página).
+    Página sem consulta aberta devolve zero itens, o que é normal."""
+    url = "https://www.arsepam.am.gov.br/consultas-publicas-vigentes/"
+    s = sopa(url)
+    corpo = s.select_one(".entry-content") or s.select_one("article") or s.select_one("main")
+    if not corpo:
+        raise FalhaFonte("estrutura da página de consultas da ARSEPAM mudou")
+    links = [a for a in corpo.find_all("a", href=True)
+             if not re.search(r"facebook|twitter|whatsapp|readspeaker|mailto:", a["href"], re.I)]
+    pubs = []
+    for a in links:
+        bloco = a.find_parent(["p", "li", "div"]) or a
+        contexto = limpa(bloco.get_text(" "))
+        titulo = contexto if len(contexto) >= 20 else limpa(a.get_text(" "))
+        m = re.search(r"/uploads/(\d{4})/(\d{2})/", a["href"])
+        data = date(int(m.group(1)), int(m.group(2)), 1) if m else None
+        p = montar(f, f"ARSEPAM — Consulta pública — {titulo[:180]}", urljoin(url, a["href"]), data, contexto,
+                   texto=contexto, tipo="Consulta pública")
+        if p:
+            p["data_estimada"] = data is not None
+            pubs.append(p)
+    return pubs, len(links)
+
+
 def coletor_lista_html(url: str, seletor_item: str, seletor_data: str | None = None):
     """Páginas HTML simples (SEFAZ-AM, Agência Petrobras, ntag...)."""
     def coletar(f: Fonte) -> tuple[list[dict], int]:
@@ -1017,6 +1085,19 @@ FONTES = [
     Fonte("Seinfra-AM", "Infraestrutura / AM", "https://www.seinfra.am.gov.br",
           com_plano_b(coletor_rss("https://www.seinfra.am.gov.br/feed/"), coletor_google_news(gn("seinfra.am.gov.br"))),
           exige_palavra=True, limite=8),
+    # ── Seções oficiais de prazos e regras (além das notícias) ──
+    Fonte("MME — Portarias", "Política Energética", "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias",
+          coletar_mme_portarias, exige_palavra=True, ler_artigo=False, limite=20),
+    Fonte("EPE", "Planejamento e Leilões", "https://www.epe.gov.br/pt/imprensa/noticias",
+          coletor_lista_html("https://www.epe.gov.br/pt/imprensa/noticias", "a[href*='/pt/imprensa/noticias/']"),
+          exige_palavra=True, limite=10),
+    Fonte("ONS — Consultas", "Operação do Sistema", "https://www.ons.org.br",
+          coletor_google_news('site:ons.org.br ("consulta pública" OR "procedimentos de rede" OR "audiência pública")'),
+          ler_artigo=False, limite=8),
+    Fonte("ARSEPAM — Consultas", "Regulação Estadual / AM", "https://www.arsepam.am.gov.br/consultas-publicas-vigentes/",
+          coletar_arsepam_consultas, ler_artigo=False, limite=10),
+    Fonte("IPAAM", "Licenciamento Ambiental / AM", "https://www.ipaam.am.gov.br",
+          coletor_rss("https://www.ipaam.am.gov.br/feed/"), exige_palavra=True, limite=10),
     Fonte("Prefeitura Manaus", "Gestão Municipal", "https://www.manaus.am.gov.br",
           coletor_rss("https://www.manaus.am.gov.br/feed/"), exige_palavra=True, limite=15),
 ]

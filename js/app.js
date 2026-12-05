@@ -275,7 +275,7 @@ async function carregarPublicacoes() {
 
   // Cada bloco é independente: se um falhar (ex.: gráfico sem internet), os outros aparecem.
   [() => renderPub("todos"), renderCharts, atualizarKpiPublicacoes, renderDbAlertas, renderRelatorios,
-   renderFontes, renderPrazos, renderNotificacoes].forEach(fn => {
+   renderFontes, renderPrazos, renderNotificacoes, renderRelatoriosOficiais].forEach(fn => {
     try { fn(); } catch (e) { console.warn("Falha ao montar parte do painel:", e); }
   });
 }
@@ -865,6 +865,39 @@ function renderRelatorios() {
 // ════════════════════════════════════════════════════════════════════════
 // 17. PRAZOS CONCLUÍDOS — salvos neste navegador por 30 dias
 // ════════════════════════════════════════════════════════════════════════
+// Relatórios oficiais do setor (data/relatorios.json, gerado por tools/relatorios.py).
+// Mostra o mais recente de cada boletim/dado oficial com link; não gera alertas.
+async function renderRelatoriosOficiais() {
+  const el = document.getElementById('relOficiais');
+  if (!el) return;
+  try {
+    const r = await fetch('data/relatorios.json?v=' + Date.now());
+    if (!r.ok) throw new Error('sem relatorios.json');
+    const json = await r.json();
+    const itens = json.relatorios || [];
+    const cab = document.getElementById('relOficiaisData');
+    if (cab && json.gerado_em) cab.textContent = 'Boletins, dados e calendários publicados pelos órgãos · verificado em ' + json.gerado_em + ' · não geram alertas';
+    el.innerHTML = itens.map(it => {
+      const url = safeUrl(it.url);
+      const meta = [esc(it.fonte), esc(it.periodicidade), it.atualizado_em ? 'atualizado em ' + esc(it.atualizado_em) : '']
+        .filter(Boolean).join(' · ');
+      return `<div class="rel-item">
+        <div class="rel-ico doc">${it.ok ? '📊' : '⚠️'}</div>
+        <div class="rel-info">
+          <div class="rel-name">${esc(it.titulo)}</div>
+          <div class="rel-meta">${meta}</div>
+          <div class="rel-meta" style="margin-top:2px">${esc(it.descricao || '')}</div>
+          ${it.destaque ? `<div class="rel-meta" style="margin-top:3px;color:var(--th);font-weight:600">${esc(it.destaque)}</div>` : ''}
+          ${!it.ok ? '<div class="rel-meta" style="margin-top:3px;color:#b91c1c">Não foi possível ler a fonte na última verificação; o link continua válido.</div>' : ''}
+        </div>
+        <div class="rel-dl">${url ? `<a class="rel-dl-btn" href="${esc(url)}" target="_blank" rel="noopener" style="text-decoration:none">Abrir ↗</a>` : ''}</div>
+      </div>`;
+    }).join('') || '<div class="rel-meta">Nenhum relatório disponível.</div>';
+  } catch (e) {
+    el.innerHTML = '<div class="rel-meta">Os relatórios oficiais ainda não foram gerados. Eles aparecem após a próxima coleta.</div>';
+  }
+}
+
 function renderCompleted() {
   const tbody = document.getElementById('completedTbody');
   if (!tbody) return;
