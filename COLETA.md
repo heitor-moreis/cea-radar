@@ -4,7 +4,7 @@
 
 - `scraper.py` roda no GitHub Actions uma vez por dia, de segunda a sexta (07h17 de Manaus, para os dados estarem prontos às 8h) e grava `data/publicacoes.json`.
 - O painel (`index.html`) lê esse arquivo. Nada no painel é inventado: prazos, KPIs e o estado das fontes vêm do arquivo.
-- As palavras-chave ficam em `config/palavras_chave.json` (69 termos em 7 categorias, incluindo **Segurança**). O scraper e a tela "Temas & Palavras-chave" usam a mesma lista.
+- As palavras-chave ficam em `config/palavras_chave.json` (71 termos em 7 categorias, incluindo **Segurança**). O scraper e a tela "Temas & Palavras-chave" usam a mesma lista.
 
 ## Fontes e como cada uma é lida
 
@@ -22,6 +22,17 @@
 | AmE (Âmbar Energia), Cigás, ARSEPAM, SEMIG, Prefeitura de Manaus | Feed RSS oficial (data real de publicação) | ARSEPAM e Prefeitura só com palavra-chave. |
 | ARSEPAM — Legislação | PDFs da página de Legislação (resoluções novas) | A data é o mês da pasta de upload. |
 | SEFAZ-AM, Seinfra-AM | Lista HTML / RSS; Seinfra com plano B | Só com palavra-chave. |
+| MME — Portarias | Pasta oficial de portarias do ano (duas últimas páginas) | Só com palavra-chave; atos de pessoal (designa, dispensa, nomeia) são descartados. |
+| EPE | Lista de notícias da EPE | Só com palavra-chave (leilões, cadastramento, PDE). |
+| ONS — Consultas | Google Notícias restrito a ons.org.br (consultas, Procedimentos de Rede) | O site do ONS carrega por JavaScript. |
+| ARSEPAM — Consultas | Página "Consultas Públicas Vigentes" | Sem consulta aberta, a fonte fica com zero itens (normal). |
+| IPAAM | Feed RSS oficial | Só com palavra-chave (licenciamento, licenças, condicionantes). |
+
+Seções que **não** dá para ler a partir do GitHub: a lista oficial de consultas/audiências e as pautas da Diretoria da ANEEL (antigo.aneel.gov.br e www2.aneel.gov.br respondem HTTP 403 ao servidor do GitHub) e o sistema de consultas do MME (aplicação em JavaScript). As consultas da ANEEL e do MME continuam chegando pelas notícias oficiais de cada órgão, e o calendário das reuniões da ANEEL aparece na aba Relatórios.
+
+## Relatórios oficiais (aba Relatórios)
+
+`tools/relatorios.py` roda depois da coleta e grava `data/relatorios.json`: calendário das reuniões públicas da ANEEL (com a próxima data), Agenda Regulatória da ANEEL e da ANP, CMO semanal do ONS (valor do Norte), CVU e geração térmica do ONS (dados abertos), boletim de gás natural do MME, mercado de gás da ANP, PDE e boletim de mercado da EPE e PLD da CCEE (só link: o site bloqueia leitura automática). Não gera alertas.
 
 ## Prazos
 

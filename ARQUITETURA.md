@@ -34,6 +34,7 @@ O sistema tem três etapas. Elas só se comunicam por um arquivo: `data/publicac
 | `config/palavras_chave.json` | Classificação | Lista única de palavras-chave, usada pelo scraper e pela tela "Temas". |
 | `data/publicacoes.json` | Saída | Publicações, estado de cada fonte e data da última coleta. Gerado automaticamente: não edite à mão. |
 | `tools/alertas.py` | Pós-coleta | E-mail (Resend) com publicações críticas novas e prazos em até 15 dias. |
+| `tools/relatorios.py` | Pós-coleta | Lê boletins e dados oficiais (ANEEL, ONS, MME, ANP, EPE, CCEE) e grava `data/relatorios.json` para a aba Relatórios. Não gera alertas. |
 | `tools/verificar_saude.py` | Pós-coleta | Falha o workflow se uma fonte crítica ficar 3 coletas seguidas fora do ar. |
 | `index.html` | Painel | Estrutura das telas (só HTML). Cada tela é um `<div class="page" id="pg-...">`. |
 | `css/style.css` | Painel | Todo o visual, dividido em 23 seções numeradas (índice no topo do arquivo). |

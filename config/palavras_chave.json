@@ -52,6 +52,8 @@
     {"t": "Planejamento energético", "cat": "Energia Elétrica", "termos": ["planejamento energético", "plano decenal", "PDE"]},
     {"t": "Comercialização de energia elétrica", "cat": "Energia Elétrica", "termos": ["comercialização de energia"]},
     {"t": "Sistema isolado", "cat": "Energia Elétrica", "termos": ["sistema isolado", "sistemas isolados"]},
+    {"t": "Procedimentos de Rede", "cat": "Energia Elétrica", "termos": ["procedimentos de rede", "procedimento de rede"]},
+    {"t": "Cadastramento para leilão", "cat": "Energia Elétrica", "termos": ["cadastramento", "habilitação técnica", "credenciamento de projetos"]},
     {"t": "CCC", "cat": "Energia Elétrica", "termos": ["CCC", "conta de consumo de combustíveis"]},
     {"t": "CDE", "cat": "Energia Elétrica", "termos": ["CDE", "conta de desenvolvimento energético"]},
     {"t": "CVU", "cat": "Energia Elétrica", "termos": ["CVU", "custo variável unitário"]},
