@@ -331,7 +331,8 @@ def _algum(pads, texto_norm: str) -> bool:
 
 def relevancia(titulo: str, texto: str, achadas: list[dict], federal: bool) -> tuple[str, str]:
     """('direta'|'setor'|'fora', explicação curta)"""
-    completo = f"{titulo} {texto}"
+    # Menção direta só conta no título/resumo; citação solta no corpo da notícia não basta
+    completo = f"{titulo} {texto[:600]}"
     original, norm = _texto_norm(completo)
     for p in DIRETO_CEA:
         m = p.search(original if p.pattern.startswith("(?<![\\w-])") else norm)
@@ -386,7 +387,7 @@ def classificar(titulo: str, texto: str, prazo: dict | None, data_pub: date | No
         natureza = "noticia"
     if re.search(r"bandeira tarifaria", norm_t):
         natureza = "noticia"                     # bandeira do mês: informativo para o gerador
-    if re.search(r"agenda regulatoria", base) and natureza == "consulta":
+    if re.search(r"agenda regulatoria", norm_t) and natureza == "consulta":
         natureza = "agenda"                      # planejamento do regulador, não muda regra agora
     transicao = bool(R_TRANSICAO.search(norm))
 
